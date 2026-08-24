@@ -1,0 +1,81 @@
+<main class="centre-page" *ngIf="school; else notFound">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a routerLink="/">Home</a>
+    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    <a routerLink="/learning-centres">Learning Centres</a>
+    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    <span aria-current="page">{{ school.slug }}</span>
+  </nav>
+
+  <a class="back-link" routerLink="/learning-centres">
+    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+    Back to all centres
+  </a>
+
+  <header class="centre-hero">
+    <div class="hero-copy">
+      <span class="centre-label"><i class="fa-solid fa-school" aria-hidden="true"></i> Second Chance Centre</span>
+      <h1>{{ school.slug }}</h1>
+      <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ school.location }}</p>
+    </div>
+
+    <div class="hero-actions">
+      <a [href]="getDirectionsUrl()" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
+        Get Directions
+      </a>
+      <button type="button" (click)="shareCentre()">
+        <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+        Share Centre
+      </button>
+    </div>
+  </header>
+
+  <section class="details-grid">
+    <article class="detail-card address-card">
+      <span class="card-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+      <div>
+        <h2>Centre address</h2>
+        <p>{{ school.address }}</p>
+      </div>
+    </article>
+
+    <article class="detail-card verification-card">
+      <span class="card-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+      <div>
+        <h2>Verification status</h2>
+        <p>{{ school.lastVerified ? ('Last verified ' + school.lastVerified) : 'Verification is still in progress.' }}</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="requirements-card" aria-labelledby="requirements-title">
+    <div class="section-heading">
+      <span>Before you register</span>
+      <h2 id="requirements-title">Registration requirements</h2>
+    </div>
+
+    <ul class="requirements-list">
+      <li *ngFor="let requirement of school.requirements">
+        <i class="fa-solid fa-check" aria-hidden="true"></i>
+        <span>{{ requirement }}</span>
+      </li>
+    </ul>
+  </section>
+
+  <aside class="information-notice">
+    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+    <p>Centre details and registration requirements may change. Please confirm current information directly with the centre before travelling or registering.</p>
+  </aside>
+</main>
+
+<ng-template #notFound>
+  <main class="not-found">
+    <div>
+      <i class="fa-solid fa-school-circle-xmark" aria-hidden="true"></i>
+      <h1>Centre not found</h1>
+      <p>The centre link may be incorrect or the listing may no longer be available.</p>
+      <a routerLink="/learning-centres">Return to learning centres</a>
+    </div>
+  </main>
+</ng-template>

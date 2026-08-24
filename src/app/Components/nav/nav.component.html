@@ -1,0 +1,43 @@
+<header class="site-header">
+  <div class="nav-container">
+    <a class="brand" routerLink="/" aria-label="Second Chance Directory home">
+      <img src="/assets/secondchance.png" alt="Second Chance Directory">
+    </a>
+
+    <button
+      class="menu-button"
+      type="button"
+      aria-label="Open navigation menu"
+      [attr.aria-expanded]="sidebarOpen"
+      aria-controls="mobile-navigation"
+      (click)="openLSide()"
+    >
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/learning-centres" routerLinkActive="active">Learning Centres</a>
+      <a routerLink="/Subjects" routerLinkActive="active">Exam Papers</a>
+      <a class="contact-link" routerLink="/" fragment="contact">Contact</a>
+    </nav>
+  </div>
+
+  <div class="mobile-backdrop" [class.visible]="sidebarOpen" (click)="closeLSide()"></div>
+
+  <nav
+    id="mobile-navigation"
+    class="mobile-nav"
+    [class.open]="sidebarOpen"
+    aria-label="Mobile navigation"
+  >
+    <button class="close-button" type="button" aria-label="Close navigation menu" (click)="closeLSide()">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeLSide()">Home</a>
+    <a routerLink="/learning-centres" routerLinkActive="active" (click)="closeLSide()">Learning Centres</a>
+    <a routerLink="/Subjects" routerLinkActive="active" (click)="closeLSide()">Exam Papers</a>
+    <a routerLink="/" fragment="contact" (click)="closeLSide()">Contact</a>
+  </nav>
+</header>

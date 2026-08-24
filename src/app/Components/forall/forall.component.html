@@ -1,0 +1,91 @@
+<main class="directory-page">
+  <header class="page-header">
+    <span>Learning-centre directory</span>
+    <h1>Find support near you</h1>
+    <p>Search matric rewrite and second chance learning centres across South Africa.</p>
+  </header>
+
+  <section class="search-panel" aria-label="Search and filter learning centres">
+    <div class="search-field">
+      <label class="sr-only" for="centre-search">Search learning centres</label>
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <input
+        id="centre-search"
+        type="search"
+        placeholder="Search by centre, town or province"
+        [(ngModel)]="searchTerm"
+      >
+    </div>
+
+    <div class="filter-row">
+      <div class="select-field">
+        <label for="province-filter">Province</label>
+        <select id="province-filter" [(ngModel)]="selectedProvince">
+          <option value="">All provinces</option>
+          <option *ngFor="let province of provinces" [value]="province">{{ province }}</option>
+        </select>
+      </div>
+
+      <div class="select-field">
+        <label for="centre-sort">Sort results</label>
+        <select id="centre-sort" [(ngModel)]="sortBy">
+          <option value="slug">Centre name</option>
+          <option value="location">Location</option>
+        </select>
+      </div>
+
+      <button
+        class="clear-button"
+        type="button"
+        [disabled]="!searchTerm && !selectedProvince && sortBy === 'slug'"
+        (click)="resetFilters()"
+      >
+        Clear filters
+      </button>
+    </div>
+  </section>
+
+  <div class="results-heading" aria-live="polite">
+    <strong>{{ filteredSchools().length }}</strong>
+    <span>{{ filteredSchools().length === 1 ? 'centre found' : 'centres found' }}</span>
+  </div>
+
+  <section class="centre-grid" aria-label="Learning-centre results">
+    <article class="centre-card" *ngFor="let school of filteredSchools()">
+      <div class="card-heading">
+        <div>
+          <span class="province-label">{{ school.province }}</span>
+          <h2>
+            <a class="stretched-link" [routerLink]="['/centre', school.slug]">{{ school.slug }}</a>
+          </h2>
+        </div>
+        <span class="status-badge"><i class="fa-solid fa-check" aria-hidden="true"></i> Listed</span>
+      </div>
+
+      <p class="location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ school.location }}</p>
+      <p class="address">{{ school.address }}</p>
+
+      <div class="card-actions">
+        <a
+          class="directions-link"
+          [href]="getDirectionsUrl(school.address)"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
+          Directions
+        </a>
+        <a class="view-link" [routerLink]="['/centre', school.slug]">
+          View Centre <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </article>
+
+    <div class="empty-state" *ngIf="filteredSchools().length === 0">
+      <i class="fa-solid fa-school" aria-hidden="true"></i>
+      <h2>No centres found</h2>
+      <p>Try a different search or clear your province filter.</p>
+      <button type="button" (click)="resetFilters()">Clear filters</button>
+    </div>
+  </section>
+</main>

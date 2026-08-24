@@ -1,0 +1,51 @@
+<section id="contact" class="contact-section" aria-labelledby="contact-title">
+  <div class="contact-layout">
+    <div class="contact-copy">
+      <span>Contact us</span>
+      <h2 id="contact-title">How can we help?</h2>
+      <p>
+        Complete the form and we will prepare your message in WhatsApp. You can
+        review it before choosing to send it.
+      </p>
+
+      <div class="contact-note">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <div>
+          <strong>WhatsApp enquiry</strong>
+          <small>This form does not send automatically.</small>
+        </div>
+      </div>
+    </div>
+
+    <form #contactForm="ngForm" (ngSubmit)="sendWhatsApp()">
+      <div class="field">
+        <label for="contact-name">Full name</label>
+        <input id="contact-name" type="text" placeholder="Your full name" [(ngModel)]="name" name="name" required>
+      </div>
+
+      <div class="field">
+        <label for="contact-email">Email address</label>
+        <input id="contact-email" type="email" placeholder="you@example.com" [(ngModel)]="email" name="email" required email>
+      </div>
+
+      <div class="field">
+        <label for="contact-location">Location <span>(optional)</span></label>
+        <input id="contact-location" type="text" placeholder="Town or province" [(ngModel)]="location" name="location">
+      </div>
+
+      <div class="field">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" placeholder="How can we help?" rows="5" [(ngModel)]="message" name="message" required></textarea>
+      </div>
+
+      <button type="submit" [disabled]="contactForm.invalid">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        Continue to WhatsApp
+      </button>
+
+      <p class="privacy-note">
+        Your details stay in your browser and are used only to prepare the WhatsApp message.
+      </p>
+    </form>
+  </div>
+</section>

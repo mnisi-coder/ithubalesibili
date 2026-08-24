@@ -1,0 +1,40 @@
+<main class="subjects-page">
+  <header class="page-header">
+    <span>Grade 12 resources</span>
+    <h1>Choose your subject</h1>
+    <p>Select a subject to browse available NSC question papers, memos and supporting documents.</p>
+  </header>
+
+  <section class="search-panel" aria-label="Search subjects">
+    <label class="sr-only" for="subject-search">Search subjects</label>
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <input
+      id="subject-search"
+      type="search"
+      placeholder="Search subjects"
+      [(ngModel)]="searchText"
+    >
+  </section>
+
+  <div class="results-count" aria-live="polite">
+    {{ filteredSubjects.length }} {{ filteredSubjects.length === 1 ? 'subject' : 'subjects' }} available
+  </div>
+
+  <section class="subject-grid" aria-label="Available Grade 12 subjects">
+    <button class="subject-card" type="button" *ngFor="let subject of filteredSubjects" (click)="openSubject(subject)">
+      <img [src]="subject.image.trim()" [alt]="subject.name">
+      <span class="image-overlay"></span>
+      <span class="subject-copy">
+        <strong>{{ subject.name }}</strong>
+        <small>Explore resources <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></small>
+      </span>
+    </button>
+  </section>
+
+  <div class="empty-state" *ngIf="hasNoResults()">
+    <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+    <h2>No subject found</h2>
+    <p>Try a different subject name.</p>
+    <button type="button" (click)="searchText = ''">Clear search</button>
+  </div>
+</main>

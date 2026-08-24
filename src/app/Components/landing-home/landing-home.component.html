@@ -1,0 +1,44 @@
+<section class="hero-section">
+  <div class="hero-content">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">Education for everyone</span>
+      <h1>Find your second chance to succeed</h1>
+      <p>
+        Find community learning centres and official Grade 12 examination
+        resources in one clear, accessible South African directory.
+      </p>
+
+      <div class="hero-actions">
+        <button class="primary-action" type="button" (click)="learningcentres()">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          Find Learning Centres
+        </button>
+        <button class="secondary-action" type="button" (click)="examPapers()">
+          <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+          Browse Exam Papers
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip" aria-label="Directory statistics">
+  <div class="trust-grid">
+    <div class="trust-item">
+      <strong>{{ centreCount }}</strong>
+      <span>Learning centres</span>
+    </div>
+    <div class="trust-item">
+      <strong>{{ provinceCount }}</strong>
+      <span>Provinces covered</span>
+    </div>
+    <div class="trust-item">
+      <strong>{{ subjectCount }}</strong>
+      <span>Grade 12 subjects</span>
+    </div>
+    <div class="trust-item">
+      <strong>{{ firstPaperYear }}–{{ latestPaperYear }}</strong>
+      <span>Exam-paper years</span>
+    </div>
+  </div>
+</section>

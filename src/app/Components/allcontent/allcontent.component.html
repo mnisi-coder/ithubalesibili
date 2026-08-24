@@ -1,0 +1,59 @@
+<div class="content-page">
+
+    <!-- SEARCH -->
+    <div class="controls">
+  
+      <input 
+        type="text"
+        placeholder="Search videos..."
+        [(ngModel)]="searchTerm"
+        (input)="filterVideos()"
+      />
+  
+      <select [(ngModel)]="selectedSubject" (change)="filterVideos()">
+        <option value="">All Subjects</option>
+        <option *ngFor="let s of subjects">{{ s }}</option>
+      </select>
+  
+      <select [(ngModel)]="selectedGrade" (change)="filterVideos()">
+        <option value="">All Grades</option>
+        <option *ngFor="let g of grades">{{ g }}</option>
+      </select>
+  
+      <select [(ngModel)]="sortOption" (change)="sortVideos()">
+        <option value="">Sort</option>
+        <option value="az">A–Z</option>
+        <option value="za">Z–A</option>
+      </select>
+  
+    </div>
+  
+    <!-- RESULTS -->
+    <div class="content-grid">
+  
+      <div class="content-card" *ngFor="let video of paginatedVideos">
+  
+        <img [src]="video.image" alt="thumbnail" />
+  
+        <div class="card-body">
+          <span>{{ video.subject }}</span>
+          <h3>{{ video.title }}</h3>
+          <p>{{ video.creator }}</p>
+  
+          <a [href]="video.url" target="_blank">
+            Watch
+          </a>
+        </div>
+  
+      </div>
+  
+    </div>
+  
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <button (click)="prevPage()">Prev</button>
+      <span>{{ currentPage }} / {{ totalPages }}</span>
+      <button (click)="nextPage()">Next</button>
+    </div>
+  
+  </div>
