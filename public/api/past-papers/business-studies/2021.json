@@ -1,0 +1,449 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Business Studies",
+    "subjectSlug": "business-studies",
+    "year": 2021,
+    "totalDocuments": 13,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-fc396f706f55483d",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gpWuxh1_4Cw%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gpWuxh1_4Cw%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b804905a69156261",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fvqEgDSBChE%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fvqEgDSBChE%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b4471408af2752d1",
+      "title": "Paper 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9W_YphuZjmI%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9W_YphuZjmI%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2a79079c7afad5fd",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aaeLwf30Wkw%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aaeLwf30Wkw%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-67fdb8a49b83c740",
+      "title": "Memo 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=50_YOcEOpgA%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=50_YOcEOpgA%3d&tabid=2922&portalid=0&mid=10118&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1422481ee2e45cea",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2m7ZAkdIlbs%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2m7ZAkdIlbs%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7c8fdfe28bac9ed1",
+      "title": "Paper 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June",
+        "November"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=emPQFCQG278%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=emPQFCQG278%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6a8b97213d23f0eb",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TXhaSIpPxIc%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TXhaSIpPxIc%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8f7ea93ca401fa84",
+      "title": "Paper 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3gBDE0HGPXM%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3gBDE0HGPXM%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4950605c83fa4ebb",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=He-fVFj1_RM%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=He-fVFj1_RM%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-747f57dd4a0386e8",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June",
+        "November"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5P84r78PN64%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5P84r78PN64%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cfa17896e5a3387a",
+      "title": "Memo 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June",
+        "November"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4JcdxuJy6a0%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4JcdxuJy6a0%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-799b10a9b9029327",
+      "title": "Memo 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=NB46AZddxLA%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=NB46AZddxLA%3d&tabid=2837&portalid=0&mid=9898&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

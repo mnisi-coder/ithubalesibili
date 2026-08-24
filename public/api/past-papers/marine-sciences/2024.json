@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Marine Sciences",
+    "subjectSlug": "marine-sciences",
+    "year": 2024,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-927a55b21dc977dd",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VHFyT-B9Vpc%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VHFyT-B9Vpc%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Marine Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-db8f0c2017854d9f",
+      "title": "Paper 1 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=O9hcI5lWDMQ%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=O9hcI5lWDMQ%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ed92f3ea46e4f447",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oqwy4iKWVzg%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oqwy4iKWVzg%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Marine Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6b9b95108b63c0de",
+      "title": "Paper 2 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aBYIP3_Ar_U%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aBYIP3_Ar_U%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-80b1e50b09a0fcf7",
+      "title": "Memo 1 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mslTaqPSieQ%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mslTaqPSieQ%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6f833ca450442e67",
+      "title": "Memo 2 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KCUPnzoHB90%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KCUPnzoHB90%3d&tabid=5193&portalid=0&mid=13725&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

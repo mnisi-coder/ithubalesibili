@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Marine Sciences",
+    "subjectSlug": "marine-sciences",
+    "year": 2021,
+    "totalDocuments": 4,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-22f7d2ce2864e601",
+      "title": "Paper 1 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wRI2GegGst8%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wRI2GegGst8%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-218cf4f0dfc510db",
+      "title": "Paper 2 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yrvxBIfBR2o%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yrvxBIfBR2o%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-59648bf031a747d8",
+      "title": "Memo 1 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pdqpTFtnbCY%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pdqpTFtnbCY%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a4bda9736b8877b0",
+      "title": "Memo 2 (English)",
+      "subject": "Marine Sciences",
+      "subjectSlug": "marine-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H4lwORhw6eQ%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H4lwORhw6eQ%3d&tabid=2922&portalid=0&mid=10147&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Marine Sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

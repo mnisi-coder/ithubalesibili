@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiNdebele HL",
+    "subjectSlug": "isindebele-hl",
+    "year": 2008,
+    "totalDocuments": 3,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-6395bc44a1c23200",
+      "title": "Isindebele HL P1",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ld7BuWsHOlA%3d&tabid=694&portalid=0&mid=2634&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ld7BuWsHOlA%3d&tabid=694&portalid=0&mid=2634&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Isindebele HL P1",
+          "sourceSubject": "Isindebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-289e0d6479b7a863",
+      "title": "Isindebele HL P3",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rJth3To1Ohs%3d&tabid=694&portalid=0&mid=2634&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rJth3To1Ohs%3d&tabid=694&portalid=0&mid=2634&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Isindebele HL P3",
+          "sourceSubject": "Isindebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b37995b25ae24a9b",
+      "title": "Isindebele HL P1 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5u_YW6e-Dq0%3d&tabid=694&portalid=0&mid=2634&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5u_YW6e-Dq0%3d&tabid=694&portalid=0&mid=2634&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Isindebele HL P1 memo",
+          "sourceSubject": "Isindebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

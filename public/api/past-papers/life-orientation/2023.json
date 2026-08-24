@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Life Orientation",
+    "subjectSlug": "life-orientation",
+    "year": 2023,
+    "totalDocuments": 4,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-c664f6414f6d4f20",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Life Orientation",
+      "subjectSlug": "life-orientation",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Whot0QPvQqA%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Whot0QPvQqA%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Life Orientation",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4e7e8c98d3b8c641",
+      "title": "Paper 1 (English)",
+      "subject": "Life Orientation",
+      "subjectSlug": "life-orientation",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=L0z6iaN75Vo%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=L0z6iaN75Vo%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Life Orientation",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e1b7b79e664b82a1",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Life Orientation",
+      "subjectSlug": "life-orientation",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=N1py8WpqBEk%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=N1py8WpqBEk%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Life Orientation",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9d7b0572749c1c0a",
+      "title": "Memo 1 (English)",
+      "subject": "Life Orientation",
+      "subjectSlug": "life-orientation",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HcAE0j0zD88%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HcAE0j0zD88%3d&tabid=4682&portalid=0&mid=12678&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Life Orientation",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

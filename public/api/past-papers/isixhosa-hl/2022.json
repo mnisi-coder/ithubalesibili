@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiXhosa HL",
+    "subjectSlug": "isixhosa-hl",
+    "year": 2022,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-6411a0b5cf7b5a86",
+      "title": "IsiXhosa HL P1",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DTQX0fnOgHU%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DTQX0fnOgHU%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P1",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d2bead22db4ee17a",
+      "title": "IsiXhosa HL P2",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ot4HktOnWVY%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ot4HktOnWVY%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P2",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eeb889caa71a3934",
+      "title": "IsiXhosa HL P3",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GNWolAJ5YIc%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GNWolAJ5YIc%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P3",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3ee301584ac031a0",
+      "title": "IsiXhosa HL P1 Nov Memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XxUkS4qnEjU%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XxUkS4qnEjU%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P1 Nov Memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4f3081de83e0ad6a",
+      "title": "IsiXhosa HL P2 Nov Memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4col4f3GxQg%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4col4f3GxQg%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P2 Nov Memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-efcb8d2abea002a3",
+      "title": "IsiXhosa HL P3 Nov Memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JVRg98goehY%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JVRg98goehY%3d&tabid=3294&portalid=0&mid=10955&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P3 Nov Memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6fdaa7bf0a8cb8c9",
+      "title": "IsiXhosa HL P1",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lOqgrwHMYoM%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lOqgrwHMYoM%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P1",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b4cd5ab28e9aeff2",
+      "title": "IsiXhosa HL P2",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u8ky4hbH0s8%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u8ky4hbH0s8%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P2",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-59587ec811fea107",
+      "title": "IsiXhosa HL P3",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XDuMYAmaEJA%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XDuMYAmaEJA%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P3",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1404da558f289e28",
+      "title": "IsiXhosa HL P1 Memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X7bCEC38EK4%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X7bCEC38EK4%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P1 Memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-04fef4b5bebfec20",
+      "title": "IsiXhosa HL P2 Memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IhpI6a3I4Q0%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IhpI6a3I4Q0%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P2 Memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a616741b85f84b14",
+      "title": "IsiXhosa HL P3 Memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J9BPXcPVm4s%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J9BPXcPVm4s%3d&tabid=3138&portalid=0&mid=10545&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P3 Memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

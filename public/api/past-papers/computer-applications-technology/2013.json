@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Computer Applications Technology",
+    "subjectSlug": "computer-applications-technology",
+    "year": 2013,
+    "totalDocuments": 24,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-200c86fcf324e600",
+      "title": "P1 LibreOffice_DATA",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Rc2rX7SFcdQ%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "P1 LibreOffice_DATA",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-33c6a46d73a5120e",
+      "title": "P1 MSOffice_DATA 2003",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u-4YPistLO8%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "P1 MSOffice_DATA 2003",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-260e965da0c27492",
+      "title": "P1 MSOffice_DATA 2007",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YWZ_AJQ_nlA%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "P1 MSOffice_DATA 2007",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-149c56719336ea40",
+      "title": "P1 MSOffice_DATA 2010",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=K2j8SJJspbs%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "P1 MSOffice_DATA 2010",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-45378ff6115b7093",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TYWrtcy0k40%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TYWrtcy0k40%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3dca15fce034f520",
+      "title": "Paper 1 (english)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ToJTSPMgTJ8%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ToJTSPMgTJ8%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (english)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eb776d0a07114479",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Am_QYbYi95A%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Am_QYbYi95A%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5a3187791075b241",
+      "title": "Paper 2 (english)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vHqY9_3v9Vw%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vHqY9_3v9Vw%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (english)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-71e697a7c90f3f73",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=NcyK5VJHIwE%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=NcyK5VJHIwE%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cd6b6d2750d7a57e",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=c1WJuiUCiIw%3d&tabid=568&portalid=0&mid=1526&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=c1WJuiUCiIw%3d&tabid=568&portalid=0&mid=1526&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-15f2b4492fc61900",
+      "title": "Memo 1 (English)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TN0t3wrm5BA%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TN0t3wrm5BA%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9f1e2a94acc1f737",
+      "title": "Memo 2 (English)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=x3_Km8jo0ys%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=x3_Km8jo0ys%3d&tabid=607&portalid=0&mid=1880&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Computer Aplication Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-998caf457ce18ead",
+      "title": "P1 LibreOffice_DATA",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cX_UdHn3jL0%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "P1 LibreOffice_DATA",
+          "sourceSubject": "Computer Application Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-02410eea24c8bc30",
+      "title": "P1 MSOffice_DATA 2003",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WfQk7Uv9ehg%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "P1 MSOffice_DATA 2003",
+          "sourceSubject": "Computer Application Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-78a0f677d404cb55",
+      "title": "P1 MSOffice_DATA 2007",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5pNYXy_gmBE%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "P1 MSOffice_DATA 2007",
+          "sourceSubject": "Computer Application Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-10c87fb112eccf95",
+      "title": "P1 MSOffice_DATA 2010",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": null,
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X0NtknkvEJk%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "P1 MSOffice_DATA 2010",
+          "sourceSubject": "Computer Application Technology",
+          "language": null,
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4b91e04f03a2c193",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-1wViBTXrdE%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-1wViBTXrdE%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-abcfdf62b1f45b95",
+      "title": "Paper 1 (english)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HuzesFXfq-U%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HuzesFXfq-U%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (english)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-22c36d0f0fa24aed",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XTtMdGGYQqY%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XTtMdGGYQqY%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-210a9caece5d79b7",
+      "title": "Paper 2 (english)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AMs_O_W0qmI%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AMs_O_W0qmI%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (english)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6b02bebd3a67a440",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Cuf1ek-I7s0%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Cuf1ek-I7s0%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-112505204d3a7bfe",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iBSty6SM5K4%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iBSty6SM5K4%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-170e5972aa7263ba",
+      "title": "Memo 1 (English)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tQYrMEeWXw4%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tQYrMEeWXw4%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5f7e0dac6bf91aef",
+      "title": "Memo 2 (English)",
+      "subject": "Computer Applications Technology",
+      "subjectSlug": "computer-applications-technology",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7RUdcvxm-g4%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7RUdcvxm-g4%3d&tabid=584&portalid=0&mid=1661&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Computer Application Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

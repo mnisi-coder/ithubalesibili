@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Physical Sciences",
+    "subjectSlug": "physical-sciences",
+    "year": 2021,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-e8752cd76036247b",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KtqBRunXGFg%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KtqBRunXGFg%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-03930ae4978bc815",
+      "title": "Paper 1 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=unBWzCuezsM%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=unBWzCuezsM%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ab464dc447d1caf6",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AajTTycG078%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AajTTycG078%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8a242198fef1bc29",
+      "title": "Paper 2 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oI4BAzXUMNA%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oI4BAzXUMNA%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2fbaa76a7494c4db",
+      "title": "Memo 1 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VCtYr0giXYw%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VCtYr0giXYw%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-16164c666b9c6f7c",
+      "title": "Memo 2 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gmvfHOKfxws%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gmvfHOKfxws%3d&tabid=2922&portalid=0&mid=10138&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8bb36a1a7df59e42",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e6bT2tMISQ0%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e6bT2tMISQ0%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6f41d97111146fa6",
+      "title": "Paper 1 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fwuKbvYVeLA%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fwuKbvYVeLA%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-99edf0acf6032d56",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Dzf4w_go8as%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Dzf4w_go8as%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-74f5172d0779db96",
+      "title": "Paper 2 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9IngEp8UnPg%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9IngEp8UnPg%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1b87bbea75683811",
+      "title": "Memo 1 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S7FjUU2IRHo%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S7FjUU2IRHo%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2185b00bf9120f9f",
+      "title": "Memo 2 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kg9Cg7DlpSQ%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kg9Cg7DlpSQ%3d&tabid=2837&portalid=0&mid=9918&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

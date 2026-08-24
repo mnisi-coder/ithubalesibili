@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiNdebele SAL",
+    "subjectSlug": "isindebele-sal",
+    "year": 2024,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-e1d9785b643c0e56",
+      "title": "IsiNdebele SAL P1",
+      "subject": "IsiNdebele SAL",
+      "subjectSlug": "isindebele-sal",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gCFaFdvwwo8%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gCFaFdvwwo8%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele SAL P1",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-269d1ef19a5ae169",
+      "title": "IsiNdebele SAL P2",
+      "subject": "IsiNdebele SAL",
+      "subjectSlug": "isindebele-sal",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J_V7KjH1OlQ%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J_V7KjH1OlQ%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele SAL P2",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c9d973e591970f74",
+      "title": "IsiNdebele SAL P3",
+      "subject": "IsiNdebele SAL",
+      "subjectSlug": "isindebele-sal",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J7Z68uZDmXQ%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J7Z68uZDmXQ%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele SAL P3",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a8b2657ada330e9a",
+      "title": "IsiNdebele SAL P1 Memo",
+      "subject": "IsiNdebele SAL",
+      "subjectSlug": "isindebele-sal",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9pp-Uw3JT7I%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9pp-Uw3JT7I%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele SAL P1 Memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-41bba1c967cfe746",
+      "title": "IsiNdebele SAL P2 Memo",
+      "subject": "IsiNdebele SAL",
+      "subjectSlug": "isindebele-sal",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=y4LdZkODHoM%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=y4LdZkODHoM%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele SAL P2 Memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-325e19a3e463818b",
+      "title": "IsiNdebele SAL P3 Memo",
+      "subject": "IsiNdebele SAL",
+      "subjectSlug": "isindebele-sal",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=glXUZf54PgI%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=glXUZf54PgI%3d&tabid=5193&portalid=0&mid=13692&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele SAL P3 Memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

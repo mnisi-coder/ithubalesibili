@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Dramatic Arts",
+    "subjectSlug": "dramatic-arts",
+    "year": 2025,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-4826b78990549fbb",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=s7HuphCrtjI%3d&tabid=5742&portalid=0&mid=14835&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=s7HuphCrtjI%3d&tabid=5742&portalid=0&mid=14835&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9713a51b5c03f3f6",
+      "title": "Memo 1 (English)",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TBnDgUJOrhU%3d&tabid=5742&portalid=0&mid=14835&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TBnDgUJOrhU%3d&tabid=5742&portalid=0&mid=14835&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-32fc857295ff0a37",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fdc4OH3kaTg%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fdc4OH3kaTg%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c2b22cf7b0bd32ac",
+      "title": "Paper 1 (English)",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=O0k_fM4ibKo%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=O0k_fM4ibKo%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-417bd28ddc122ec8",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BWp5sBlYxWw%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BWp5sBlYxWw%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7a312f6090b910be",
+      "title": "Memo 1 (English)",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E137q34nD2k%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E137q34nD2k%3d&tabid=5475&portalid=0&mid=14234&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Dramatic Arts",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

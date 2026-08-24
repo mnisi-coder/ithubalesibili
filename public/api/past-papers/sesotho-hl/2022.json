@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sesotho HL",
+    "subjectSlug": "sesotho-hl",
+    "year": 2022,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-bf9d83bd988d17ac",
+      "title": "Sesotho HL P1",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aykaXqGsWpo%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aykaXqGsWpo%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-11fe8d6b6ce56298",
+      "title": "Sesotho HL P2",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8MMWjaKfbGU%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8MMWjaKfbGU%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-95c2f05b5c1dee4b",
+      "title": "Sesotho HL P3",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RISmCedBvYQ%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RISmCedBvYQ%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-52c3560996532886",
+      "title": "Sesotho HL P1 Nov Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aZV6KBh1FLo%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aZV6KBh1FLo%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1 Nov Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6dbe5aaa649c422b",
+      "title": "Sesotho HL P2 Nov Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IiTDp8HtJlg%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IiTDp8HtJlg%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2 Nov Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f993f70eba9c9ad0",
+      "title": "Sesotho HL P3 Nov Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=07B1aypdYl8%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=07B1aypdYl8%3d&tabid=3294&portalid=0&mid=10960&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3 Nov Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5df6f6d1c94cdcaf",
+      "title": "Sesotho HL P1",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mS9qphz7tog%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mS9qphz7tog%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5ae4ef4692dba7d6",
+      "title": "Sesotho HL P2",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=46i8LjJX49o%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=46i8LjJX49o%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cc1b338e952545e5",
+      "title": "Sesotho HL P3",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Li8sMpWcJkM%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Li8sMpWcJkM%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c500555c05d4fd1c",
+      "title": "Sesotho HL P1 Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5fgaOYnULzI%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5fgaOYnULzI%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-48a0801adcdc0173",
+      "title": "Sesotho HL P2 Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hq2hwUykVNY%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hq2hwUykVNY%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-409d7b6233d2c6aa",
+      "title": "Sesotho HL P3 Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_TIPUB_Z7wc%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_TIPUB_Z7wc%3d&tabid=3138&portalid=0&mid=10548&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

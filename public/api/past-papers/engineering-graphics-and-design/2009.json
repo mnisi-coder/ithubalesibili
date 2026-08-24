@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Engineering Graphics and Design",
+    "subjectSlug": "engineering-graphics-and-design",
+    "year": 2009,
+    "totalDocuments": 4,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-c0b63054bd91147c",
+      "title": "Paper 1 (English & Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gjLdKUOHei4%3d&tabid=677&portalid=0&mid=2540&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English & Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c050317b372e67cc",
+      "title": "Paper 2 (English & Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=86fqoPyT_7k%3d&tabid=677&portalid=0&mid=2540&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English & Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-92dfc1ccee352cc8",
+      "title": "Memo 1 (English & Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xjt6uZWaKDo%3d&tabid=677&portalid=0&mid=2540&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English & Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-10a19c08c8831574",
+      "title": "Memo 2 (English & Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JJ_mMCV5ylM%3d&tabid=677&portalid=0&mid=2540&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English & Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

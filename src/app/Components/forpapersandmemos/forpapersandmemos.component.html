@@ -1,8 +1,8 @@
-<main class="papers-page">
+<main class="papers-page detail-page">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a routerLink="/">Home</a>
     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-    <a routerLink="/Subjects">Exam Papers</a>
+    <a routerLink="/subjects">Exam Papers</a>
     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
     <a [routerLink]="['/subject', subjectName]">{{ subjectName }}</a>
     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
@@ -14,104 +14,79 @@
     Back to available years
   </a>
 
-  <header class="page-header">
-    <span>Grade 12 NSC resources</span>
+  <header class="page-header resource-page-header">
+    <span>Official DBE resources</span>
     <h1>{{ subjectName }}</h1>
-    <p>{{ year }} examination papers, memos and supporting documents</p>
-    <div class="resource-summary" *ngIf="papers.length">
-      <strong>{{ resourceCount }}</strong>
-      <span>{{ resourceCount === 1 ? 'document available' : 'documents available' }}</span>
+    <p>{{ year }} examination papers, memoranda and supporting documents</p>
+    <div class="resource-summary" *ngIf="!loading && !loadError">
+      <strong>{{ papers.length }}</strong>
+      <span>{{ papers.length === 1 ? 'unique document' : 'unique documents' }}</span>
     </div>
   </header>
 
-  <section class="paper-list" *ngIf="papers.length; else noPapers" aria-label="Available examination resources">
-    <article class="paper-block" *ngFor="let paper of papers">
-      <header class="paper-heading">
-        <div>
-          <span class="paper-label">{{ paper.paper }}</span>
-          <h2>{{ subjectName }} {{ paper.paper }}</h2>
-        </div>
-        <div class="paper-meta">
-          <span><i class="fa-solid fa-calendar" aria-hidden="true"></i>{{ paper.session }} {{ paper.year }}</span>
-          <span><i class="fa-solid fa-language" aria-hidden="true"></i>{{ paper.language }}</span>
-        </div>
-      </header>
-
-      <div class="file-grid">
-        <a
-          *ngIf="isValidResourceUrl(paper.url)"
-          [href]="paper.url"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="file-card question-paper"
-        >
-          <span class="file-icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></span>
-          <span><strong>Question Paper</strong><small>Open DBE document</small></span>
-          <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
-        </a>
-
-        <a
-          *ngIf="isValidResourceUrl(paper.memo)"
-          [href]="paper.memo"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="file-card memo"
-        >
-          <span class="file-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></span>
-          <span><strong>Memo</strong><small>Open marking guide</small></span>
-          <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
-        </a>
-
-        <a
-          *ngIf="isValidResourceUrl(paper.answerbook)"
-          [href]="paper.answerbook"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="file-card supporting"
-        >
-          <span class="file-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
-          <span><strong>Answer Book</strong><small>Open supporting file</small></span>
-          <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
-        </a>
-
-        <a
-          *ngIf="isValidResourceUrl(paper.annexure)"
-          [href]="paper.annexure"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="file-card supporting"
-        >
-          <span class="file-icon"><i class="fa-solid fa-paperclip" aria-hidden="true"></i></span>
-          <span><strong>Annexure</strong><small>Open supporting file</small></span>
-          <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
-        </a>
-
-        <a
-          *ngIf="isValidResourceUrl(paper.addendum)"
-          [href]="paper.addendum"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="file-card supporting"
-        >
-          <span class="file-icon"><i class="fa-solid fa-paperclip" aria-hidden="true"></i></span>
-          <span><strong>Addendum</strong><small>Open supporting file</small></span>
-          <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
-        </a>
-      </div>
-    </article>
+  <section class="status-state" *ngIf="loading" aria-live="polite">
+    <span class="loading-spinner" aria-hidden="true"></span>
+    <h2>Loading examination documents</h2>
+    <p>Retrieving the latest prepared DBE paper directory.</p>
   </section>
 
-  <ng-template #noPapers>
-    <section class="empty-state">
-      <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
-      <h2>No papers available</h2>
-      <p>There are no paper records for {{ subjectName }} in {{ year }}.</p>
-      <a [routerLink]="['/subject', subjectName]">Choose another year</a>
-    </section>
-  </ng-template>
+  <section class="status-state error-state" *ngIf="!loading && loadError" role="alert">
+    <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+    <h2>We could not load these papers</h2>
+    <p>Please try again. The official DBE links have not been changed.</p>
+    <button type="button" (click)="loadPapers()">Try again</button>
+  </section>
 
-  <aside class="source-notice" *ngIf="papers.length">
-    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-    <p>Documents open on the South African Department of Basic Education website in a new tab.</p>
+  <section
+    class="paper-list"
+    *ngIf="!loading && !loadError && paperGroups.length"
+    aria-label="Available examination resources"
+  >
+    <section class="session-group" *ngFor="let group of paperGroups">
+      <header class="session-heading">
+        <div>
+          <span>Examination session</span>
+          <h2>{{ group.session }}</h2>
+        </div>
+        <strong>{{ group.papers.length }} {{ group.papers.length === 1 ? 'document' : 'documents' }}</strong>
+      </header>
+
+      <div class="document-grid">
+        <a
+          *ngFor="let paper of group.papers; trackBy: trackByPaperId"
+          [href]="documentUrl(paper)"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="document-card"
+          [ngClass]="documentClass(paper.documentType)"
+        >
+          <span class="file-icon"><i class="fa-solid" [ngClass]="documentIcon(paper.documentType)" aria-hidden="true"></i></span>
+          <span class="document-copy">
+            <span class="document-type">{{ paper.documentTypeLabel }}</span>
+            <strong>{{ paper.title }}</strong>
+            <span class="document-meta">
+              <span *ngIf="paper.language"><i class="fa-solid fa-language" aria-hidden="true"></i>{{ paper.language }}</span>
+              <span *ngIf="paper.paperNumber"><i class="fa-solid fa-file" aria-hidden="true"></i>Paper {{ paper.paperNumber }}</span>
+            </span>
+          </span>
+          <span class="official-link">Open on DBE <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+        </a>
+      </div>
+    </section>
+  </section>
+
+  <section class="status-state" *ngIf="!loading && !loadError && !paperGroups.length">
+    <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+    <h2>No papers available</h2>
+    <p>There are no prepared paper records for {{ subjectName }} in {{ year }}.</p>
+    <a [routerLink]="['/subject', subjectName]">Choose another year</a>
+  </section>
+
+  <aside class="source-notice" *ngIf="!loading && !loadError && papers.length">
+    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+    <div>
+      <strong>Official source</strong>
+      <p>Every document opens directly on the South African Department of Basic Education website. Duplicate file links are shown only once.</p>
+    </div>
   </aside>
 </main>

@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Xitsonga HL",
+    "subjectSlug": "xitsonga-hl",
+    "year": 2018,
+    "totalDocuments": 17,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-f70d3c72ce756cf1",
+      "title": "Xitsonga HL P1",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zEHxJYMfAW4%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zEHxJYMfAW4%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P1",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P1 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-208d53754bc0fea3",
+      "title": "Xitsonga HL P2",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZrNBmfuk4uw%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZrNBmfuk4uw%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P2",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b37bc53ddd49d21a",
+      "title": "Xitsonga HL P3",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ulqwFp_p6sU%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ulqwFp_p6sU%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P3",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-633f10a11ce7dadc",
+      "title": "Xitsonga HL P2 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-x6sStuJGFM%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-x6sStuJGFM%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P2 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ae4bdaeabab00475",
+      "title": "Xitsonga HL P3 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qVKx8M7g3l8%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qVKx8M7g3l8%3d&tabid=2268&portalid=0&mid=7329&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P3 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c86abe70f76737da",
+      "title": "Xitsonga HL P1",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7CRU8j2xApI%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7CRU8j2xApI%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P1",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7f2120aa9016db22",
+      "title": "Xitsonga HL P2",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RpAFayZvvi4%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RpAFayZvvi4%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P2",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6615d9c9ea39fe5e",
+      "title": "Xitsonga HL P3",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YzX48x2pKZ8%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YzX48x2pKZ8%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P3",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0d8ce919c5ef8969",
+      "title": "Xitsonga HL P1 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vGNdAMnhrtI%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vGNdAMnhrtI%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P1 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-73a4bc21224636b6",
+      "title": "Xitsonga HL P2 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PV4QFEuON-c%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PV4QFEuON-c%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P2 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-69011facafb1d2c2",
+      "title": "Xitsonga HL P3 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KcMUK8iNaw8%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KcMUK8iNaw8%3d&tabid=2182&portalid=0&mid=8241&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P3 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-afcb8310e35d68f4",
+      "title": "Xitsonga HL P1 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7SCvZn0_oWM%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7SCvZn0_oWM%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Xitsonga HL P1 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-82a6f0276e65fb1a",
+      "title": "Xitsonga HL P2 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mm8h4RRUPcE%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mm8h4RRUPcE%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Xitsonga HL P2 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-11b2445fd8d83386",
+      "title": "Xitsonga HL P3 Memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OwrseP_ICVo%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OwrseP_ICVo%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Xitsonga HL P3 Memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bf37c9e94349f1c0",
+      "title": "Xitsonga HL P1",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Xitsonga",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SEK_hIKnOsA%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SEK_hIKnOsA%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Xitsonga HL P1",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-dab8ad22dfdec097",
+      "title": "Xitsonga HL P2",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Xitsonga",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YcINN5nkir4%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YcINN5nkir4%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Xitsonga HL P2",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P2",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6eda2659056f355f",
+      "title": "Xitsonga HL P3",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9POtbpAcNYM%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9POtbpAcNYM%3d&tabid=1920&portalid=0&mid=7574&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Xitsonga HL P3",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    }
+  ]
+}

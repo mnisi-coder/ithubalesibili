@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiZulu HL",
+    "subjectSlug": "isizulu-hl",
+    "year": 2018,
+    "totalDocuments": 18,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-b4f27d03fcfdde31",
+      "title": "IsiZulu HL P1",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=31qzwp5eOFA%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=31qzwp5eOFA%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c0c0388b6d8bcc35",
+      "title": "IsiZulu HL P2",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_lMNg5CUPlQ%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_lMNg5CUPlQ%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-66865eca26449859",
+      "title": "IsiZulu HL P3",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=soVm-Pzmi9Q%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=soVm-Pzmi9Q%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-71bb6422b3123605",
+      "title": "IsiZulu HL P1 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eniZQBLLmLs%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eniZQBLLmLs%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fc95223817f9489e",
+      "title": "IsiZulu HL P2 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z_Wmf46TewI%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z_Wmf46TewI%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4b896340a15e1cab",
+      "title": "IsiZulu HL P3 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=65Ql56MP7Jk%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=65Ql56MP7Jk%3d&tabid=2268&portalid=0&mid=8378&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-896b191bbd1d9e80",
+      "title": "IsiZulu HL P1",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EjOg5B4a74Y%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EjOg5B4a74Y%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-06488c328119e23d",
+      "title": "IsiZulu HL P2",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X2wd1bbgruo%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X2wd1bbgruo%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a0384af4df3b95a2",
+      "title": "IsiZulu HL P3",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4mj_hVu6Okg%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4mj_hVu6Okg%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-615e743dd2349750",
+      "title": "IsiZulu HL P1 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PEz-ieNwCYI%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PEz-ieNwCYI%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-65a3c8be88e2aadc",
+      "title": "IsiZulu HL P2 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VGF0Q7y6OBI%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VGF0Q7y6OBI%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-12b6365b0958ae3e",
+      "title": "IsiZulu HL P3 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HVaDvQeei7Y%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HVaDvQeei7Y%3d&tabid=2182&portalid=0&mid=8235&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bd7f34921bb92c86",
+      "title": "IsiZulu HL P1 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=n7Y1672x4wY%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=n7Y1672x4wY%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "IsiZulu HL P1 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-50d1024641d98cc6",
+      "title": "IsiZulu HL P2 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CjXBZhdRVB0%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CjXBZhdRVB0%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "IsiZulu HL P2 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-741df5c666c4bc83",
+      "title": "IsiZulu HL P3 memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=frfUtl-93tg%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=frfUtl-93tg%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "IsiZulu HL P3 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c3df2aed7ca45386",
+      "title": "IsiZulu HL P1",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oIOzrKBaHg4%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oIOzrKBaHg4%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "IsiZulu HL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1bab58bc49eb802b",
+      "title": "IsiZulu HL P2",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=upgKo9XiB6U%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=upgKo9XiB6U%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "IsiZulu HL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-61ba8ba1333fd43a",
+      "title": "IsiZulu HL P3",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R0haevhLwHs%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R0haevhLwHs%3d&tabid=1920&portalid=0&mid=7568&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "IsiZulu HL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    }
+  ]
+}

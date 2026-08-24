@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiZulu HL",
+    "subjectSlug": "isizulu-hl",
+    "year": 2023,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-4c28e01ef23f0120",
+      "title": "IsiZulu HL P1",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BfP-rQiQs-E%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BfP-rQiQs-E%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a50e201191e21424",
+      "title": "IsiZulu HL P2",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-gtiQUc_iws%3d&tabid=5193&portalid=0&mid=13694&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-gtiQUc_iws%3d&tabid=5193&portalid=0&mid=13694&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e09700b29d792324",
+      "title": "IsiZulu HL P3",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sIjTCbBClmM%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sIjTCbBClmM%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-323673ba55402c29",
+      "title": "IsiZulu HL P1 Nov Memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EVNdCRXqH64%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EVNdCRXqH64%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1 Nov Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f7ad5d5f3f1d8dee",
+      "title": "IsiZulu HL P2 Nov Memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IE6dyOusrzs%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IE6dyOusrzs%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2 Nov Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-667a94aee53893ca",
+      "title": "IsiZulu HL P3 Nov Memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fF-m2kxtt-I%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fF-m2kxtt-I%3d&tabid=4682&portalid=0&mid=12651&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3 Nov Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bd056d0fc47a88ca",
+      "title": "IsiZulu HL P1",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2023 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BQ8PPu5DSkw%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BQ8PPu5DSkw%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2023 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0c89184b9cf730f3",
+      "title": "IsiZulu HL P2",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2023 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zkE45YlGa5Y%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zkE45YlGa5Y%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2023 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-115df05e3dd2d29d",
+      "title": "IsiZulu HL P3",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2023 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PALSRcqIXWc%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PALSRcqIXWc%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2023 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c1af7a78ff7be53b",
+      "title": "IsiZulu HL P1 Memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2023 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=swCvi52Src0%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=swCvi52Src0%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2023 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P1 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2dd5901cf7e8a57d",
+      "title": "IsiZulu HL P2 Memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2023 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oKml_zsYYVg%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oKml_zsYYVg%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2023 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P2 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2a7374ca2cfab1e1",
+      "title": "IsiZulu HL P3 Memo",
+      "subject": "IsiZulu HL",
+      "subjectSlug": "isizulu-hl",
+      "year": 2023,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2023 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ERKazPYhQMY%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ERKazPYhQMY%3d&tabid=4504&portalid=0&mid=12287&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2023 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu HL P3 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

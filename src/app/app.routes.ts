@@ -21,8 +21,13 @@ export const routes: Routes = [
   },
   {
     title: 'Grade 12 Exam Papers | Second Chance Directory',
-    path: 'Subjects',
+    path: 'subjects',
     component: SubjectsComponent
+  },
+  {
+    path: 'Subjects',
+    pathMatch: 'full',
+    redirectTo: 'subjects'
   },
   {
     title: 'Choose an Exam Year | Second Chance Directory',

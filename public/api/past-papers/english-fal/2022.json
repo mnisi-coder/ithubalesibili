@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "English FAL",
+    "subjectSlug": "english-fal",
+    "year": 2022,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-365626c05b13a448",
+      "title": "English FAL P1",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6u3vvGSi-40%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6u3vvGSi-40%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P1",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8e5a07ba3bec78d5",
+      "title": "English FAL P2",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7MabwVLlFcQ%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7MabwVLlFcQ%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P2",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a17d0bc9b5b49572",
+      "title": "English FAL P3",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ns8HTEUGA1I%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ns8HTEUGA1I%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P3",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4c30d44777d2b6e7",
+      "title": "English FAL P1 memo",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0ZliKzsBgO4%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0ZliKzsBgO4%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P1 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a4cc2926f3d45d7d",
+      "title": "English FAL P2 memo",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KQho1knQKBc%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KQho1knQKBc%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P2 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0acc6b6b42831145",
+      "title": "English FAL P3 memo",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S9hBApRWNOY%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S9hBApRWNOY%3d&tabid=3294&portalid=0&mid=10953&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P3 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-32fd9c0668e09fe6",
+      "title": "English FAL P1",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fiIw1wWa3oI%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fiIw1wWa3oI%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P1",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ba5e3f4b91e77dd1",
+      "title": "English FAL P2",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nInGapvnd5w%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nInGapvnd5w%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P2",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f5ef792c494d0c73",
+      "title": "English FAL P3",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZQTKhllkuXs%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZQTKhllkuXs%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P3",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e8b9200e0e3cedc3",
+      "title": "English FAL P1 memo",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ukoQeBntVlo%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ukoQeBntVlo%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P1 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f103c23cb8a52e16",
+      "title": "English FAL P2 memo",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EmCwxavjjMo%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EmCwxavjjMo%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P2 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3859f4700e172d41",
+      "title": "English FAL P3 memo",
+      "subject": "English FAL",
+      "subjectSlug": "english-fal",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t-sT5xOzBcs%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t-sT5xOzBcs%3d&tabid=3138&portalid=0&mid=10543&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "English FAL P3 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

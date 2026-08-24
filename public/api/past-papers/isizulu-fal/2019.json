@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiZulu FAL",
+    "subjectSlug": "isizulu-fal",
+    "year": 2019,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-269844a7f7b6663b",
+      "title": "IsiZulu FAL P1",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=laKWA1kJ09k%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=laKWA1kJ09k%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4ba646b633e2441e",
+      "title": "IsiZulu FAL P2",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H9uwYNBP-zo%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H9uwYNBP-zo%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f9d8cdabab26a1c5",
+      "title": "IsiZulu FAL P3",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UJSpIM23WMo%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UJSpIM23WMo%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4e4877e52b403fb5",
+      "title": "IsiZulu FAL P1 Nov Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t7RtMePmz2Q%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t7RtMePmz2Q%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1 Nov Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5d308d5560ef99ed",
+      "title": "IsiZulu FAL P2 Nov Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3Ik33KFoE84%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3Ik33KFoE84%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2 Nov Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2f0554b1918a6f3c",
+      "title": "IsiZulu FAL P3 Nov 2019 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WtxriSshS9A%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WtxriSshS9A%3d&tabid=2556&portalid=0&mid=9030&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3 Nov 2019 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ca1c9b992c9e0ba5",
+      "title": "IsiZulu FAL P1",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vnctOBQvAfQ%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vnctOBQvAfQ%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-aaf6ba1b3140d461",
+      "title": "IsiZulu FAL P2",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JVoWqoAupPI%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JVoWqoAupPI%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4a720d04f9653be3",
+      "title": "IsiZulu FAL P3",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CJose4i779o%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CJose4i779o%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9cf14e99931c6717",
+      "title": "IsiZulu FAL P1 memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nxR7mbvJczY%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nxR7mbvJczY%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eedf6a82407f2732",
+      "title": "IsiZulu FAL P2 memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OgRPZot0waE%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OgRPZot0waE%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b192012db07462ce",
+      "title": "IsiZulu FAL P3 memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=87veZ80SAE0%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=87veZ80SAE0%3d&tabid=2468&portalid=0&mid=8913&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3 memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

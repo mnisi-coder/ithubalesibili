@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Business Studies",
+    "subjectSlug": "business-studies",
+    "year": 2025,
+    "totalDocuments": 16,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-8ac8f5ad1b27cb62",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yGKQ3GEYkQU%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yGKQ3GEYkQU%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-87dd91c80558164e",
+      "title": "Paper 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UZMoZkUl42g%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UZMoZkUl42g%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-29bd1bdd943d62d2",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bM-ZzLjF_mI%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bM-ZzLjF_mI%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-66df428da3a17ccd",
+      "title": "Paper 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=exxYQ15vBPs%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=exxYQ15vBPs%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-70e2e698a101a2d7",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3Dzr0tRgwyc%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3Dzr0tRgwyc%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-29e1dc4e2743923f",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LlderxIdfJA%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LlderxIdfJA%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b6f129a63b7a2690",
+      "title": "Memo 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IAKtVCrlBaw%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IAKtVCrlBaw%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-459a158d40ed8a12",
+      "title": "Memo 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mPciP6R-yfQ%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mPciP6R-yfQ%3d&tabid=5742&portalid=0&mid=14829&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ff65259588b42e46",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=01ReJf8iWrE%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=01ReJf8iWrE%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bd7bfbe2e9186f9c",
+      "title": "Paper 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EEjhsaLif7Y%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EEjhsaLif7Y%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b933bc36e339c162",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VPifE068UFY%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VPifE068UFY%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-dbbeb2283be8cd94",
+      "title": "Paper 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IAfD1QAWisQ%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IAfD1QAWisQ%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-543ad806e43e52a0",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tDocjh99mIo%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tDocjh99mIo%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5b06d430d2fc69cf",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mQpYiZdSEP4%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mQpYiZdSEP4%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6bbbee94ed1cf1bf",
+      "title": "Memo 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YNkg9hhRDsM%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YNkg9hhRDsM%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a9b30d906ac8dfb3",
+      "title": "Memo 2 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UuuHnMKxiGU%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UuuHnMKxiGU%3d&tabid=5475&portalid=0&mid=14228&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

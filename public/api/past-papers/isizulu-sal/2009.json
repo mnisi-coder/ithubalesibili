@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiZulu SAL",
+    "subjectSlug": "isizulu-sal",
+    "year": 2009,
+    "totalDocuments": 5,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-ea2b39cbd0f02c49",
+      "title": "IsiZulu SAL P1 (Gauteng)",
+      "subject": "IsiZulu SAL",
+      "subjectSlug": "isizulu-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rtETQo14gYs%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rtETQo14gYs%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu SAL P1 (Gauteng)",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b6644cf6b7f9c174",
+      "title": "IsiZulu SAL P1 (KwaZulu Natal)",
+      "subject": "IsiZulu SAL",
+      "subjectSlug": "isizulu-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FjJRY-_Yk2w%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FjJRY-_Yk2w%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu SAL P1 (KwaZulu Natal)",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a27997f1720cc9cd",
+      "title": "IsiZulu SAL P2",
+      "subject": "IsiZulu SAL",
+      "subjectSlug": "isizulu-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yjyal1D0A9Q%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yjyal1D0A9Q%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu SAL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-96012506439a5ab5",
+      "title": "IsiZulu SAL P1 (Gauteng) memo",
+      "subject": "IsiZulu SAL",
+      "subjectSlug": "isizulu-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dB7g8qMTPUk%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dB7g8qMTPUk%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu SAL P1 (Gauteng) memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fc694d92a8538dac",
+      "title": "IsiZulu SAL P1 (KwaZulu Natal) memo",
+      "subject": "IsiZulu SAL",
+      "subjectSlug": "isizulu-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u02iWnVjvYI%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u02iWnVjvYI%3d&tabid=677&portalid=0&mid=2553&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu SAL P1 (KwaZulu Natal) memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

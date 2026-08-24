@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Physical Sciences",
+    "subjectSlug": "physical-sciences",
+    "year": 2008,
+    "totalDocuments": 2,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-a2dec387a6125720",
+      "title": "Physical Science P1 Afrikaans",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eThLRbqks1E%3d&tabid=694&portalid=0&mid=2677&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eThLRbqks1E%3d&tabid=694&portalid=0&mid=2677&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Physical Science P1 Afrikaans",
+          "sourceSubject": "Physical Science",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e385b97d1f7ef83f",
+      "title": "Physical Science P1 English",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4moPmJeZcYc%3d&tabid=694&portalid=0&mid=2677&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4moPmJeZcYc%3d&tabid=694&portalid=0&mid=2677&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Physical Science P1 English",
+          "sourceSubject": "Physical Science",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    }
+  ]
+}

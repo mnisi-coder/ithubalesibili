@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiZulu FAL",
+    "subjectSlug": "isizulu-fal",
+    "year": 2025,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-bac39957a05225c0",
+      "title": "IsiZulu FAL P1",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vHmwP9I8EQI%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vHmwP9I8EQI%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-163095b22f0e33f9",
+      "title": "IsiZulu FAL P2",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-jZAtefXtv0%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-jZAtefXtv0%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4f38e9260f6a0a90",
+      "title": "IsiZulu FAL P3",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DG9XvhJblMM%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DG9XvhJblMM%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e25847f0cd2694b8",
+      "title": "IsiZulu FAL P1 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xEobfSUqxi8%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xEobfSUqxi8%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-197e191072bbbc76",
+      "title": "IsiZulu FAL P2 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=j-MKQ39IWgU%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=j-MKQ39IWgU%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b7471f41585f4dae",
+      "title": "IsiZulu FAL P3 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=n2fQcIZnDA0%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=n2fQcIZnDA0%3d&tabid=5742&portalid=0&mid=14816&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eb9963c2a2bec8b8",
+      "title": "IsiZulu FAL P1",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=b-gQdK56XTA%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=b-gQdK56XTA%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-29b8151b8fdec3d7",
+      "title": "IsiZulu FAL P2",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WT6gHVfN_Xk%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WT6gHVfN_Xk%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b9a4e1ce2b1544d5",
+      "title": "IsiZulu FAL P3",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6Sym0pStb0Y%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6Sym0pStb0Y%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8a6b9d6f3e331284",
+      "title": "IsiZulu FAL P1 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=92fCmQy-wMI%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=92fCmQy-wMI%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P1 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a3ee712003484555",
+      "title": "IsiZulu FAL P2 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tE1H3LfFUgc%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tE1H3LfFUgc%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P2 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e655f227ddb11ca1",
+      "title": "IsiZulu FAL P3 Memo",
+      "subject": "IsiZulu FAL",
+      "subjectSlug": "isizulu-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiZulu",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M452dPuJ3io%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M452dPuJ3io%3d&tabid=5475&portalid=0&mid=14215&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "IsiZulu FAL P3 Memo",
+          "sourceSubject": "IsiZulu",
+          "language": "isiZulu",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

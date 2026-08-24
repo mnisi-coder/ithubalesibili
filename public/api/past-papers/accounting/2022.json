@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Accounting",
+    "subjectSlug": "accounting",
+    "year": 2022,
+    "totalDocuments": 24,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-70dc3ee0e99b6685",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BggUMA2aXbY%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BggUMA2aXbY%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ef2bdba986b8af14",
+      "title": "Paper 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l3HgEye_Xg8%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l3HgEye_Xg8%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-51ac66ce6a4ca5f7",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ci-4Fzp1IXg%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ci-4Fzp1IXg%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2e1c0234df439114",
+      "title": "Paper 2 Answerbook (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=omhQm7R9ZJ8%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=omhQm7R9ZJ8%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b852b8b16faa436d",
+      "title": "Paper 2 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rEzVzZbaHTs%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rEzVzZbaHTs%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9bfc4025d1e6ae3b",
+      "title": "Paper 2 Answerbook (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sUL2QnVW1UU%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sUL2QnVW1UU%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ef1251bd8e386891",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zfxqFgufx8I%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zfxqFgufx8I%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1248505ac910ebcb",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1-fu4G7Dp9A%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1-fu4G7Dp9A%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2e9e97a962a2e0bd",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QETFpjNQdhk%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QETFpjNQdhk%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0c06166bedff10b3",
+      "title": "Memo 2 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UBKD-yD_fPQ%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UBKD-yD_fPQ%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-52cacbcd49bcef06",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aTyzWKS5VfU%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aTyzWKS5VfU%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0aa45224120d0a41",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2022 NSC November Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lnsDKx7b2zA%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lnsDKx7b2zA%3d&tabid=3294&portalid=0&mid=10965&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2022 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=3294&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d4a0d7b9fc9b2117",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IGokQb_vBxY%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IGokQb_vBxY%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ab6ee9806d79c378",
+      "title": "Paper 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WSVz7ecVKYs%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WSVz7ecVKYs%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e728ca12936d48d4",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yDETcMAA1Nc%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yDETcMAA1Nc%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-15a4fef8866da151",
+      "title": "Paper 2 Answerbook (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XUARJvGGR1M%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XUARJvGGR1M%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8c8feeae3366651b",
+      "title": "Paper 2 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=K5DEyUwUVOI%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=K5DEyUwUVOI%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fbecc66017478f01",
+      "title": "Paper 2 Answerbook (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M9S8nveGHS0%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M9S8nveGHS0%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-388676c80b0f89f7",
+      "title": "Memo 1 ( Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yymII3Cg1Ts%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yymII3Cg1Ts%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 ( Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-640d1a70d75864c9",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rgpCP5CNEGM%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rgpCP5CNEGM%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9448749b8f5a5237",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Tn_tu9OWyWA%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Tn_tu9OWyWA%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c4d4bbe4dd5f7e2f",
+      "title": "Memo 2 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9rt6lL8qy_8%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9rt6lL8qy_8%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b7f78e69ba361448",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Kc5RrJ-RwoY%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Kc5RrJ-RwoY%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-97b636e65078114d",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2022,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2022 May/June NSC/SC Exam Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DbrE3TmDl3I%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DbrE3TmDl3I%3d&tabid=3138&portalid=0&mid=10554&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2022 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2022MayJuneExamPapers.aspx+&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    }
+  ]
+}

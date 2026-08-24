@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiXhosa HL",
+    "subjectSlug": "isixhosa-hl",
+    "year": 2015,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-c323f06a04015fe1",
+      "title": "IsiXhosa HL P1",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qAUsDbr8EhY%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qAUsDbr8EhY%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "IsiXhosa HL P1",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d7c1c2e6553d6a2a",
+      "title": "IsiXhosa HL P2",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DPuIjx9h9XM%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DPuIjx9h9XM%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "IsiXhosa HL P2",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-52bab6bafd5de1d4",
+      "title": "IsiXhosa HL P3",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5fQcjBVDyXE%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5fQcjBVDyXE%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "IsiXhosa HL P3",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-48af4d2fefd7e55d",
+      "title": "IsiXhosa HL P1 memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Uz8lmN7uOiA%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Uz8lmN7uOiA%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "IsiXhosa HL P1 memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f28cc761796320a5",
+      "title": "IsiXhosa HL P2 memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YUgG2Dcl3sU%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YUgG2Dcl3sU%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "IsiXhosa HL P2 memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b3f95066ca14a525",
+      "title": "IsiXhosa HL P3 memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=C3a1q_DMey8%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=C3a1q_DMey8%3d&tabid=979&portalid=0&mid=4301&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "IsiXhosa HL P3 memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a8a3ffc69fcbe3c8",
+      "title": "IsiXhosa HL P1",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=N5T_WwBoETM%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=N5T_WwBoETM%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P1",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cfcdd76466bdb04c",
+      "title": "IsiXhosa HL P2",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jx9WfHDcwAc%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jx9WfHDcwAc%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P2",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-98f2e138c7d7be5f",
+      "title": "IsiXhosa HL P3",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mtX4Yn2Y-C8%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mtX4Yn2Y-C8%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P3",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3a3c76ed1a46c43c",
+      "title": "IsiXhosa HL P1 memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=T5AajSEqC9g%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=T5AajSEqC9g%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P1 memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a76bbcade79cb4cd",
+      "title": "IsiXhosa HL P2 memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SprF8Uq8HO4%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SprF8Uq8HO4%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P2 memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c9898e5e2775f70d",
+      "title": "IsiXhosa HL P3 memo",
+      "subject": "IsiXhosa HL",
+      "subjectSlug": "isixhosa-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiXhosa",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VG3i82_rDbE%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VG3i82_rDbE%3d&tabid=730&portalid=0&mid=2935&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa HL P3 memo",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

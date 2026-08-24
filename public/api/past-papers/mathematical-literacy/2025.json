@@ -1,0 +1,633 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Mathematical Literacy",
+    "subjectSlug": "mathematical-literacy",
+    "year": 2025,
+    "totalDocuments": 20,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-5261b478df8a92b2",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gKiab-SE09Q%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gKiab-SE09Q%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0711e848f1a2bccf",
+      "title": "Paper 1 Answerbook (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Gg-Yp4dFJA4%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Gg-Yp4dFJA4%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answerbook (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3bc7e85d67ff5eb7",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0fZnlOqdEo0%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0fZnlOqdEo0%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-24a420e004c44d12",
+      "title": "Paper 1 Answerbook (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gAw4ZM2EHXI%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gAw4ZM2EHXI%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answerbook (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5e8ac543534464eb",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D-fiCJdePQI%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D-fiCJdePQI%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6637d4141f26d3c8",
+      "title": "Paper 2 Answerbook (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jE9sqVNsZLE%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jE9sqVNsZLE%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ea9cf7abac03c409",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SlY1pYy3GT4%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SlY1pYy3GT4%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f1c124e6fa8be312",
+      "title": "Paper 2 Answerbook (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H3bFIQrSkb4%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H3bFIQrSkb4%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2059b81291f000c4",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yfBLrkeMk2o%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yfBLrkeMk2o%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d14db676832ca8ef",
+      "title": "Memo 2 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=anKb8eamj_M%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=anKb8eamj_M%3d&tabid=5742&portalid=0&mid=14844&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-29a70e091e264a67",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QLJBnZkweC0%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QLJBnZkweC0%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cd897f6ac458a8ea",
+      "title": "Paper 1 Answerbook (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mYCJEL39Ebc%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mYCJEL39Ebc%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answerbook (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b212419b3ab6adb9",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BjJDHtc29xA%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BjJDHtc29xA%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6bc5903fe4932634",
+      "title": "Paper 1 Answerbook (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RtAJN7PEhZ0%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RtAJN7PEhZ0%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answerbook (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0e640ba1a52f22b7",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7ToCqmDpYoA%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7ToCqmDpYoA%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e35ae8f5594cddbc",
+      "title": "Paper 2 Answerbook (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2ax8mDY48Gk%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2ax8mDY48Gk%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5512a0bf19d7ff5b",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ulc7jVg7M-o%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ulc7jVg7M-o%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-80a3071ce57840a2",
+      "title": "Paper 2 Answerbook (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kJMj9ITYbmI%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kJMj9ITYbmI%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c9346785a0665b06",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Hakbp9Ydxnc%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Hakbp9Ydxnc%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-634751b7efa5e5ac",
+      "title": "Memo 2 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ri0TH5cCuZA%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ri0TH5cCuZA%3d&tabid=5475&portalid=0&mid=14243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

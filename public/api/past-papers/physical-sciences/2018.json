@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Physical Sciences",
+    "subjectSlug": "physical-sciences",
+    "year": 2018,
+    "totalDocuments": 18,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-63532a26e693928a",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8TQ2vuD_dpk%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8TQ2vuD_dpk%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ebba2e7f0724c9b8",
+      "title": "Paper 1 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XrafsttgVzU%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XrafsttgVzU%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1e82304fc91c6394",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xHHpGmxDPls%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xHHpGmxDPls%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1dd8359fe67e6565",
+      "title": "Paper 2 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8saVtMjM6Qc%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8saVtMjM6Qc%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d73886367a5b3721",
+      "title": "Memo 1 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R9TOAKfwYQ4%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R9TOAKfwYQ4%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e6bf1452d04fe593",
+      "title": "Memo 2 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KHDS8lZFxBE%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KHDS8lZFxBE%3d&tabid=2268&portalid=0&mid=8405&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9b578159ad111d8c",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mxDf-ivyjqM%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mxDf-ivyjqM%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e45a72304c028a91",
+      "title": "Paper 1 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=moz7pmDYTYw%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=moz7pmDYTYw%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c9d767f091266de3",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZgrYjAdN6y4%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZgrYjAdN6y4%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e57c2cedcd27fb96",
+      "title": "Paper 2 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rFjIYf95_Sk%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rFjIYf95_Sk%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-441e7d101305e1fa",
+      "title": "Memo 1 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=MaFLMkH0zK4%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=MaFLMkH0zK4%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-82723de00435fb91",
+      "title": "Memo 2 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DyK78C2CsTo%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DyK78C2CsTo%3d&tabid=2182&portalid=0&mid=8266&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-af5ae75b97589c09",
+      "title": "Memo 1 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dpldwwqnyVE%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dpldwwqnyVE%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 1 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2d710f736efa53e8",
+      "title": "Memo 2 (English & Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Y7_rdOQmGzU%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Y7_rdOQmGzU%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 2 (English & Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f8f880ae5f813e62",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H8ZcGdO24F4%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H8ZcGdO24F4%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5db8e4b42be4900e",
+      "title": "Paper 1 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4QUxPqt7DUE%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4QUxPqt7DUE%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8c60b195cf05c1a6",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dGFVWjPLJf4%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dGFVWjPLJf4%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Physical Sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-53a6bf158b97fd0b",
+      "title": "Paper 2 (English)",
+      "subject": "Physical Sciences",
+      "subjectSlug": "physical-sciences",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sd5MNP36JM8%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sd5MNP36JM8%3d&tabid=1920&portalid=0&mid=7599&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Physical Sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    }
+  ]
+}

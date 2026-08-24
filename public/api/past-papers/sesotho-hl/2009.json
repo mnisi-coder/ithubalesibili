@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sesotho HL",
+    "subjectSlug": "sesotho-hl",
+    "year": 2009,
+    "totalDocuments": 5,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-c62f797dd50236b6",
+      "title": "Sesotho HL P1",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rJOtPdpMhx4%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rJOtPdpMhx4%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3fdd3840debd761e",
+      "title": "Sesotho HL P3",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RAjblFPcdeA%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RAjblFPcdeA%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-098580089d847323",
+      "title": "Sesotho HL P1 memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gDR8a6SM1Os%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gDR8a6SM1Os%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-79c9b74448aa33b6",
+      "title": "Sesotho HL P2 memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3aihocpdtgg%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3aihocpdtgg%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4afc5e9b953f3149",
+      "title": "Sesotho HL P3 memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=MgxOKYfgUD4%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=MgxOKYfgUD4%3d&tabid=677&portalid=0&mid=2555&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

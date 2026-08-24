@@ -1,0 +1,633 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Mathematical Literacy",
+    "subjectSlug": "mathematical-literacy",
+    "year": 2024,
+    "totalDocuments": 20,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-7557c6fe7080418d",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WNA9rlX5D2M%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WNA9rlX5D2M%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a921a8801f0e655b",
+      "title": "Paper 1 Addendum (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E-UFBXpUSoM%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E-UFBXpUSoM%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Addendum (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-16aa123e09c0abc0",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=r3H6xWQUYXg%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=r3H6xWQUYXg%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fac62359bf7e7c53",
+      "title": "Paper 1 Addendum (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xNLpIFdKk_0%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xNLpIFdKk_0%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Addendum (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f37ccb8af72ef50c",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fdlSPCKEn7c%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fdlSPCKEn7c%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f920b9a703d7d648",
+      "title": "Paper 2 Addendum (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hXgDoScLtNo%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hXgDoScLtNo%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Addendum (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3c36298ffe809451",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1EZXhzf3-sI%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1EZXhzf3-sI%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6f3ab431d8d0a2fd",
+      "title": "Paper 2 Addendum (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Y9CiJ91qKuE%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Y9CiJ91qKuE%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Addendum (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-67d2fe0b1cd077ab",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AY2Qj8huxtE%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AY2Qj8huxtE%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-61a421f0f58495f2",
+      "title": "Memo 2 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2024 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xrUiB59LW4E%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xrUiB59LW4E%3d&tabid=5193&portalid=0&mid=13723&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2024 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2024NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eab3f0417eff3109",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i5dGGr50CPk%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i5dGGr50CPk%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-764e58ddb79ff395",
+      "title": "Paper 1 Addendum (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BOPUHpWGhoU%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BOPUHpWGhoU%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Addendum (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f44ce8a09122209d",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rhWc03-3qZY%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rhWc03-3qZY%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a6dddd966df7eddd",
+      "title": "Paper 1 Addendum (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=MXGAwTRFL2I%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=MXGAwTRFL2I%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Addendum (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c050889e20bd7182",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iXAz9_gWc_k%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iXAz9_gWc_k%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9b48144f73535e22",
+      "title": "Paper 2 Addendum (Afrikaans)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KqUhMl2Vgio%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KqUhMl2Vgio%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Addendum (Afrikaans)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ff3b0df51996e04d",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2R2bA2Vq7CI%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2R2bA2Vq7CI%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8f3cf66593c5466b",
+      "title": "Paper 2 Addendum (English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H1e_CaOOAbk%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=H1e_CaOOAbk%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Addendum (English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-05a8d6f07b87ff28",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l7QkiUN-twE%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l7QkiUN-twE%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-65b5d8cd7dc296b4",
+      "title": "Memo 2 (Afrikaans and English)",
+      "subject": "Mathematical Literacy",
+      "subjectSlug": "mathematical-literacy",
+      "year": 2024,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2024 May/June NSC/SC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YbClwsI5ppo%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YbClwsI5ppo%3d&tabid=4933&portalid=0&mid=13145&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2024 May/June NSC/SC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2024MayJuneExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans and English)",
+          "sourceSubject": "Mathematical Literacy",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

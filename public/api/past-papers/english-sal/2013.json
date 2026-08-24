@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "English SAL",
+    "subjectSlug": "english-sal",
+    "year": 2013,
+    "totalDocuments": 4,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-ab6c2391ee4bb7d3",
+      "title": "English SAL P1 (Gauteng)",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aWMjk2yBqwk%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aWMjk2yBqwk%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Gauteng)",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-89274cc543a8eb41",
+      "title": "English SAL P2",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KCLC-Ge-3nU%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KCLC-Ge-3nU%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P2",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ffccd4ac209d81ae",
+      "title": "English SAL P1 memo (Gauteng)",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iWgCPMr_t_k%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iWgCPMr_t_k%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 memo (Gauteng)",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fa2920b823b4a5cd",
+      "title": "English SAL P2 memo",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nDAPzzJze2c%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nDAPzzJze2c%3d&tabid=584&portalid=0&mid=1671&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P2 memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

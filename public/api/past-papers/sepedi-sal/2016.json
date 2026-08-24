@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sepedi SAL",
+    "subjectSlug": "sepedi-sal",
+    "year": 2016,
+    "totalDocuments": 3,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-18d4a6f1ef949c15",
+      "title": "Sepedi SAL P1 Gauteng",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nYy5Qq9bzjQ%3d&tabid=1508&portalid=0&mid=6153&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nYy5Qq9bzjQ%3d&tabid=1508&portalid=0&mid=6153&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 Gauteng",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8ad07eaec7fda40a",
+      "title": "Sepedi SAL P1 Limpopo",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZqNlUzNWcc0%3d&tabid=1508&portalid=0&mid=6153&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZqNlUzNWcc0%3d&tabid=1508&portalid=0&mid=6153&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 Limpopo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 Limpopo memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ec25ae35d871d74c",
+      "title": "Sepedi SAL P1 Gauteng memo",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ToxU8JVJGq4%3d&tabid=1508&portalid=0&mid=6153&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ToxU8JVJGq4%3d&tabid=1508&portalid=0&mid=6153&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 Gauteng memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

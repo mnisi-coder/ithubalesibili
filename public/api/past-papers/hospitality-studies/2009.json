@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Hospitality Studies",
+    "subjectSlug": "hospitality-studies",
+    "year": 2009,
+    "totalDocuments": 2,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-9cbf893a229051f2",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Hospitality Studies",
+      "subjectSlug": "hospitality-studies",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yEV0pkwV2tQ%3d&tabid=677&portalid=0&mid=2546&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yEV0pkwV2tQ%3d&tabid=677&portalid=0&mid=2546&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Hospitality Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e71d104f92963e5a",
+      "title": "Memo 1 (English)",
+      "subject": "Hospitality Studies",
+      "subjectSlug": "hospitality-studies",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9OkBugS06V4%3d&tabid=677&portalid=0&mid=2546&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9OkBugS06V4%3d&tabid=677&portalid=0&mid=2546&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Hospitality Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

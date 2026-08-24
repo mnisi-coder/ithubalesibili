@@ -1,0 +1,633 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Geography",
+    "subjectSlug": "geography",
+    "year": 2019,
+    "totalDocuments": 20,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-958e973950b44dce",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fxiikSREr6M%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fxiikSREr6M%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-71fb16194d55ad69",
+      "title": "Paper 1 Annexure (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=usIin_FMOAY%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=usIin_FMOAY%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Annexure (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b89c3f0bce4034e6",
+      "title": "Paper 1 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i9gmpEZ6p18%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i9gmpEZ6p18%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-835e35397c22816f",
+      "title": "Paper 1 Annexure (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=h-panoscdFI%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=h-panoscdFI%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Annexure (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-db480d018e0e5371",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8cR8snvzt2c%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8cR8snvzt2c%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-50914b9b096527ea",
+      "title": "Paper 2 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iSISGQ9Rgls%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iSISGQ9Rgls%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-993bfe52a96170d1",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kJAJRDjr0Z8%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kJAJRDjr0Z8%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-671ae9440dd9d284",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8GucigHGtxE%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8GucigHGtxE%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-dcbe39b69c2ed4c7",
+      "title": "Memo 1 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lUIIxPYwkyk%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lUIIxPYwkyk%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3d51a210f66beb42",
+      "title": "Memo 2 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AdpFYvGhv6w%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AdpFYvGhv6w%3d&tabid=2556&portalid=0&mid=8999&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-08802c0aaff5349c",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8G5rf3xgHS0%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8G5rf3xgHS0%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9dad5425eba77b2b",
+      "title": "Paper 1 Annexure (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_X9W9eiA3bM%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_X9W9eiA3bM%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Annexure (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cd9ad4d197a187c0",
+      "title": "Paper 1 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FOSVGzDUsp0%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FOSVGzDUsp0%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c5c60fa37487e534",
+      "title": "Paper 1 Annexure (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1TVFe3fiZjo%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1TVFe3fiZjo%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Annexure (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7850d7e1558908bc",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2HuSJqh7lcI%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2HuSJqh7lcI%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3b45e3c642b366bd",
+      "title": "Paper 2 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YdTtpiVnXeY%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YdTtpiVnXeY%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-93f51140d4aad6a8",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=F5ozgjazJGU%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=F5ozgjazJGU%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e05526f597196200",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3ZIgC0WqQbk%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3ZIgC0WqQbk%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a2e8346437991081",
+      "title": "Memo 1 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5gWyMrhQkpA%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5gWyMrhQkpA%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8c839c42ac9f909f",
+      "title": "Memo 2 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pvvcB67a57U%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pvvcB67a57U%3d&tabid=2468&portalid=0&mid=8928&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

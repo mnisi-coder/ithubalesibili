@@ -1,40 +1,131 @@
-<main class="subjects-page">
+<main class="subjects-page directory-page">
   <header class="page-header">
     <span>Grade 12 resources</span>
-    <h1>Choose your subject</h1>
-    <p>Select a subject to browse available NSC question papers, memos and supporting documents.</p>
+    <h1>Find your exam subject</h1>
+    <p>Search all official DBE subjects by name, learner terminology, subject area, language level or examination year.</p>
   </header>
 
-  <section class="search-panel" aria-label="Search subjects">
-    <label class="sr-only" for="subject-search">Search subjects</label>
-    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-    <input
-      id="subject-search"
-      type="search"
-      placeholder="Search subjects"
-      [(ngModel)]="searchText"
-    >
+  <section class="directory-tools directory-controls" aria-label="Find and filter exam subjects">
+    <div class="search-field">
+      <label for="subject-search">Search subjects</label>
+      <div class="input-wrap">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input
+          id="subject-search"
+          type="search"
+          placeholder="Try maths, biology, CAT, EGD or English HL"
+          [(ngModel)]="searchText"
+          (ngModelChange)="onFiltersChanged()"
+        >
+        <button *ngIf="searchText" type="button" aria-label="Clear subject search" (click)="searchText = ''; onFiltersChanged()">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <small>Search understands common terms such as “maths”, “biology”, “CAT” and “home language”.</small>
+    </div>
+
+    <div class="filter-grid directory-filter-grid">
+      <label>
+        <span>Subject area</span>
+        <select [(ngModel)]="selectedCategory" (ngModelChange)="onFiltersChanged()">
+          <option *ngFor="let option of categoryOptions" [ngValue]="option.value">{{ option.label }}</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Exam year</span>
+        <select [(ngModel)]="selectedYear" (ngModelChange)="onFiltersChanged()">
+          <option [ngValue]="'all'">All available years</option>
+          <option *ngFor="let year of availableYears" [ngValue]="year">{{ year }}</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Language level</span>
+        <select [(ngModel)]="selectedLanguageLevel" (ngModelChange)="onFiltersChanged()">
+          <option *ngFor="let option of languageLevelOptions" [ngValue]="option.value">{{ option.label }}</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Sort subjects</span>
+        <select [(ngModel)]="sortBy" (ngModelChange)="onFiltersChanged()">
+          <option [ngValue]="'name'">A–Z</option>
+          <option [ngValue]="'documents'">Most documents</option>
+          <option [ngValue]="'years'">Most available years</option>
+        </select>
+      </label>
+    </div>
   </section>
 
-  <div class="results-count" aria-live="polite">
-    {{ filteredSubjects.length }} {{ filteredSubjects.length === 1 ? 'subject' : 'subjects' }} available
-  </div>
+  <section class="results-toolbar" id="subject-results" aria-live="polite">
+    <div>
+      <strong *ngIf="filteredSubjects.length">Showing {{ resultStart }}–{{ resultEnd }} of {{ filteredSubjects.length }} subjects</strong>
+      <strong *ngIf="!filteredSubjects.length">No matching subjects</strong>
+      <span *ngIf="hasActiveFilters">Filtered from {{ subjects.length }} official subjects</span>
+      <span *ngIf="!hasActiveFilters">All subjects from the prepared DBE directory</span>
+    </div>
+    <button *ngIf="hasActiveFilters" type="button" (click)="clearFilters()">
+      <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+      Reset filters
+    </button>
+  </section>
 
-  <section class="subject-grid" aria-label="Available Grade 12 subjects">
-    <button class="subject-card" type="button" *ngFor="let subject of filteredSubjects" (click)="openSubject(subject)">
-      <img [src]="subject.image.trim()" [alt]="subject.name">
-      <span class="image-overlay"></span>
-      <span class="subject-copy">
-        <strong>{{ subject.name }}</strong>
-        <small>Explore resources <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></small>
+  <section class="subject-grid" *ngIf="paginatedSubjects.length" aria-label="Available Grade 12 subjects">
+    <button
+      class="subject-card"
+      type="button"
+      *ngFor="let subject of paginatedSubjects; trackBy: trackBySubjectSlug"
+      (click)="openSubject(subject)"
+      [attr.aria-label]="'Open ' + subject.name + ' examination resources'"
+    >
+      <span class="card-topline">
+        <span class="subject-icon" [ngClass]="'category-' + getCategory(subject)">
+          <i class="fa-solid" [ngClass]="getCategoryIcon(subject)" aria-hidden="true"></i>
+        </span>
+        <span class="year-badge">{{ subject.availableYears }} {{ subject.availableYears === 1 ? 'year' : 'years' }}</span>
+      </span>
+
+      <span class="subject-name">{{ subject.name }}</span>
+      <span class="category-name">{{ getCategoryLabel(subject) }}</span>
+
+      <span class="card-details">
+        <span><strong>{{ subject.totalDocuments }}</strong> documents</span>
+        <span><strong>{{ getLatestYear(subject) }}</strong> latest year</span>
+      </span>
+
+      <span class="card-action">
+        {{ selectedYear === 'all' ? 'Choose available year' : 'Open ' + selectedYear + ' papers' }}
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
       </span>
     </button>
   </section>
 
-  <div class="empty-state" *ngIf="hasNoResults()">
-    <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-    <h2>No subject found</h2>
-    <p>Try a different subject name.</p>
-    <button type="button" (click)="searchText = ''">Clear search</button>
-  </div>
+  <nav class="pagination" *ngIf="totalPages > 1" aria-label="Subject pages">
+    <button type="button" class="page-step" [disabled]="currentPage === 1" (click)="goToPage(currentPage - 1)">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      <span>Previous</span>
+    </button>
+    <div class="page-numbers">
+      <button
+        type="button"
+        *ngFor="let page of pageNumbers"
+        [class.active]="page === currentPage"
+        [attr.aria-current]="page === currentPage ? 'page' : null"
+        [attr.aria-label]="'Go to subject page ' + page"
+        (click)="goToPage(page)"
+      >{{ page }}</button>
+    </div>
+    <button type="button" class="page-step" [disabled]="currentPage === totalPages" (click)="goToPage(currentPage + 1)">
+      <span>Next</span>
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </nav>
+
+  <section class="empty-state" *ngIf="!paginatedSubjects.length">
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <h2>No subjects match those filters</h2>
+    <p>Check the spelling, choose another year or remove one of the filters.</p>
+    <button type="button" (click)="clearFilters()">Show all subjects</button>
+  </section>
 </main>

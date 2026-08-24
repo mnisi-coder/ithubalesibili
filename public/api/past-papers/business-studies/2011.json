@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Business Studies",
+    "subjectSlug": "business-studies",
+    "year": 2011,
+    "totalDocuments": 8,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-d00fd11cb53c7f13",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2011 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ktamQRZP2fU%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ktamQRZP2fU%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2011 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cc3321a47a550d57",
+      "title": "Paper 1 (english)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2011 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cxnwWCrmtW4%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cxnwWCrmtW4%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2011 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (english)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4b712294797c917b",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2011 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dw3eyBEtW7s%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dw3eyBEtW7s%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2011 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-577f03df9f3355d7",
+      "title": "Memo 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2011 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8rYXFYhIOfE%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8rYXFYhIOfE%3d&tabid=647&portalid=0&mid=2292&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2011 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=647&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-69201228999c18e9",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2011 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kXcPofi-zyQ%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kXcPofi-zyQ%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2011 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-076a86ceb796ee76",
+      "title": "Paper 1 (english)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2011 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Gfb9E0t-7K4%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Gfb9E0t-7K4%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2011 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (english)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0bc151dc10c86698",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2011 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TQ1TcOXxvYc%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TQ1TcOXxvYc%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2011 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Business Studies",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b1a2fffe35a20953",
+      "title": "Memo 1 (English)",
+      "subject": "Business Studies",
+      "subjectSlug": "business-studies",
+      "year": 2011,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2011 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l2UmYABgwrc%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l2UmYABgwrc%3d&tabid=726&portalid=0&mid=2837&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2011 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=726&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Business Studies",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

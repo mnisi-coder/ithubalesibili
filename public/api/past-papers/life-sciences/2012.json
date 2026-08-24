@@ -1,0 +1,890 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Life Sciences",
+    "subjectSlug": "life-sciences",
+    "year": 2012,
+    "totalDocuments": 27,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-5a5dc267fa8019b0",
+      "title": "Life Sciences version 1 Afrikaans P1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xC6yyyucYhQ%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xC6yyyucYhQ%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 Afrikaans P1",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 Afrikaans P2",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-effff521c24d51ec",
+      "title": "Life Sciences version 2 Afrikaans P1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=G-YMOeUOH6o%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=G-YMOeUOH6o%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 Afrikaans P1",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-05f87d688d33e6f7",
+      "title": "Life Sciences version 1 English P1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WEcheC-3B8o%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WEcheC-3B8o%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 English P1",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-148526920d87adfc",
+      "title": "Life Sciences version 2 English P1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kikrp2e0kB4%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kikrp2e0kB4%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 English P1",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-dad9c0841549e803",
+      "title": "Life Sciences version 2 Afrikaans P2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HTuUxSVrtXg%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=HTuUxSVrtXg%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 Afrikaans P2",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5f94bd29246debf6",
+      "title": "Life Sciences version 1 English P2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sR90CpULIfI%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sR90CpULIfI%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 English P2",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-954b2a32181f852b",
+      "title": "Life Sciences version 2 English P2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LlFETlqaiBY%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LlFETlqaiBY%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 English P2",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-937433c45dc5a524",
+      "title": "Life Sciences version 1 Afrikaans P1 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jF7ShpMv3VM%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jF7ShpMv3VM%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 Afrikaans P1 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eb5c4ff00c981359",
+      "title": "Life Sciences version 2 Afrikaans P1 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tvMqBe_cgkk%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tvMqBe_cgkk%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 Afrikaans P1 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-93b98af4b8422b7e",
+      "title": "Life Sciences version 1 English P1 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z6foym6MLec%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z6foym6MLec%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 English P1 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ddac7f9ec1ae52c1",
+      "title": "Life Sciences version 2 English P1 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qFMBqXoBNvU%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qFMBqXoBNvU%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 English P1 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0bfb3344728ae6d7",
+      "title": "Life Sciences version 1 Afrikaans P2 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CbStSGeU3mc%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CbStSGeU3mc%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 Afrikaans P2 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8b10759b8fc2db85",
+      "title": "Life Sciences version 1 English P2 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bX7lf-Ni5OQ%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bX7lf-Ni5OQ%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 1 English P2 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-302af845359f4884",
+      "title": "Life Sciences version 2 English P2 memo",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fAnvwpdYCbA%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fAnvwpdYCbA%3d&tabid=626&portalid=0&mid=2074&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Life Sciences version 2 English P2 memo",
+          "sourceSubject": "Life Sciences version 1",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-93949ec2c5ffdb45",
+      "title": "Paper 1 (Afrikaans) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zuk-IwknGrc%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zuk-IwknGrc%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans) version 1",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-abbba6089aef255f",
+      "title": "Paper 1 (Afrikaans) version 2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-x5yLJZSC64%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-x5yLJZSC64%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans) version 2",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans) version 2",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6c27d221fb232717",
+      "title": "Paper 1 (English) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CbPdm5VSWrQ%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CbPdm5VSWrQ%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English) version 1",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7f4f80d538dc2ade",
+      "title": "Paper 2 (Afrikaans) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=W1gZx1Nzk0w%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=W1gZx1Nzk0w%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans) version 1",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a730758970f3120c",
+      "title": "Paper 2 (English) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6TXRrnoFku4%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6TXRrnoFku4%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English) version 1",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6fabf327b1563c08",
+      "title": "Paper 2 (English) version 2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LsgLf8D8bkk%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LsgLf8D8bkk%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English) version 2",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-03daa1929420fa61",
+      "title": "Memo 1 (Afrikaans) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rQbF6Vq7b1Y%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rQbF6Vq7b1Y%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans) version 1",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-541163389389cf06",
+      "title": "Memo 1 (Afrikaans) version 2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0VpUnw5pUIA%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0VpUnw5pUIA%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans) version 2",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English) version 2",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English) version 2",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-224ec44d0e5884d7",
+      "title": "Memo 2 (Afrikaans) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jq7dDoiWku4%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jq7dDoiWku4%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans) version 1",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-31cd699e8c8d4f35",
+      "title": "Memo 2 (Afrikaans) version 2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vpDaBXKvUd4%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vpDaBXKvUd4%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans) version 2",
+          "sourceSubject": "life sciences",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-afe413d2492877d0",
+      "title": "Memo 1 (English) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jjmtYlzy85A%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jjmtYlzy85A%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English) version 1",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b5badc3ba8c8e442",
+      "title": "Memo 2 (English) version 1",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UJZ69xuwVxk%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UJZ69xuwVxk%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English) version 1",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-38e76a26897ee093",
+      "title": "Memo 2 (English) version 2",
+      "subject": "Life Sciences",
+      "subjectSlug": "life-sciences",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Tj4NDzcZX3Q%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Tj4NDzcZX3Q%3d&tabid=649&portalid=0&mid=2340&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English) version 2",
+          "sourceSubject": "life sciences",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

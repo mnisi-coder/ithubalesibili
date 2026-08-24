@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sepedi FAL",
+    "subjectSlug": "sepedi-fal",
+    "year": 2012,
+    "totalDocuments": 11,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-b3c734dbef36cf2e",
+      "title": "Sepedi FAL P1",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AONEUWjf1Cw%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AONEUWjf1Cw%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P1",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e9ba2b233f2f51b2",
+      "title": "Sepedi FAL P2",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S8rMlOxdfKk%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S8rMlOxdfKk%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P2",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P2 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-255fce301b91e57e",
+      "title": "Sepedi FAL P3",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ko7bNU8o2fw%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ko7bNU8o2fw%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P3",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-401deb0736f45a75",
+      "title": "Sepedi FAL P1 memo",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Sw0L05puiV8%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Sw0L05puiV8%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P1 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1688c14ff0c16d6a",
+      "title": "Sepedi FAL P3 memo",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=njRAxJhFObM%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=njRAxJhFObM%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P3 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c1e8441396a68fea",
+      "title": "Sepedi FAL P1",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=C-4XU4ef-LM%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=C-4XU4ef-LM%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P1",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-06f249a2203daa91",
+      "title": "Sepedi FAL P2",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LX2WU5xiKDc%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LX2WU5xiKDc%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P2",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b440a1a6294ec4bf",
+      "title": "Sepedi FAL P3",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EoIV1iKsDyc%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EoIV1iKsDyc%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P3",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-aa745a5b092b030d",
+      "title": "Sepedi FAL P1 memo",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z2l_KzKieLg%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z2l_KzKieLg%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P1 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2e48ef934a87466e",
+      "title": "Sepedi FAL P2 memo",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R1UsLYq3mEc%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R1UsLYq3mEc%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P2 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c75d5715b6134b2f",
+      "title": "Sepedi FAL P3 memo",
+      "subject": "Sepedi FAL",
+      "subjectSlug": "sepedi-fal",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zOM630DbPyw%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zOM630DbPyw%3d&tabid=649&portalid=0&mid=2364&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi FAL P3 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

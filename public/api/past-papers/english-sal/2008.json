@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "English SAL",
+    "subjectSlug": "english-sal",
+    "year": 2008,
+    "totalDocuments": 4,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-80d27e6a6cb4671c",
+      "title": "English SAL P1 (Gauteng)",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Jk51s3e7Uu4%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Jk51s3e7Uu4%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Gauteng)",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-24232df1d1fe7f90",
+      "title": "English SAL P1 (Limpopo)",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hhtvhRJMT2Q%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hhtvhRJMT2Q%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Limpopo)",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-681bc1776971da1f",
+      "title": "English SAL P1 (Gauteng) memo",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AU-2z_N1QK8%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AU-2z_N1QK8%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Gauteng) memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a11e10f50acf8e17",
+      "title": "English SAL P1 (Limpopo) memo",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zTUdYo3whek%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zTUdYo3whek%3d&tabid=694&portalid=0&mid=2633&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Limpopo) memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

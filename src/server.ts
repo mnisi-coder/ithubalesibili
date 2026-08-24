@@ -14,6 +14,15 @@ const browserDistFolder = resolve(serverDistFolder, '../browser');
 const app = express();
 const angularApp = new AngularNodeAppEngine();
 
+app.use(
+  '/api/past-papers',
+  express.static(resolve(browserDistFolder, 'api/past-papers'), {
+    maxAge: '5m',
+    index: false,
+    redirect: false,
+  }),
+);
+
 /**
  * Example Express Rest API endpoints can be defined here.
  * Uncomment and define endpoints as necessary.

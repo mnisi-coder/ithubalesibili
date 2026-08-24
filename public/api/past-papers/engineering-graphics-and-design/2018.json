@@ -1,0 +1,674 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Engineering Graphics and Design",
+    "subjectSlug": "engineering-graphics-and-design",
+    "year": 2018,
+    "totalDocuments": 20,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-2b7e9bd848395a5a",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6eqRueLcR1E%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6eqRueLcR1E%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9ca03e9ff4122151",
+      "title": "Paper 1 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oWBzNJEFrWo%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oWBzNJEFrWo%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f535087110bfe1c0",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J8W45D7lIcI%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=J8W45D7lIcI%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-87755e8d19610f6a",
+      "title": "Paper 2 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i72-3IMNXxM%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i72-3IMNXxM%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b7c3666b918f8f13",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=01j-ifz7FaU%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=01j-ifz7FaU%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b49f65a72336154f",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ORg6r1bcS7c%3d&tabid=2468&portalid=0&mid=8911&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ORg6r1bcS7c%3d&tabid=2468&portalid=0&mid=8911&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ea97b81c49f434c0",
+      "title": "Memo 1 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KoAYGQYzpUk%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KoAYGQYzpUk%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-01e3f55fa9f795b0",
+      "title": "Memo 2 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8HXd-pCeUKs%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8HXd-pCeUKs%3d&tabid=2268&portalid=0&mid=8392&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a979e7c24f4ad783",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=p7te07vvCRs%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=p7te07vvCRs%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cd0797a644ba61e7",
+      "title": "Paper 1 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dnI3T8fSMlE%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dnI3T8fSMlE%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7d28d53901fbf2a7",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=v3w8okIfWYc%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=v3w8okIfWYc%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cc1e34e52b75a77a",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=emL2esgEB_Q%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=emL2esgEB_Q%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-79f8f87e6afc208b",
+      "title": "Memo 2 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fPZgN2I6ajU%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fPZgN2I6ajU%3d&tabid=2182&portalid=0&mid=8256&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e66d62a80ea23a43",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=egtfFULvQv8%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=egtfFULvQv8%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-706895ce8125e0f7",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3_2ZSpiwzbE%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3_2ZSpiwzbE%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-dcdbf70bf428b606",
+      "title": "Memo 1 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mgHHpM44DZE%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=mgHHpM44DZE%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ce840698789581f7",
+      "title": "Memo 2 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7rKBz3-LI8g%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7rKBz3-LI8g%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9a7f8deaeb97414c",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March",
+        "May/June"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?link=&tabid=4933&portalid=0&mid=13118&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        },
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e4a6e6cda30440c8",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wchU-rA3020%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wchU-rA3020%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e2d5fde17d9358fc",
+      "title": "Paper 2 (English)",
+      "subject": "Engineering Graphics and Design",
+      "subjectSlug": "engineering-graphics-and-design",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qVPl8o8UN8M%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qVPl8o8UN8M%3d&tabid=1920&portalid=0&mid=7589&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Engineering Graphic and Design",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    }
+  ]
+}

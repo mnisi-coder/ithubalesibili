@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Geography",
+    "subjectSlug": "geography",
+    "year": 2012,
+    "totalDocuments": 15,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-a28dd92910dbd4ef",
+      "title": "Geography Afrikaans P1",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hYXR7QtoPx8%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hYXR7QtoPx8%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography Afrikaans P1",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-81a6f098726d9e0d",
+      "title": "Geography English P1",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=d1cg-2V0410%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=d1cg-2V0410%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography English P1",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography English P2",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8e33b3262d635c27",
+      "title": "Geography Afrikaans P2",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yba1xp_qTaI%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yba1xp_qTaI%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography Afrikaans P2",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-aa0d45b54339c6c8",
+      "title": "Geography Afrikaans memo P1",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bTfYPaZL67Y%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bTfYPaZL67Y%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography Afrikaans memo P1",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-76304dee4b609167",
+      "title": "Geography English memo P1",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LbfUpXWLSEM%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LbfUpXWLSEM%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography English memo P1",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9cdec8c8682edabb",
+      "title": "Geography Afrikaans P2 memo",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gZhUkeAm7gA%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gZhUkeAm7gA%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography Afrikaans P2 memo",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b8e575a7fc39d3fc",
+      "title": "Geography English P2 memo",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=uYw7HkFdTBg%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=uYw7HkFdTBg%3d&tabid=626&portalid=0&mid=2070&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Geography English P2 memo",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-27d9380c9e33429c",
+      "title": "Paper 1 Afrikaans (Addendum)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8tHe7-C5Wjc%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8tHe7-C5Wjc%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Afrikaans (Addendum)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-06055e1674b76c89",
+      "title": "Paper 1 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=j0yCCv55qyI%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=j0yCCv55qyI%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bc3af069a992ba6c",
+      "title": "Paper 1 English (Addendum)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e0Vnck2M4XU%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e0Vnck2M4XU%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 English (Addendum)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fb7f8cb80ad5e350",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=a-chfeVxaBQ%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=a-chfeVxaBQ%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6188f61c4cb44b52",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vxD0o2uav1I%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vxD0o2uav1I%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f96bc50b8e175027",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3pmoUE-scVs%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3pmoUE-scVs%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Geography",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-06d5a40c9a7a5501",
+      "title": "Memo 1 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JDb39Qtt8g8%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JDb39Qtt8g8%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3241d8b713efb962",
+      "title": "Memo 2 (English)",
+      "subject": "Geography",
+      "subjectSlug": "geography",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u4Vcb4V7ruE%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=u4Vcb4V7ruE%3d&tabid=649&portalid=0&mid=2331&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Geography",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    }
+  ]
+}

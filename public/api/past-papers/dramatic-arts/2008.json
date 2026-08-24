@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Dramatic Arts",
+    "subjectSlug": "dramatic-arts",
+    "year": 2008,
+    "totalDocuments": 2,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-921361bb4229dbce",
+      "title": "Dramatic Arts P1 Afrikaans",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AwRqhNtqCmI%3d&tabid=694&portalid=0&mid=2659&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AwRqhNtqCmI%3d&tabid=694&portalid=0&mid=2659&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Dramatic Arts P1 Afrikaans",
+          "sourceSubject": "Dramatic Arts",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1fc876b6ffc32724",
+      "title": "Dramatic Arts P1 English",
+      "subject": "Dramatic Arts",
+      "subjectSlug": "dramatic-arts",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cmII23uEafw%3d&tabid=694&portalid=0&mid=2659&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cmII23uEafw%3d&tabid=694&portalid=0&mid=2659&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Dramatic Arts P1 English",
+          "sourceSubject": "Dramatic Arts",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    }
+  ]
+}

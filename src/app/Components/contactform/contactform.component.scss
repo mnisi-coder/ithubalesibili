@@ -1,11 +1,11 @@
 .contact-section {
-  padding: 80px 0;
+  padding: var(--section-space) 0;
   scroll-margin-top: 92px;
   background: var(--color-background);
 }
 
 .contact-layout {
-  width: min(calc(100% - 40px), var(--content-width));
+  width: min(calc(100% - var(--layout-gutter)), var(--content-width));
   margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(360px, 1.15fr);
@@ -16,7 +16,7 @@
 .contact-copy > span {
   color: var(--color-accent);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
 }
@@ -104,6 +104,10 @@ textarea {
   resize: vertical;
 }
 
+input {
+  min-height: var(--control-height);
+}
+
 input:focus,
 textarea:focus {
   border-color: var(--color-primary);
@@ -111,7 +115,7 @@ textarea:focus {
 }
 
 form button {
-  min-height: 50px;
+  min-height: var(--control-height);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -147,11 +151,11 @@ form button:disabled {
 
 @media (max-width: 820px) {
   .contact-section {
-    padding: 58px 0;
+    padding: var(--section-space-mobile) 0;
   }
 
   .contact-layout {
-    width: min(calc(100% - 30px), var(--content-width));
+    width: min(calc(100% - var(--layout-gutter-mobile)), var(--content-width));
     grid-template-columns: 1fr;
     gap: 36px;
   }

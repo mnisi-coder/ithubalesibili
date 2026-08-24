@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sesotho FAL",
+    "subjectSlug": "sesotho-fal",
+    "year": 2025,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-6d3c2120e507482c",
+      "title": "Sesotho FAL P1",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t2wSke7TBCo%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t2wSke7TBCo%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-586838241bd0aa37",
+      "title": "Sesotho FAL P2",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KBFeqQyq1ds%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KBFeqQyq1ds%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cf0354630d713045",
+      "title": "Sesotho FAL P3",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LIhqNMloPQQ%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LIhqNMloPQQ%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-122ced05643d4aab",
+      "title": "Sesotho FAL P1 Memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RbUar_zKYuM%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RbUar_zKYuM%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9a2e34e2671a4f75",
+      "title": "Sesotho FAL P2 Memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D9A66z8_D_I%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D9A66z8_D_I%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-521c904a8e5c4987",
+      "title": "Sesotho FAL P3 Memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2025 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZJrOAff_cpQ%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZJrOAff_cpQ%3d&tabid=5742&portalid=0&mid=14820&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2025 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2025NovemberExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e798d5b3849ae2b9",
+      "title": "Sesotho FAL P1",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BaVMEa9VXDQ%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BaVMEa9VXDQ%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0e44e5a613c20c5f",
+      "title": "Sesotho FAL P2",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qWaOvsdxaXY%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qWaOvsdxaXY%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-777ea15763751669",
+      "title": "Sesotho FAL P3",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l4vQbrT0BFQ%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=l4vQbrT0BFQ%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-985f01b939280745",
+      "title": "Sesotho FAL P1 Memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ej5h9WgN2GY%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ej5h9WgN2GY%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c6f73ed942e991e3",
+      "title": "Sesotho FAL P2 Memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kWM7AeCZ-RE%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kWM7AeCZ-RE%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-33a921728e070ebc",
+      "title": "Sesotho FAL P3 Memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2025,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2025 May/June NSC/SC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D_1inifKAmM%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D_1inifKAmM%3d&tabid=5475&portalid=0&mid=14219&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2025 May/June NSC/SC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=5475&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

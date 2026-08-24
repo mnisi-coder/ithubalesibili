@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sesotho HL",
+    "subjectSlug": "sesotho-hl",
+    "year": 2021,
+    "totalDocuments": 11,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-8dedabd6a999c18e",
+      "title": "Sesotho HL P1",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0UP_9ujAGsg%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0UP_9ujAGsg%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b27934097a53e134",
+      "title": "Sesotho HL P2",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tKzaSD9TobA%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tKzaSD9TobA%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2b7d9e465cbd0659",
+      "title": "Sesotho HL P3",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=V303yvUxnRc%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=V303yvUxnRc%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c27b7dc50feb2f81",
+      "title": "Sesotho HL P1 Nov Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SJhnWdLCJTU%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SJhnWdLCJTU%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1 Nov Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1e5d2493f2deea6c",
+      "title": "Sesotho HL P2 Nov Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kpnsVvQQdGw%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kpnsVvQQdGw%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2 Nov Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-74117eec9c7d20c3",
+      "title": "Sesotho HL P3 Nov Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2021 NSC November Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KGBhaAInspM%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KGBhaAInspM%3d&tabid=2922&portalid=0&mid=10180&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2021 NSC November Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3 Nov Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b146b8bc86c8c9f4",
+      "title": "Sesotho HL P1",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GybiOOWi5PI%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GybiOOWi5PI%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4b8231316f947bb6",
+      "title": "Sesotho HL P2",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9DjLxeMPOu8%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9DjLxeMPOu8%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P2 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0ef2f4c6e91962b3",
+      "title": "Sesotho HL P3",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M_IaIqgl7jQ%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M_IaIqgl7jQ%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-98247883e979f14d",
+      "title": "Sesotho HL P1 Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BPNHTnV6Eb4%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BPNHTnV6Eb4%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P1 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-07b2af4468820e43",
+      "title": "Sesotho HL P3 Memo",
+      "subject": "Sesotho HL",
+      "subjectSlug": "sesotho-hl",
+      "year": 2021,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2021 NSC/SC May/June Examinations",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5Glt9ZGWFMk%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5Glt9ZGWFMk%3d&tabid=2837&portalid=0&mid=10519&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2021 NSC/SC May/June Examinations",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2021MayJuneNSCExams.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho HL P3 Memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

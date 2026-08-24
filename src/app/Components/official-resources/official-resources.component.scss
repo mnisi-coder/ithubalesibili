@@ -1,10 +1,10 @@
 .official-section {
-  padding: 80px 0;
+  padding: var(--section-space) 0;
   background: #ffffff;
 }
 
 .official-container {
-  width: min(calc(100% - 40px), var(--content-width));
+  width: min(calc(100% - var(--layout-gutter)), var(--content-width));
   margin: 0 auto;
 }
 
@@ -18,7 +18,7 @@
 .eyebrow {
   color: var(--color-accent-dark);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 1.5px;
   text-transform: uppercase;
 }
@@ -222,11 +222,11 @@
 
 @media (max-width: 600px) {
   .official-section {
-    padding: 58px 0;
+    padding: var(--section-space-mobile) 0;
   }
 
   .official-container {
-    width: min(calc(100% - 30px), var(--content-width));
+    width: min(calc(100% - var(--layout-gutter-mobile)), var(--content-width));
   }
 
   .programme-link {

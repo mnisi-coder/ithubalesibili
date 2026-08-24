@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Economics",
+    "subjectSlug": "economics",
+    "year": 2016,
+    "totalDocuments": 24,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-d396dc0822725846",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Vl-n5nLIzWo%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Vl-n5nLIzWo%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-aa6f4153a9653a4a",
+      "title": "Paper 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=F7DRp96JNUY%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=F7DRp96JNUY%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-573858343adb202f",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LhVMrGyz5G0%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LhVMrGyz5G0%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-32650c5be84fbcd8",
+      "title": "Paper 2 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kLyzZL2Qmxs%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kLyzZL2Qmxs%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-33318748e4607c41",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Hm9nBrsCftw%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Hm9nBrsCftw%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b02e450c41965043",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lhV4PCodPHE%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lhV4PCodPHE%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-75f34f5ae95e5b90",
+      "title": "Memo 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=td2UyEWCJBw%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=td2UyEWCJBw%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bcca89f0fd2ad6e3",
+      "title": "Memo 2 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DBFv83Qk8m0%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DBFv83Qk8m0%3d&tabid=1508&portalid=0&mid=6171&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-abe489510ae850bc",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=k4-2DaY5lys%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=k4-2DaY5lys%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-79e9eb9018fb672b",
+      "title": "Paper 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xf2SH6kI0WQ%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xf2SH6kI0WQ%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-56f3e09cde64f018",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qrOWwxg_L2E%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qrOWwxg_L2E%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6d66d075129afee5",
+      "title": "Paper 2 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XuMcZhVD9Qk%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XuMcZhVD9Qk%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cbc5aae6dc6edb13",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xmGZ_Bu5e3o%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xmGZ_Bu5e3o%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d75bf7ec3b1d57d1",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wTAivdIFpTk%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wTAivdIFpTk%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1e9969b78b00d7a6",
+      "title": "Memo 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jXc0jjkN-6E%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jXc0jjkN-6E%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-49f77bf512889547",
+      "title": "Memo 2 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kPwILUc2Hks%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kPwILUc2Hks%3d&tabid=1375&portalid=0&mid=5736&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-300d1be946f2e80d",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E92uKh1kWO0%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E92uKh1kWO0%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-24591d8dd328cf22",
+      "title": "Paper 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=c3w7beRrxt8%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=c3w7beRrxt8%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a519274f31730e9b",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yCm2A9uv2KQ%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yCm2A9uv2KQ%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2db2edb747278a2d",
+      "title": "Paper 2 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Vub_UrZiqKY%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Vub_UrZiqKY%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e30009da6892db95",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TEHWFcbmYeE%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TEHWFcbmYeE%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7b99565945214d9e",
+      "title": "Memo 2 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XqwTI6swAcw%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XqwTI6swAcw%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Memo 2 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1ed8ad6ea667a39d",
+      "title": "Memo 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UW0sSoNeY8s%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UW0sSoNeY8s%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ce0a7ebc7bc6cc77",
+      "title": "Memo 2 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=P300FVcXRO0%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=P300FVcXRO0%3d&tabid=1000&portalid=0&mid=4436&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Memo 2 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

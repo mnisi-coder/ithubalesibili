@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sepedi SAL",
+    "subjectSlug": "sepedi-sal",
+    "year": 2023,
+    "totalDocuments": 5,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-d88563eced07581e",
+      "title": "Sepedi P2 SAL (Limpopo)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EAv5wgfLzY8%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=EAv5wgfLzY8%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi P2 SAL (Limpopo)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7f6640d31e0d4af1",
+      "title": "Sepedi SAL P2 (Gauteng)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0QuxYnbUv9Y%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0QuxYnbUv9Y%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P2 (Gauteng)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a6df568351ba7901",
+      "title": "Sepedi SAL P3",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LuDv6lVJrvU%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LuDv6lVJrvU%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P3",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-602b00b642e7cbff",
+      "title": "Sepedi SAL P2 Memo (Limpopo)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sH6huTsTbBI%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sH6huTsTbBI%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P2 Memo (Limpopo)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c1042a046cb982a9",
+      "title": "Sepedi SAL P3 Memo",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2023,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2023 NSC November Exam papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-tgeHlkhqng%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-tgeHlkhqng%3d&tabid=4682&portalid=0&mid=12653&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2023 NSC November Exam papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2023NSCNovemberpastpapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P3 Memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

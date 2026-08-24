@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Accounting",
+    "subjectSlug": "accounting",
+    "year": 2018,
+    "totalDocuments": 18,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-61ab33c4c74ff53d",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mx79jnn8dLw%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mx79jnn8dLw%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7900688412ca00a1",
+      "title": "Paper 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AKE8GhmgnSI%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AKE8GhmgnSI%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4a14ecd8df031b4a",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-WMl7SgiTS8%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-WMl7SgiTS8%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c0eea3dd7b69ed34",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aHyl-aNrn1g%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aHyl-aNrn1g%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a866b3ec473b4f38",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8UMzAnpa1wQ%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8UMzAnpa1wQ%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bd369a34fbd091f1",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2018 November NSC Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e2mkiuGGPCA%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e2mkiuGGPCA%3d&tabid=2268&portalid=0&mid=8595&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2018 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2268&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0d04f9174e2d04ee",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JhlErIMoqqY%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JhlErIMoqqY%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-148157d280dffbca",
+      "title": "Paper 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=uH-MZwgiHag%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=uH-MZwgiHag%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-106d0e4d16e5e6b6",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IBWK_ys2rrw%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IBWK_ys2rrw%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d8844a73b97da18c",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S26lmTcvGak%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S26lmTcvGak%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b0a1348220e75740",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eLByvQE93ow%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eLByvQE93ow%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-639d5c6ed78a7791",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2018 May/June NSC Exam Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=36Bphx2_EJg%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=36Bphx2_EJg%3d&tabid=2182&portalid=0&mid=8243&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2018 May/June NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2182&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-79891182342ccce9",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TtjBVX-Weto%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TtjBVX-Weto%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-11f9d2f2b8fa9580",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S8MhUmqzBRk%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S8MhUmqzBRk%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ed06222bd2029b06",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5iJRnnlWL44%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5iJRnnlWL44%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4787675f8403430c",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yHQqoKiTC0M%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yHQqoKiTC0M%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-556a3deb7abbaed1",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VxtlL9-03S4%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VxtlL9-03S4%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-80089e355a4726fe",
+      "title": "Paper 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2018,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+      "documentType": "supplementary-paper",
+      "documentTypeLabel": "Supplementary paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fJhUv6zhBjA%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fJhUv6zhBjA%3d&tabid=1920&portalid=0&mid=7576&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2018 Grade 12 NSC Supplementary Exams (Feb/March)",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2018SupplementaryExams.aspx",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "supplementary-paper"
+        }
+      ]
+    }
+  ]
+}

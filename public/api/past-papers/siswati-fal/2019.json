@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Siswati FAL",
+    "subjectSlug": "siswati-fal",
+    "year": 2019,
+    "totalDocuments": 11,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-a587966c109683a3",
+      "title": "Siswati FAL P1",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ow6wFId1cTQ%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Ow6wFId1cTQ%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P1",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b272c59fa633d9b6",
+      "title": "Siswati FAL P2",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DRtn4U9rrLc%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DRtn4U9rrLc%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P2",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e7d126de91cbab4c",
+      "title": "Siswati FAL P3",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jErfpMjDvfI%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jErfpMjDvfI%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P3",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P3 Nov Memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-549ea8429783640b",
+      "title": "Siswati FAL P1 Nov Memo",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jj9QEojdgu0%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=jj9QEojdgu0%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P1 Nov Memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a7749c4a72047f11",
+      "title": "Siswati FAL P2 Nov Memo",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JylAMlsTAhA%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=JylAMlsTAhA%3d&tabid=2556&portalid=0&mid=9026&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P2 Nov Memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-686fa774641cb2f1",
+      "title": "Siswati FAL P1",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tyVExpMv4r0%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tyVExpMv4r0%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P1",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1c5f84b01e636f1c",
+      "title": "Siswati FAL P2",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CAoqT5ERYQM%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CAoqT5ERYQM%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P2",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4bd6a1ac04d71af5",
+      "title": "Siswati FAL P3",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cFlW9jUW7Ic%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cFlW9jUW7Ic%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P3",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a8d55f71ad3f71a8",
+      "title": "Siswati FAL P1 Memo",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zg_cyriLDVQ%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zg_cyriLDVQ%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P1 Memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d5bb2a867d6bf1ca",
+      "title": "Siswati FAL P2 memo",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZiVddWUzT2M%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZiVddWUzT2M%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P2 memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c297fe0ce66e4435",
+      "title": "Siswati FAL P3 Memo",
+      "subject": "Siswati FAL",
+      "subjectSlug": "siswati-fal",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bfIKTpK1Luw%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bfIKTpK1Luw%3d&tabid=2468&portalid=0&mid=8920&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati FAL P3 Memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

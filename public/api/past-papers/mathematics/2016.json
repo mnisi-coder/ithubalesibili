@@ -1,0 +1,664 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Mathematics",
+    "subjectSlug": "mathematics",
+    "year": 2016,
+    "totalDocuments": 21,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-a052c0224517d829",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fbgP5xZcSyM%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fbgP5xZcSyM%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-36d7ad571bf154f8",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=z8L8L6YJt7k%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=z8L8L6YJt7k%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3d0462b65033e13c",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=x_3a43mAuCg%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=x_3a43mAuCg%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-52e55b44e63f58e2",
+      "title": "Paper 2 Answerbook (English & Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AcXjgKYw5aU%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=AcXjgKYw5aU%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answerbook (English & Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-24ffbf3d48d02dbb",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mf2vXwdMvgs%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mf2vXwdMvgs%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematics",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-de5ff7b5341e1ad3",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZcumaObYY0U%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZcumaObYY0U%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5fdd2154a1756fea",
+      "title": "Memo 2 (Afrikaans & English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BREWbevmj5A%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BREWbevmj5A%3d&tabid=1508&portalid=0&mid=6179&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans & English)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d4c9a209a632c287",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=o-_Lda2sU6A%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=o-_Lda2sU6A%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3c63cab9f94c0552",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Dlm_qdD0UXg%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Dlm_qdD0UXg%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d664bccb4d5c7d89",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6GmDw_chQ-g%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6GmDw_chQ-g%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-430df5e6655b7cda",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7PIL9W28Vus%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7PIL9W28Vus%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematics",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4165b02bec7a7d16",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PQbrmHH0dYA%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PQbrmHH0dYA%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bb3e9e00a450ef12",
+      "title": "Memo 2 (Afrikaans & English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Rxmtx5TjXpw%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Rxmtx5TjXpw%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 2 (Afrikaans & English)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0ac08539bf795c52",
+      "title": "Paper 2 Answer Book (English & Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tDCdylFuArc%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tDCdylFuArc%3d&tabid=1375&portalid=0&mid=5741&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 2 Answer Book (English & Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-da974e19f64dee26",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GLShcCSWw4Q%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GLShcCSWw4Q%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9f3077977895341b",
+      "title": "Paper 1 (English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7Sy6UL5jAQM%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7Sy6UL5jAQM%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Mathematics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3dc0c2998fe06b19",
+      "title": "Paper 2 (Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ceRJqXKF2Tk%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ceRJqXKF2Tk%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 2 (Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c4673d85e61bd584",
+      "title": "Paper 2 Addendum (English & Afrikaans)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wTIK8IptQKM%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wTIK8IptQKM%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 2 Addendum (English & Afrikaans)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0fa0d03b43207463",
+      "title": "Paper 2 (English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QzhjP-_HfQ8%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QzhjP-_HfQ8%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Paper 2 (English)",
+          "sourceSubject": "Mathematics",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2cca93d6261cc2a9",
+      "title": "Memo 1 (Afrikaans and English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2kpZHA88FS4%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2kpZHA88FS4%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Memo 1 (Afrikaans and English)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6e52b658b61ad7c0",
+      "title": "Memo 2 (Afrikaans & English)",
+      "subject": "Mathematics",
+      "subjectSlug": "mathematics",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Zr1WcdmbKek%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Zr1WcdmbKek%3d&tabid=1000&portalid=0&mid=4409&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Memo 2 (Afrikaans & English)",
+          "sourceSubject": "Mathematics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Economics",
+    "subjectSlug": "economics",
+    "year": 2012,
+    "totalDocuments": 8,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-f0f1a20aef00ec45",
+      "title": "Economics Afrikaans memo",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=V6NzMo3LdXM%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=V6NzMo3LdXM%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Economics Afrikaans memo",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-da61c3ec37a098d8",
+      "title": "Economics English memo",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R1s-fiR2ZK8%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=R1s-fiR2ZK8%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Economics English memo",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-743ad356d71f75be",
+      "title": "Economics Afrikaans",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "document",
+      "documentTypeLabel": "Supporting document",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=an9u_OK-JWI%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=an9u_OK-JWI%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Economics Afrikaans",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "document"
+        }
+      ]
+    },
+    {
+      "id": "dbe-81e81e98adcf8be9",
+      "title": "Economics English",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "document",
+      "documentTypeLabel": "Supporting document",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GBxO4c7AB90%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GBxO4c7AB90%3d&tabid=626&portalid=0&mid=2067&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Economics English",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "document"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cc76f160332cee6f",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LOYRyUes3dY%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=LOYRyUes3dY%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-debe614ee4c9b61d",
+      "title": "Paper 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=80STjx-YzM0%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=80STjx-YzM0%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a640d348d0690ffa",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cMuPslftQ9s%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cMuPslftQ9s%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Economics",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-eeac981fd9473bb4",
+      "title": "Memo 1 (English)",
+      "subject": "Economics",
+      "subjectSlug": "economics",
+      "year": 2012,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2012 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5qX5PnVE0Q0%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=5qX5PnVE0Q0%3d&tabid=649&portalid=0&mid=2343&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2012 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=649&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Economics",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

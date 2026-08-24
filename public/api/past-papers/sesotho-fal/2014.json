@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sesotho FAL",
+    "subjectSlug": "sesotho-fal",
+    "year": 2014,
+    "totalDocuments": 11,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-06bf06b0007426d7",
+      "title": "Sesotho FAL P1",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2014 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Zs-DvrSmeZA%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Zs-DvrSmeZA%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2014 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-992873d1896ff85d",
+      "title": "Sesotho FAL P2",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2014 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BUeCLB32P1Y%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BUeCLB32P1Y%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2014 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-f754c99ee07881a4",
+      "title": "Sesotho FAL P1 memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2014 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CN6veH8-h_w%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CN6veH8-h_w%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2014 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0e357e1c4cef0c89",
+      "title": "Sesotho FAL P2 memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2014 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ea9qZf3zFqc%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ea9qZf3zFqc%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2014 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6aeab2c8921d657d",
+      "title": "Sesotho FAL P3 memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2014 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iWJg8j3KfuU%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iWJg8j3KfuU%3d&tabid=568&portalid=0&mid=1549&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2014 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-efafb722519e8d59",
+      "title": "Sesotho FAL P1",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2014 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UsP0L-CfcUg%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UsP0L-CfcUg%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2014 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-06bf3a1d926b9ecc",
+      "title": "Sesotho FAL P2",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2014 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UphHRggDYaQ%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UphHRggDYaQ%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2014 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4de35296fa9fae44",
+      "title": "Sesotho FAL P3",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March",
+        "November"
+      ],
+      "examination": "2014 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BNS0OfYKElI%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BNS0OfYKElI%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2014 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "November",
+          "examination": "2014 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=568&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2fdfe09abd9ac77e",
+      "title": "Sesotho FAL P1 memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2014 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KYyHdMwxFKA%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KYyHdMwxFKA%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2014 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P1 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-817f9f112447588d",
+      "title": "Sesotho FAL P2 memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2014 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8KhevKLdyjk%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=8KhevKLdyjk%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2014 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P2 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b2466111d83d1c48",
+      "title": "Sesotho FAL P3 memo",
+      "subject": "Sesotho FAL",
+      "subjectSlug": "sesotho-fal",
+      "year": 2014,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2014 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sesotho",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7KGKmA1D9Qg%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7KGKmA1D9Qg%3d&tabid=584&portalid=0&mid=1685&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2014 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=584&tabid=593&portalid=0&mid=1741",
+          "title": "Sesotho FAL P3 memo",
+          "sourceSubject": "Sesotho",
+          "language": "Sesotho",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

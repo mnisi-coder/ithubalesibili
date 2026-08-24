@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Siswati HL",
+    "subjectSlug": "siswati-hl",
+    "year": 2020,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-933c405c77dc32cb",
+      "title": "Siswati HL P1",
+      "subject": "Siswati HL",
+      "subjectSlug": "siswati-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X-6YO2YOkVQ%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=X-6YO2YOkVQ%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati HL P1",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c20147f58fe8005f",
+      "title": "Siswati HL P2",
+      "subject": "Siswati HL",
+      "subjectSlug": "siswati-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=P0aO2zxHaR0%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=P0aO2zxHaR0%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati HL P2",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b31cde35885dfdc6",
+      "title": "Siswati HL P3",
+      "subject": "Siswati HL",
+      "subjectSlug": "siswati-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "siSwati",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2u39lpm_tjE%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2u39lpm_tjE%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati HL P3",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7f00645326aa9a37",
+      "title": "Siswati HL P1 memo",
+      "subject": "Siswati HL",
+      "subjectSlug": "siswati-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lpcHnpg-mtQ%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=lpcHnpg-mtQ%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati HL P1 memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6205b51ea7682701",
+      "title": "Siswati HL P2 memo",
+      "subject": "Siswati HL",
+      "subjectSlug": "siswati-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UrcRFLaBNEY%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=UrcRFLaBNEY%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati HL P2 memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1da3fd36799540d7",
+      "title": "Siswati HL P3 memo",
+      "subject": "Siswati HL",
+      "subjectSlug": "siswati-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "siSwati",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gfs1oo--8O4%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gfs1oo--8O4%3d&tabid=2702&portalid=0&mid=10162&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Siswati HL P3 memo",
+          "sourceSubject": "Siswati",
+          "language": "siSwati",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

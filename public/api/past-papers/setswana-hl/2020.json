@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Setswana HL",
+    "subjectSlug": "setswana-hl",
+    "year": 2020,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-afdfd08dbc08a8d4",
+      "title": "Setswana HL P1",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t6U8Debr1Us%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=t6U8Debr1Us%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P1",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0ec5d97b331cf11b",
+      "title": "Setswana HL P2",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_wpmxEBrJ-8%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_wpmxEBrJ-8%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P2",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7eebae5ae22bb2e3",
+      "title": "Setswana HL P3",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=z66HdUL2BFE%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=z66HdUL2BFE%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P3",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9234a375b8517abd",
+      "title": "Setswana HL P1 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_HQ6BPufmek%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=_HQ6BPufmek%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P1 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2aa2c6c8226ed9fb",
+      "title": "Setswana HL P2 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7srY39VkwIw%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7srY39VkwIw%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P2 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-37c55e1f48e05dce",
+      "title": "Setswana HL P3 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Yh6o532yFwk%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Yh6o532yFwk%3d&tabid=2702&portalid=0&mid=10163&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P3 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

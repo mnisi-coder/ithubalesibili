@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Afrikaans FAL",
+    "subjectSlug": "afrikaans-fal",
+    "year": 2016,
+    "totalDocuments": 18,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-5807470fdf334be3",
+      "title": "Afrikaans FAL P1",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=48177ufpP6Q%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=48177ufpP6Q%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P1",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-79bfd1516c3811dd",
+      "title": "Afrikaans FAL P2",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OGiYHkpNxoQ%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OGiYHkpNxoQ%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P2",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-24af94dde10180b4",
+      "title": "Afrikaans FAL P3",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i2D71LJ5m6U%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=i2D71LJ5m6U%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P3",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1075b164fe0bcf6f",
+      "title": "Afrikaans FAL P1 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ashPDDkqT2k%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ashPDDkqT2k%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P1 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bf2da744a84c5d01",
+      "title": "Afrikaans FAL P2 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SiA-d3muiBI%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=SiA-d3muiBI%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P2 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-bf4195da4b2febeb",
+      "title": "Afrikaans FAL P3 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "October/November",
+      "sessions": [
+        "October/November"
+      ],
+      "examination": "2016 NSC Examinations (Oct/Nov)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Hejn3AaVlo0%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Hejn3AaVlo0%3d&tabid=1508&portalid=0&mid=6148&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "October/November",
+          "examination": "2016 NSC Examinations (Oct/Nov)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1508&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P3 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-539c0666bdfb6ff6",
+      "title": "Afrikaans FAL P1",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6zrO6c3ANcc%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6zrO6c3ANcc%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P1",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-303356448b94fa9b",
+      "title": "Afrikaans FAL P2",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=31YDSErra0E%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=31YDSErra0E%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P2",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-02cc91765264b024",
+      "title": "Afrikaans FAL P3",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=T-8GBFqUnrg%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=T-8GBFqUnrg%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P3",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e17fbc0fd7b5cb97",
+      "title": "Afrikaans FAL P1 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=99lJt7caEsk%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=99lJt7caEsk%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P1 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-44d67c777ef0ae56",
+      "title": "Afrikaans FAL P2 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FiqgfhTZeQ4%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FiqgfhTZeQ4%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P2 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e646a441d115ba47",
+      "title": "Afrikaans FAL P3 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2016 ASC Exam Papers (May/June)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4HgV650-OFc%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4HgV650-OFc%3d&tabid=1375&portalid=0&mid=5720&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2016 ASC Exam Papers (May/June)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1375&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans FAL P3 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4d510962246c31b1",
+      "title": "Afrikaans FAL P1",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=G-oVOg6vHn8%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=G-oVOg6vHn8%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Afrikaans FAL P1",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4a3d88b39016dbc3",
+      "title": "Afrikaans FAL P2",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GhU08E2GjQw%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GhU08E2GjQw%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Afrikaans FAL P2",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c50a3f8e7de314e0",
+      "title": "Afrikaans FAL P3",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4xoPVy2KS4c%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4xoPVy2KS4c%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Afrikaans FAL P3",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-903032fbdea4ccd1",
+      "title": "Afrikaans FAL P1 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yOfpRjT33UY%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yOfpRjT33UY%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Afrikaans FAL P1 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c2f9cfd764419e97",
+      "title": "Afrikaans FAL P2 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KC9NSqEsNwI%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=KC9NSqEsNwI%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Afrikaans FAL P2 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2bf80f52bb476af5",
+      "title": "Afrikaans FAL P3 memo",
+      "subject": "Afrikaans FAL",
+      "subjectSlug": "afrikaans-fal",
+      "year": 2016,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2016 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pEc0x9LGzV0%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pEc0x9LGzV0%3d&tabid=1000&portalid=0&mid=4423&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2016 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2016FebMarchNSCExaminationPapers.aspx",
+          "title": "Afrikaans FAL P3 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

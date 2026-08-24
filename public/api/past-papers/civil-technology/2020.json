@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Civil Technology",
+    "subjectSlug": "civil-technology",
+    "year": 2020,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-4ddc24c2fa509117",
+      "title": "Civil Services Paper 1 (Afrikaans)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GdI2wltDPCc%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GdI2wltDPCc%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Civil Services Paper 1 (Afrikaans)",
+          "sourceSubject": "Civil Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fd5ff27ff4f1f0e3",
+      "title": "Construction Paper 1 (Afrikaans)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-h9sZIpb2c0%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-h9sZIpb2c0%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Construction Paper 1 (Afrikaans)",
+          "sourceSubject": "Civil Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-04d48d5579febad0",
+      "title": "Woodworking Paper 1 (Afrikaans)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TpuYp-3VgTk%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=TpuYp-3VgTk%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Woodworking Paper 1 (Afrikaans)",
+          "sourceSubject": "Civil Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-76a72cd819eafa0e",
+      "title": "Civil Services Paper 1 (English)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zuewL86ryUE%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=zuewL86ryUE%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Civil Services Paper 1 (English)",
+          "sourceSubject": "Civil Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1348ed6ff2e92636",
+      "title": "Construction Paper 1 (English)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Sv6timqR030%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Sv6timqR030%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Construction Paper 1 (English)",
+          "sourceSubject": "Civil Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9120169912b78541",
+      "title": "Woodworking Paper 1 (English)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tRqBsqrHwtg%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tRqBsqrHwtg%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Woodworking Paper 1 (English)",
+          "sourceSubject": "Civil Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1df9c44574c8a41a",
+      "title": "Civil Services Memo 1 (Afrikaans)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3TpCIgd2pOQ%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=3TpCIgd2pOQ%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Civil Services Memo 1 (Afrikaans)",
+          "sourceSubject": "Civil Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4948cfa861455002",
+      "title": "Construction Memo 1 (Afrikaans)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=G2qpDccTE4w%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=G2qpDccTE4w%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Construction Memo 1 (Afrikaans)",
+          "sourceSubject": "Civil Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0381876767b82de5",
+      "title": "Woodworking Memo 1 (Afrikaans)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9Lw2UODACvY%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9Lw2UODACvY%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Woodworking Memo 1 (Afrikaans)",
+          "sourceSubject": "Civil Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5be72cfd2386d31a",
+      "title": "Civil Services Memo 1 (English)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pIDOsZ2iJgo%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=pIDOsZ2iJgo%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Civil Services Memo 1 (English)",
+          "sourceSubject": "Civil Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b9a78a5800834ec2",
+      "title": "Construction Memo 1 (English)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=NITQYxKse78%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=NITQYxKse78%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Construction Memo 1 (English)",
+          "sourceSubject": "Civil Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9280b725f400fd81",
+      "title": "Woodworking Memo 1 (English)",
+      "subject": "Civil Technology",
+      "subjectSlug": "civil-technology",
+      "year": 2020,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2020 NSC and SC Exam Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rSjQegxt_yw%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=rSjQegxt_yw%3d&tabid=2702&portalid=0&mid=9617&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2020 NSC and SC Exam Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2fCurriculum%2fNationalSeniorCertificate(NSC)Examinations%2f2020NSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Woodworking Memo 1 (English)",
+          "sourceSubject": "Civil Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

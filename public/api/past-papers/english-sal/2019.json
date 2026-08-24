@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "English SAL",
+    "subjectSlug": "english-sal",
+    "year": 2019,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-5a3fcc50b09c6931",
+      "title": "English SAL P1 (Gauteng)",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bPMvWxZghPE%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=bPMvWxZghPE%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Gauteng)",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d51f6194c367b09c",
+      "title": "English SAL P1 (Western Cape)",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4JjQhsTzBNs%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4JjQhsTzBNs%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 (Western Cape)",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6da58981ffc1b58d",
+      "title": "English SAL P2",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tZ2Gk-C2XpY%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tZ2Gk-C2XpY%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P2",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a3046e2e4044706a",
+      "title": "English SAL P1 Nov Memo Gauteng",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FdIr6B8pZs0%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FdIr6B8pZs0%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 Nov Memo Gauteng",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8c49b047649cfa9a",
+      "title": "English SAL P1 Nov Memo Western Cape",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7MB8yi4nANM%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7MB8yi4nANM%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P1 Nov Memo Western Cape",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-832725aae084f0bd",
+      "title": "English SAL P2 Nov Memo",
+      "subject": "English SAL",
+      "subjectSlug": "english-sal",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=z2dmN_oGOnc%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=z2dmN_oGOnc%3d&tabid=2556&portalid=0&mid=9034&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "English SAL P2 Nov Memo",
+          "sourceSubject": "English",
+          "language": "English",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

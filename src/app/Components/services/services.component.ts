@@ -14,6 +14,6 @@ export class ServicesComponent {
   }
 
   examPapers(){
-    this.router.navigate(['Subjects']);
+    this.router.navigate(['/subjects']);
   }
 }

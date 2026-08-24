@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sepedi SAL",
+    "subjectSlug": "sepedi-sal",
+    "year": 2008,
+    "totalDocuments": 3,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-3ed15fb83feed73d",
+      "title": "Sepedi SAL P1 (Gauteng)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D09ZSy8zu9Q%3d&tabid=694&portalid=0&mid=2637&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=D09ZSy8zu9Q%3d&tabid=694&portalid=0&mid=2637&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 (Gauteng)",
+          "sourceSubject": "sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1a815ec39d44c4e2",
+      "title": "Sepedi SAL P1 (Limpopo)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cZ1_P-XShGM%3d&tabid=694&portalid=0&mid=2637&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cZ1_P-XShGM%3d&tabid=694&portalid=0&mid=2637&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 (Limpopo)",
+          "sourceSubject": "sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-0d7515d96574ec17",
+      "title": "Sepedi SAL P2",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GDhnwh0nnUo%3d&tabid=694&portalid=0&mid=2637&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=GDhnwh0nnUo%3d&tabid=694&portalid=0&mid=2637&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P2",
+          "sourceSubject": "sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Sepedi SAL",
+    "subjectSlug": "sepedi-sal",
+    "year": 2012,
+    "totalDocuments": 6,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-86ce4a4794e8700e",
+      "title": "Sepedi SAL P1 (Gauteng)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vizR_AB7C9I%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=vizR_AB7C9I%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 (Gauteng)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b2059e72c21451ba",
+      "title": "Sepedi SAL P1 (Limpopo)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=O3IJEynpbYE%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=O3IJEynpbYE%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 (Limpopo)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8cefdfbdc0a6f77d",
+      "title": "Sepedi SAL P2",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=35deOiSXB4M%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=35deOiSXB4M%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P2",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5188a6bef49a2373",
+      "title": "Sepedi SAL P1 memo (Gauteng)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=90e5MZlXzmw%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=90e5MZlXzmw%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 memo (Gauteng)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-098672a6464240c5",
+      "title": "Sepedi SAL P1 memo (Limpopo)",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Yfe21IxtRwA%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Yfe21IxtRwA%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P1 memo (Limpopo)",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fc5ff5b3e9908a82",
+      "title": "Sepedi SAL P2 memo",
+      "subject": "Sepedi SAL",
+      "subjectSlug": "sepedi-sal",
+      "year": 2012,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2012 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Sepedi",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=K41PWo52wOg%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=K41PWo52wOg%3d&tabid=626&portalid=0&mid=2093&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2012 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=626&tabid=593&portalid=0&mid=1741",
+          "title": "Sepedi SAL P2 memo",
+          "sourceSubject": "Sepedi",
+          "language": "Sepedi",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Setswana HL",
+    "subjectSlug": "setswana-hl",
+    "year": 2013,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-03dfc331ffacbc67",
+      "title": "Setswana HL P1",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DN6-sP9ohfc%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=DN6-sP9ohfc%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P1",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-92e69cf8d89813f3",
+      "title": "Setswana HL P2",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yzuYLUVPDVE%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yzuYLUVPDVE%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P2",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9189b6678038ee1a",
+      "title": "Setswana HL P3",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4db6saUq4CY%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4db6saUq4CY%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P3",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4f709d354c673957",
+      "title": "Setswana HL P1 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tYkNaKYC7as%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tYkNaKYC7as%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P1 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3186412f5b088473",
+      "title": "Setswana HL P2 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hRE3xxiMTlQ%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hRE3xxiMTlQ%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P2 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d289e648564c6f3d",
+      "title": "Setswana HL P3 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2013 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=L_qc1bfo3JI%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=L_qc1bfo3JI%3d&tabid=584&portalid=0&mid=1686&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2013 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=607&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P3 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6f820562f6223426",
+      "title": "Setswana HL P1",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YVdl2V_5AiQ%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YVdl2V_5AiQ%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P1",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b34af606e4b532f2",
+      "title": "Setswana HL P2",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2U9Lvy9AIV4%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2U9Lvy9AIV4%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P2",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b7c6f57f6e39a1f7",
+      "title": "Setswana HL P3",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Setswana",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Psngi8DsgBY%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Psngi8DsgBY%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P3",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-cdcc32cef7c12ce0",
+      "title": "Setswana HL P1 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OLLyp_sy6OY%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OLLyp_sy6OY%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P1 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-478809fbb1bb8c8f",
+      "title": "Setswana HL P2 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7AxQujnf3LA%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7AxQujnf3LA%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P2 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-74eae8012f5c766c",
+      "title": "Setswana HL P3 memo",
+      "subject": "Setswana HL",
+      "subjectSlug": "setswana-hl",
+      "year": 2013,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2013 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Setswana",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PNFPMV3Lr0I%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=PNFPMV3Lr0I%3d&tabid=610&portalid=0&mid=1945&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2013 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=610&tabid=593&portalid=0&mid=1741",
+          "title": "Setswana HL P3 memo",
+          "sourceSubject": "Setswana",
+          "language": "Setswana",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Electrical Technology",
+    "subjectSlug": "electrical-technology",
+    "year": 2019,
+    "totalDocuments": 24,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-e040144ad365cebf",
+      "title": "Digitals Paper 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2bXVhALHK-Q%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2bXVhALHK-Q%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Paper 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-12baebf700453aa2",
+      "title": "Electronics Paper 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sui3I7hx5x0%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sui3I7hx5x0%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Paper 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a77d77cf77e88823",
+      "title": "Power Systems Paper 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e0yuSN4KPYg%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=e0yuSN4KPYg%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Paper 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-38679248cb2a5a4e",
+      "title": "Digitals Paper 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S1YgcAC-OhU%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S1YgcAC-OhU%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Paper 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3e74af34369cac85",
+      "title": "Electronics Paper 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aV8_DEJmt1w%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aV8_DEJmt1w%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Paper 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1011cd87fa31852e",
+      "title": "Power Systems Paper 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-6aVrv9IIVw%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-6aVrv9IIVw%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Paper 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-21bdc2830719896d",
+      "title": "Digitals Paper 1 Memo (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4SuAKkPGH-0%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4SuAKkPGH-0%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Paper 1 Memo (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-340821a79eb28b96",
+      "title": "Electronics Paper 1 Memo(Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Yae7B-Vl5Fk%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Yae7B-Vl5Fk%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Paper 1 Memo(Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9d7b87c46132943c",
+      "title": "Power Systems Paper 1 Memo (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6RxGtvdX_b8%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=6RxGtvdX_b8%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Paper 1 Memo (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a29dd9ed8c723d66",
+      "title": "Digitals Paper 1 Memo (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-L9xsnoSsW4%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-L9xsnoSsW4%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Paper 1 Memo (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5f29c87a107526e0",
+      "title": "Electronics Paper 1 Memo(English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kJsuYeZFU1E%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=kJsuYeZFU1E%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Paper 1 Memo(English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8d3e235ae763f55b",
+      "title": "Power Systems Paper 1 Memo (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2019 NSC Examination Papers (November)",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=d0AImV3uFDs%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=d0AImV3uFDs%3d&tabid=2556&portalid=0&mid=9001&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2019 NSC Examination Papers (November)",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=2556&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Paper 1 Memo (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e09137be9197e17e",
+      "title": "Digitals Paper 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z3eJkn13RrE%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Z3eJkn13RrE%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Paper 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d1ca13abc3d7e1c1",
+      "title": "Electronics Paper 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1VE7j6a7X1U%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1VE7j6a7X1U%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Paper 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d80dbc8b68aaaaea",
+      "title": "Power Systems Paper 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ekUM4NrOTo8%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ekUM4NrOTo8%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Paper 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-56d86406a6aab595",
+      "title": "Digitals Paper 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0LHHKBECB2U%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0LHHKBECB2U%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Paper 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a69e49c4834fc687",
+      "title": "Electronics Paper 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-smKW5LwiHY%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-smKW5LwiHY%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Paper 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2f2a731a0ab91802",
+      "title": "Power Systems Paper 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sWTVXX8HaAI%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sWTVXX8HaAI%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Paper 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4a7bb8dfdd366955",
+      "title": "Digitals Memo 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eDVscX9Wfk0%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eDVscX9Wfk0%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Memo 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2f03d85d60e1132a",
+      "title": "Electronics Memo 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FYKyuPTHPaQ%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=FYKyuPTHPaQ%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Memo 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7f3f4bbac96b91b2",
+      "title": "Power Systems Memo 1 (Afrikaans)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=idh0mFjS2Kk%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=idh0mFjS2Kk%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Memo 1 (Afrikaans)",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2e87801ce4810ab1",
+      "title": "Digitals Memo 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hH08ztOfL2A%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=hH08ztOfL2A%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Digitals Memo 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-59ec8bf3d0960854",
+      "title": "Electronics Memo 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZKd3E9bacRU%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZKd3E9bacRU%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Electronics Memo 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8f254097e832871d",
+      "title": "Power Systems Memo 1 (English)",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2019,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2019 May/June Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gXdsHXlBlxg%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gXdsHXlBlxg%3d&tabid=2468&portalid=0&mid=8908&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2019 May/June Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=https%3a%2f%2fwww.education.gov.za%2f2019JuneNSCExamPapers.aspx&tabid=593&portalid=0&mid=1741",
+          "title": "Power Systems Memo 1 (English)",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

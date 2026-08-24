@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Electrical Technology",
+    "subjectSlug": "electrical-technology",
+    "year": 2008,
+    "totalDocuments": 2,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-829292e75b81e16a",
+      "title": "Electtrical Technology Afrikaans",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "document",
+      "documentTypeLabel": "Supporting document",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=spBjX2q2fZ8%3d&tabid=694&portalid=0&mid=2662&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=spBjX2q2fZ8%3d&tabid=694&portalid=0&mid=2662&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Electtrical Technology Afrikaans",
+          "sourceSubject": "Electrical Technology",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "document"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ad03932f2f21152b",
+      "title": "Electrical Technology English",
+      "subject": "Electrical Technology",
+      "subjectSlug": "electrical-technology",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "document",
+      "documentTypeLabel": "Supporting document",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=r3QfeZWZ0Vk%3d&tabid=694&portalid=0&mid=2662&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=r3QfeZWZ0Vk%3d&tabid=694&portalid=0&mid=2662&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Electrical Technology English",
+          "sourceSubject": "Electrical Technology",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "document"
+        }
+      ]
+    }
+  ]
+}

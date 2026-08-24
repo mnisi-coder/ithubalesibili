@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Accounting",
+    "subjectSlug": "accounting",
+    "year": 2015,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-eeda90bb0a2c24d3",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QkZWw3_P6zw%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QkZWw3_P6zw%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-45c427235c29a6ef",
+      "title": "Paper 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YyYukXSNxBk%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=YyYukXSNxBk%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ad433b53241f1cb4",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wKoGZ7ZBCNM%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wKoGZ7ZBCNM%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c268fb90ffae1a4c",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dxwefmLZaSA%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=dxwefmLZaSA%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3c61ef9a98a7f42b",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sI3iKGLPRLg%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sI3iKGLPRLg%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-006c4a2fd0d61d68",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=daIQtiz7IUA%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=daIQtiz7IUA%3d&tabid=979&portalid=0&mid=4270&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-44d51efef4d3ea88",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nUXbTTT4Yh8%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=nUXbTTT4Yh8%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8be750c60e09774e",
+      "title": "Paper 1 (english)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IODGQr6aFSc%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=IODGQr6aFSc%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (english)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b2cd00c253064f17",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BMaLWMXZ0sc%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=BMaLWMXZ0sc%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-35dcce4c0c34ed4f",
+      "title": "Memo 1 (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4jmvli75Zxk%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4jmvli75Zxk%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5eba90f78e987a34",
+      "title": "Paper 1 Answer Book (Afrikaans)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wExorx2FNdQ%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=wExorx2FNdQ%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (Afrikaans)",
+          "sourceSubject": "Accounting",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    },
+    {
+      "id": "dbe-a3e41f7f7a7216ca",
+      "title": "Paper 1 Answer Book (English)",
+      "subject": "Accounting",
+      "subjectSlug": "accounting",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "answer-book",
+      "documentTypeLabel": "Answer book",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aNr1yr6Z94c%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=aNr1yr6Z94c%3d&tabid=730&portalid=0&mid=2927&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Answer Book (English)",
+          "sourceSubject": "Accounting",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "answer-book"
+        }
+      ]
+    }
+  ]
+}

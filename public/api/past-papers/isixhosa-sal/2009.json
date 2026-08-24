@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiXhosa SAL",
+    "subjectSlug": "isixhosa-sal",
+    "year": 2009,
+    "totalDocuments": 4,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-9e8cca405a9e6c97",
+      "title": "IsiXhosa SAL P1 (Eastern Cape)",
+      "subject": "IsiXhosa SAL",
+      "subjectSlug": "isixhosa-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0gZ9H8wIAZA%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=0gZ9H8wIAZA%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa SAL P1 (Eastern Cape)",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-7471184093e6040d",
+      "title": "IsiXhosa SAL P1 (Western Cape)",
+      "subject": "IsiXhosa SAL",
+      "subjectSlug": "isixhosa-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yU2ZsPVI_XI%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yU2ZsPVI_XI%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa SAL P1 (Western Cape)",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8ab6d11f5765d8a9",
+      "title": "IsiXhosa SAL P2",
+      "subject": "IsiXhosa SAL",
+      "subjectSlug": "isixhosa-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=839fl0Ep-Lw%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=839fl0Ep-Lw%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa SAL P2",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-3f033d5218e2c5ae",
+      "title": "IsiXhosa SAL P2 Rubrics",
+      "subject": "IsiXhosa SAL",
+      "subjectSlug": "isixhosa-sal",
+      "year": 2009,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2009 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiXhosa",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QI1VXLPQqi0%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=QI1VXLPQqi0%3d&tabid=677&portalid=0&mid=2552&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2009 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=677&tabid=593&portalid=0&mid=1741",
+          "title": "IsiXhosa SAL P2 Rubrics",
+          "sourceSubject": "IsiXhosa",
+          "language": "isiXhosa",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    }
+  ]
+}

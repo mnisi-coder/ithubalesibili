@@ -1,29 +1,33 @@
-<main class="years-page">
+<main class="years-page detail-page">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a routerLink="/">Home</a>
     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-    <a routerLink="/Subjects">Exam Papers</a>
+    <a routerLink="/subjects">Exam Papers</a>
     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
     <span aria-current="page">{{ subjectName }}</span>
   </nav>
 
-  <a class="back-link" routerLink="/Subjects">
+  <a class="back-link" routerLink="/subjects">
     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
     Back to subjects
   </a>
 
-  <header class="page-header">
+  <header class="page-header resource-page-header">
     <span>Grade 12 resources</span>
     <h1>{{ subjectName }}</h1>
     <p>Select a year to view the available NSC examination documents.</p>
+    <div class="year-range" *ngIf="years.length">
+      <i class="fa-solid fa-database" aria-hidden="true"></i>
+      <span>Official data: {{ earliestYear }}–{{ latestYear }} · {{ years.length }} available years</span>
+    </div>
   </header>
 
   <section class="years-grid" *ngIf="years.length; else noYears" aria-label="Available examination years">
     <button class="year-card" type="button" *ngFor="let year of years" (click)="openYear(year)">
       <span class="year-icon"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
       <span class="year-copy">
-        <strong>{{ year }}</strong>
-        <small>{{ getPaperCount(year) }} {{ getPaperCount(year) === 1 ? 'paper set' : 'paper sets' }} available</small>
+        <strong>{{ year.year }}</strong>
+        <small>{{ year.documentCount }} {{ year.documentCount === 1 ? 'document' : 'documents' }} available</small>
       </span>
       <span class="view-link">View papers <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
     </button>
@@ -34,7 +38,7 @@
       <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
       <h2>No examination years found</h2>
       <p>There are currently no paper records for this subject.</p>
-      <a routerLink="/Subjects">Choose another subject</a>
+      <a routerLink="/subjects">Choose another subject</a>
     </section>
   </ng-template>
 </main>

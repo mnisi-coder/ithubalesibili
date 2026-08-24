@@ -1,28 +1,24 @@
-.ContainerForAll {
-  padding: 80px 0;
+.about-section {
+  padding: var(--section-space) 0;
   color: var(--color-text);
-  background: #ffffff;
+  background: var(--color-background);
 }
 
-.SectionforAboutme {
-  width: min(calc(100% - 40px), var(--content-width));
+.about-layout {
+  width: min(calc(100% - var(--layout-gutter)), var(--content-width));
   margin: 0 auto;
-}
-
-.SectionforImage {
   display: grid;
   grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
   gap: 72px;
 }
 
-.image {
+.about-media {
   display: flex;
   justify-content: center;
 }
 
-#Aboutme {
-  display: block;
+.about-media img {
   width: 100%;
   max-width: 450px;
   aspect-ratio: 4 / 3;
@@ -31,7 +27,7 @@
   box-shadow: var(--shadow-card-hover);
 }
 
-.MyStory {
+.about-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -40,19 +36,19 @@
 .about-eyebrow {
   color: var(--color-accent);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
 }
 
-.MyStory h2 {
+.about-copy h2 {
   margin: 8px 0 22px;
   color: var(--color-navy);
   font-size: clamp(30px, 4vw, 42px);
   line-height: 1.2;
 }
 
-.MyStory h2::after {
+.about-copy h2::after {
   content: '';
   display: block;
   width: 64px;
@@ -62,39 +58,40 @@
   background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
 }
 
-.MyStory p {
+.about-copy p {
   max-width: 610px;
-  margin: 0;
+  margin: 0 0 16px;
   color: var(--color-muted);
   font-size: 15px;
   line-height: 1.85;
 }
 
-.MyStory p span {
+.about-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.about-copy strong {
   color: var(--color-accent-dark);
   font-weight: 700;
 }
 
 @media (max-width: 800px) {
-  .ContainerForAll {
-    padding: 58px 0;
+  .about-section {
+    padding: var(--section-space-mobile) 0;
   }
 
-  .SectionforAboutme {
-    width: min(calc(100% - 30px), var(--content-width));
-  }
-
-  .SectionforImage {
+  .about-layout {
+    width: min(calc(100% - var(--layout-gutter-mobile)), var(--content-width));
     grid-template-columns: 1fr;
     gap: 38px;
   }
 
-  .MyStory {
+  .about-copy {
     align-items: center;
     text-align: center;
   }
 
-  .MyStory h2::after {
+  .about-copy h2::after {
     margin-inline: auto;
   }
 }

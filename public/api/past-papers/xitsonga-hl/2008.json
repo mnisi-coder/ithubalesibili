@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Xitsonga HL",
+    "subjectSlug": "xitsonga-hl",
+    "year": 2008,
+    "totalDocuments": 3,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-1a3a4fef2552fb2a",
+      "title": "Xitsonga HL P1",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XGMOxqYXfso%3d&tabid=694&portalid=0&mid=2645&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XGMOxqYXfso%3d&tabid=694&portalid=0&mid=2645&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P1",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2943a4a9f3c5f1bc",
+      "title": "Xitsonga HL P3",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4UcC8aG44ro%3d&tabid=694&portalid=0&mid=2645&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=4UcC8aG44ro%3d&tabid=694&portalid=0&mid=2645&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P3",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b8f9bb40d321e659",
+      "title": "Xitsonga HL P3 memo",
+      "subject": "Xitsonga HL",
+      "subjectSlug": "xitsonga-hl",
+      "year": 2008,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2008 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Xitsonga",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cTqxlKBlzjw%3d&tabid=694&portalid=0&mid=2645&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=cTqxlKBlzjw%3d&tabid=694&portalid=0&mid=2645&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2008 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=694&tabid=593&portalid=0&mid=1741",
+          "title": "Xitsonga HL P3 memo",
+          "sourceSubject": "Xitsonga",
+          "language": "Xitsonga",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

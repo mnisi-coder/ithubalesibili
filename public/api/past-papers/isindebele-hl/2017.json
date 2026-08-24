@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "IsiNdebele HL",
+    "subjectSlug": "isindebele-hl",
+    "year": 2017,
+    "totalDocuments": 18,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-8e4232e877e7fd44",
+      "title": "IsiNdebele HL P1",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2017 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9Ps9WOwGTmY%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=9Ps9WOwGTmY%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2017 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+          "title": "IsiNdebele HL P1",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-df62cdf7c255f30e",
+      "title": "IsiNdebele HL P2",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2017 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1Aehe80sMM8%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1Aehe80sMM8%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2017 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+          "title": "IsiNdebele HL P2",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2128f91333351ad9",
+      "title": "IsiNdebele HL P3",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2017 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZuLH828r2So%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZuLH828r2So%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2017 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+          "title": "IsiNdebele HL P3",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-2c953e8f0e6ffb80",
+      "title": "IsiNdebele HL P1 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2017 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qb46Ufdt1ao%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=qb46Ufdt1ao%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2017 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+          "title": "IsiNdebele HL P1 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-acb52ac231581fcb",
+      "title": "IsiNdebele HL P2 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2017 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2Ni5BHOEADA%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=2Ni5BHOEADA%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2017 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+          "title": "IsiNdebele HL P2 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-80dd22e13f3c6f62",
+      "title": "IsiNdebele HL P3 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2017 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xaBxt9Gwkm0%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xaBxt9Gwkm0%3d&tabid=1856&portalid=0&mid=7321&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2017 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+          "title": "IsiNdebele HL P3 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-c408fc7fd257b3a3",
+      "title": "IsiNdebele HL P1",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2017 May/June SC(a) Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-aXWFpmaYS0%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=-aXWFpmaYS0%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2017 May/June SC(a) Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+          "title": "IsiNdebele HL P1",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-dd985dd22d108c6d",
+      "title": "IsiNdebele HL P2",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2017 May/June SC(a) Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=s7gwhxmasSg%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=s7gwhxmasSg%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2017 May/June SC(a) Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+          "title": "IsiNdebele HL P2",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-aa176a998ca15631",
+      "title": "IsiNdebele HL P3",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2017 May/June SC(a) Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=c9FtaCsztfQ%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=c9FtaCsztfQ%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2017 May/June SC(a) Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+          "title": "IsiNdebele HL P3",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9a1cdf88d5ab6316",
+      "title": "IsiNdebele HL P1 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2017 May/June SC(a) Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XrhT5vKdK9Q%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=XrhT5vKdK9Q%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2017 May/June SC(a) Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+          "title": "IsiNdebele HL P1 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-5bf4950b62105c16",
+      "title": "IsiNdebele HL P2 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2017 May/June SC(a) Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=giwQOORNJ64%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=giwQOORNJ64%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2017 May/June SC(a) Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+          "title": "IsiNdebele HL P2 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-12a681de2d711852",
+      "title": "IsiNdebele HL P3 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "May/June",
+      "sessions": [
+        "May/June"
+      ],
+      "examination": "2017 May/June SC(a) Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CHu-yhwY1Wk%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=CHu-yhwY1Wk%3d&tabid=1686&portalid=0&mid=6734&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+      "appearances": [
+        {
+          "session": "May/June",
+          "examination": "2017 May/June SC(a) Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/SeniorCertificate/2017SCMay-JuneExampapers.aspx",
+          "title": "IsiNdebele HL P3 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-945012191c2a5458",
+      "title": "IsiNdebele HL P1",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2017 Feb/March NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iHOAkE68UXc%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=iHOAkE68UXc%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2017 Feb/March NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele HL P1",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-36fd53db0f02c397",
+      "title": "IsiNdebele HL P2",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2017 Feb/March NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WTwh6OW4yV0%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=WTwh6OW4yV0%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2017 Feb/March NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele HL P2",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-503f4050ff0f8bc7",
+      "title": "IsiNdebele HL P3",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2017 Feb/March NSC Exam Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xvnw558WtL8%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=xvnw558WtL8%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2017 Feb/March NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele HL P3",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-db612e3eac52fd4b",
+      "title": "IsiNdebele HL P1 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2017 Feb/March NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gjsyn9JPftU%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=gjsyn9JPftU%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2017 Feb/March NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele HL P1 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-6507f6965abec4f1",
+      "title": "IsiNdebele HL P2 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2017 Feb/March NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VPVFmLY9E_U%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=VPVFmLY9E_U%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2017 Feb/March NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele HL P2 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-90ca2b7cc84d5c94",
+      "title": "IsiNdebele HL P3 memo",
+      "subject": "IsiNdebele HL",
+      "subjectSlug": "isindebele-hl",
+      "year": 2017,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2017 Feb/March NSC Exam Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "isiNdebele",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tHPdgBvhZ-k%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tHPdgBvhZ-k%3d&tabid=1608&portalid=0&mid=6360&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2017 Feb/March NSC Exam Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=1608&tabid=593&portalid=0&mid=1741",
+          "title": "IsiNdebele HL P3 memo",
+          "sourceSubject": "IsiNdebele",
+          "language": "isiNdebele",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

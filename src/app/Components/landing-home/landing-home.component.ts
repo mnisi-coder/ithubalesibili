@@ -15,6 +15,6 @@ export class LandingHomeComponent {
   }
 
   examPapers(){
-    this.router.navigate(['Subjects']);
+    this.router.navigate(['/subjects']);
   }
 }

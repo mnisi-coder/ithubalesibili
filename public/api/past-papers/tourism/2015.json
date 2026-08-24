@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Tourism",
+    "subjectSlug": "tourism",
+    "year": 2015,
+    "totalDocuments": 8,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-f2a90fecf01f3c07",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sYTLL3B2dro%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sYTLL3B2dro%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Tourism",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4ab8fa1895d0bced",
+      "title": "Paper 1(English)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S87SYPw9TZQ%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=S87SYPw9TZQ%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Paper 1(English)",
+          "sourceSubject": "Tourism",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-e310327dacb09e78",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RxOyXiotNqg%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=RxOyXiotNqg%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Tourism",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-754b91f10bdf55aa",
+      "title": "Memo 1 (English)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yQ4yI4aA-tw%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=yQ4yI4aA-tw%3d&tabid=979&portalid=0&mid=4295&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Tourism",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-88b9190d29b86590",
+      "title": "Paper 1 (Afrikaans)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E-7TZSEw2zA%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=E-7TZSEw2zA%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (Afrikaans)",
+          "sourceSubject": "Tourism",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Braille (Afrikaans)",
+          "sourceSubject": "Tourism",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1122c2a9582273e4",
+      "title": "Paper 1 (English)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "English",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1fNsI9rboNo%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1fNsI9rboNo%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 (English)",
+          "sourceSubject": "Tourism",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        },
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Paper 1 Braille (English)",
+          "sourceSubject": "Tourism",
+          "language": "English",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-14aad43c2b39c80c",
+      "title": "Memo 1 (Afrikaans)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=tlzttkeA1mU%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "resolvedPdfUrl": null,
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (Afrikaans)",
+          "sourceSubject": "Tourism",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-51105408a9706e52",
+      "title": "Memo 1 (English)",
+      "subject": "Tourism",
+      "subjectSlug": "tourism",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "English",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=r79Tf_o6cKw%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=r79Tf_o6cKw%3d&tabid=730&portalid=0&mid=2907&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Memo 1 (English)",
+          "sourceSubject": "Tourism",
+          "language": "English",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

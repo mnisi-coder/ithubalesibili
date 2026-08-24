@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "subject": "Afrikaans HL",
+    "subjectSlug": "afrikaans-hl",
+    "year": 2015,
+    "totalDocuments": 12,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "id": "dbe-8c9de22314142808",
+      "title": "Afrikaans HL P1",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fT_eZyXr8ig%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=fT_eZyXr8ig%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Afrikaans HL P1",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-47ec7b29ea39c1e5",
+      "title": "Afrikaans HL P2",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=weG2mwiWu7M%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=weG2mwiWu7M%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Afrikaans HL P2",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-40beecb999cfeca0",
+      "title": "Afrikaans HL P3",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=C9RtrVmQyLc%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=C9RtrVmQyLc%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Afrikaans HL P3",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-b07475072010cf0b",
+      "title": "Afrikaans HL Memo 1",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": null,
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eyVJ08_EyQA%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eyVJ08_EyQA%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Afrikaans HL Memo 1",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": null,
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-d795c74c9ab3f0a3",
+      "title": "Afrikaans HL P2 memo",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7P_uz4yxRJE%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=7P_uz4yxRJE%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Afrikaans HL P2 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ec57fd88b3b1e2fc",
+      "title": "Afrikaans HL P3 memo",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "November",
+      "sessions": [
+        "November"
+      ],
+      "examination": "2015 November NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OITReXkzIsc%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=OITReXkzIsc%3d&tabid=979&portalid=0&mid=4298&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+      "appearances": [
+        {
+          "session": "November",
+          "examination": "2015 November NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/PastExamPapers/2015NovemberNSCExamPapers1.aspx",
+          "title": "Afrikaans HL P3 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-1f4e045a033f5aea",
+      "title": "Afrikaans HL P1",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oyapO0Vgfqg%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=oyapO0Vgfqg%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans HL P1",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-ead186b276849665",
+      "title": "Afrikaans HL P2",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sj6Xmz1yo74%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=sj6Xmz1yo74%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans HL P2",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-8ff1ac7001c9f4b9",
+      "title": "Afrikaans HL P3",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "question-paper",
+      "documentTypeLabel": "Question paper",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Q-AwPXw-a-c%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=Q-AwPXw-a-c%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans HL P3",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "question-paper"
+        }
+      ]
+    },
+    {
+      "id": "dbe-4a8563d7ab3d2ee7",
+      "title": "Afrikaans HL P1 memo",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P1",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M3QBtJ4QCp4%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=M3QBtJ4QCp4%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans HL P1 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P1",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-9220d5d093eac3cb",
+      "title": "Afrikaans HL P2 memo",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P2",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1KPw8jU3yMo%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=1KPw8jU3yMo%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans HL P2 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P2",
+          "documentType": "memorandum"
+        }
+      ]
+    },
+    {
+      "id": "dbe-fdb2ef39d25e91fb",
+      "title": "Afrikaans HL P3 memo",
+      "subject": "Afrikaans HL",
+      "subjectSlug": "afrikaans-hl",
+      "year": 2015,
+      "session": "Feb/March",
+      "sessions": [
+        "Feb/March"
+      ],
+      "examination": "2015 Feb/March NSC Examination Papers",
+      "documentType": "memorandum",
+      "documentTypeLabel": "Memorandum",
+      "language": "Afrikaans",
+      "paperNumber": "P3",
+      "downloadUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eWazYHTVuYw%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "resolvedPdfUrl": "https://www.education.gov.za/LinkClick.aspx?fileticket=eWazYHTVuYw%3d&tabid=730&portalid=0&mid=2932&forcedownload=true",
+      "sourcePageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+      "appearances": [
+        {
+          "session": "Feb/March",
+          "examination": "2015 Feb/March NSC Examination Papers",
+          "examinationPageUrl": "https://www.education.gov.za/LinkClick.aspx?link=730&tabid=593&portalid=0&mid=1741",
+          "title": "Afrikaans HL P3 memo",
+          "sourceSubject": "Afrikaans",
+          "language": "Afrikaans",
+          "paperNumber": "P3",
+          "documentType": "memorandum"
+        }
+      ]
+    }
+  ]
+}

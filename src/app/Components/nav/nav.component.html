@@ -22,7 +22,7 @@
     <nav class="desktop-nav" aria-label="Main navigation">
       <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
       <a routerLink="/learning-centres" routerLinkActive="active">Learning Centres</a>
-      <a routerLink="/Subjects" routerLinkActive="active">Exam Papers</a>
+      <a routerLink="/subjects" routerLinkActive="active">Exam Papers</a>
       <a class="contact-link" routerLink="/" fragment="contact">Contact</a>
     </nav>
   </div>
@@ -38,7 +38,7 @@
   >
     <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeLSide()">Home</a>
     <a routerLink="/learning-centres" routerLinkActive="active" (click)="closeLSide()">Learning Centres</a>
-    <a routerLink="/Subjects" routerLinkActive="active" (click)="closeLSide()">Exam Papers</a>
+    <a routerLink="/subjects" routerLinkActive="active" (click)="closeLSide()">Exam Papers</a>
     <a routerLink="/" fragment="contact" (click)="closeLSide()">Contact</a>
   </nav>
 </header>

@@ -7,7 +7,7 @@ export const VIDEO_DATA = [
   creator: "Bukho Maths & Science",
   platform: "YouTube",
   type: "Playlist",
-  image: "assets/BukhoMathsAndScience.png",
+  image: "/assets/contenthub/BukhoMathsAndScience.png",
   url: "https://youtube.com/playlist?list=PL1NZfkAa3I2PuYzb6Vvj_ugIg8Uu1Ydbm"
 }
 

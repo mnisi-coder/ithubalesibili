@@ -1,0 +1,5320 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "generatedAt": "2026-08-24T21:56:18.846Z",
+    "totalSubjects": 66,
+    "sourceName": "South African Department of Basic Education",
+    "sourceUrl": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/NSCPastExaminationpapers.aspx"
+  },
+  "data": [
+    {
+      "name": "Accounting",
+      "slug": "accounting",
+      "totalDocuments": 276,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/accounting/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/accounting/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/accounting/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/accounting/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/accounting/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/accounting/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/accounting/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/accounting/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/accounting/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/accounting/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/accounting/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/accounting/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/accounting/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/accounting/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/accounting/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/accounting/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/accounting/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Afrikaans FAL",
+      "slug": "afrikaans-fal",
+      "totalDocuments": 197,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/afrikaans-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/afrikaans-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/afrikaans-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/afrikaans-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/afrikaans-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/afrikaans-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/afrikaans-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/afrikaans-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Afrikaans HL",
+      "slug": "afrikaans-hl",
+      "totalDocuments": 195,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/afrikaans-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/afrikaans-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/afrikaans-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/afrikaans-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/afrikaans-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/afrikaans-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/afrikaans-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/afrikaans-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/afrikaans-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/afrikaans-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/afrikaans-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Afrikaans SAL",
+      "slug": "afrikaans-sal",
+      "totalDocuments": 583,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 44,
+          "apiPath": "/api/past-papers/afrikaans-sal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 40,
+          "apiPath": "/api/past-papers/afrikaans-sal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 42,
+          "apiPath": "/api/past-papers/afrikaans-sal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 41,
+          "apiPath": "/api/past-papers/afrikaans-sal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 41,
+          "apiPath": "/api/past-papers/afrikaans-sal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/afrikaans-sal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 37,
+          "apiPath": "/api/past-papers/afrikaans-sal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 42,
+          "apiPath": "/api/past-papers/afrikaans-sal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 27,
+          "apiPath": "/api/past-papers/afrikaans-sal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 40,
+          "apiPath": "/api/past-papers/afrikaans-sal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 39,
+          "apiPath": "/api/past-papers/afrikaans-sal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 38,
+          "apiPath": "/api/past-papers/afrikaans-sal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 35,
+          "apiPath": "/api/past-papers/afrikaans-sal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 38,
+          "apiPath": "/api/past-papers/afrikaans-sal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 26,
+          "apiPath": "/api/past-papers/afrikaans-sal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 19,
+          "apiPath": "/api/past-papers/afrikaans-sal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/afrikaans-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Agricultural Management Practices",
+      "slug": "agricultural-management-practices",
+      "totalDocuments": 124,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/agricultural-management-practices/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Agricultural Sciences",
+      "slug": "agricultural-sciences",
+      "totalDocuments": 259,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/agricultural-sciences/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-sciences/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/agricultural-sciences/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/agricultural-sciences/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/agricultural-sciences/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/agricultural-sciences/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/agricultural-sciences/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/agricultural-sciences/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/agricultural-sciences/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/agricultural-sciences/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/agricultural-sciences/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Agricultural Technology",
+      "slug": "agricultural-technology",
+      "totalDocuments": 127,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/agricultural-technology/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/agricultural-technology/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/agricultural-technology/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/agricultural-technology/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/agricultural-technology/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/agricultural-technology/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/agricultural-technology/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Business Studies",
+      "slug": "business-studies",
+      "totalDocuments": 183,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/business-studies/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/business-studies/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/business-studies/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/business-studies/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/business-studies/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/business-studies/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/business-studies/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/business-studies/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/business-studies/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/business-studies/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/business-studies/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/business-studies/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/business-studies/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/business-studies/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/business-studies/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/business-studies/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/business-studies/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Civil Technology",
+      "slug": "civil-technology",
+      "totalDocuments": 252,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/civil-technology/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/civil-technology/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/civil-technology/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/civil-technology/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/civil-technology/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/civil-technology/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/civil-technology/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 32,
+          "apiPath": "/api/past-papers/civil-technology/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/civil-technology/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/civil-technology/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/civil-technology/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/civil-technology/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/civil-technology/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/civil-technology/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/civil-technology/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/civil-technology/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/civil-technology/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Computer Applications Technology",
+      "slug": "computer-applications-technology",
+      "totalDocuments": 342,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/computer-applications-technology/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/computer-applications-technology/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/computer-applications-technology/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/computer-applications-technology/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/computer-applications-technology/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/computer-applications-technology/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/computer-applications-technology/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 29,
+          "apiPath": "/api/past-papers/computer-applications-technology/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 32,
+          "apiPath": "/api/past-papers/computer-applications-technology/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 29,
+          "apiPath": "/api/past-papers/computer-applications-technology/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/computer-applications-technology/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 22,
+          "apiPath": "/api/past-papers/computer-applications-technology/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/computer-applications-technology/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 25,
+          "apiPath": "/api/past-papers/computer-applications-technology/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/computer-applications-technology/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/computer-applications-technology/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/computer-applications-technology/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Consumer Studies",
+      "slug": "consumer-studies",
+      "totalDocuments": 123,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/consumer-studies/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/consumer-studies/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/consumer-studies/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/consumer-studies/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/consumer-studies/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/consumer-studies/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/consumer-studies/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Dance Studies",
+      "slug": "dance-studies",
+      "totalDocuments": 122,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/dance-studies/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/dance-studies/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/dance-studies/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dance-studies/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/dance-studies/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/dance-studies/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "totalDocuments": 147,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/design/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/design/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/design/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/design/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/design/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/design/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/design/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/design/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/design/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/design/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/design/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/design/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/design/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/design/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/design/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/design/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/design/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Dramatic Arts",
+      "slug": "dramatic-arts",
+      "totalDocuments": 120,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/dramatic-arts/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/dramatic-arts/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/dramatic-arts/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/dramatic-arts/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/dramatic-arts/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/dramatic-arts/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/dramatic-arts/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/dramatic-arts/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "slug": "economics",
+      "totalDocuments": 232,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/economics/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/economics/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/economics/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/economics/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/economics/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/economics/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/economics/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/economics/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/economics/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/economics/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/economics/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 19,
+          "apiPath": "/api/past-papers/economics/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/economics/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/economics/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/economics/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/economics/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/economics/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Electrical Technology",
+      "slug": "electrical-technology",
+      "totalDocuments": 247,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/electrical-technology/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/electrical-technology/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/electrical-technology/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/electrical-technology/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/electrical-technology/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/electrical-technology/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/electrical-technology/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 31,
+          "apiPath": "/api/past-papers/electrical-technology/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/electrical-technology/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/electrical-technology/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/electrical-technology/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/electrical-technology/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/electrical-technology/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/electrical-technology/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/electrical-technology/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/electrical-technology/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/electrical-technology/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Engineering Graphics and Design",
+      "slug": "engineering-graphics-and-design",
+      "totalDocuments": 248,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/engineering-graphics-and-design/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "English FAL",
+      "slug": "english-fal",
+      "totalDocuments": 206,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/english-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/english-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/english-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/english-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/english-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 22,
+          "apiPath": "/api/past-papers/english-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/english-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/english-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/english-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "English HL",
+      "slug": "english-hl",
+      "totalDocuments": 199,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/english-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/english-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/english-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/english-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/english-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/english-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/english-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/english-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/english-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "English SAL",
+      "slug": "english-sal",
+      "totalDocuments": 42,
+      "availableYears": 7,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/english-sal/2025.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/english-sal/2019.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/english-sal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/english-sal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/english-sal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/english-sal/2011.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/english-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Geography",
+      "slug": "geography",
+      "totalDocuments": 306,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/geography/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/geography/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/geography/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/geography/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/geography/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/geography/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/geography/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 30,
+          "apiPath": "/api/past-papers/geography/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 30,
+          "apiPath": "/api/past-papers/geography/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 30,
+          "apiPath": "/api/past-papers/geography/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/geography/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 25,
+          "apiPath": "/api/past-papers/geography/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/geography/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/geography/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/geography/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/geography/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/geography/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "slug": "history",
+      "totalDocuments": 388,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/history/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/history/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/history/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/history/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/history/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/history/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/history/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 36,
+          "apiPath": "/api/past-papers/history/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 34,
+          "apiPath": "/api/past-papers/history/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 35,
+          "apiPath": "/api/past-papers/history/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 22,
+          "apiPath": "/api/past-papers/history/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 32,
+          "apiPath": "/api/past-papers/history/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/history/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/history/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/history/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/history/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/history/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Hospitality Studies",
+      "slug": "hospitality-studies",
+      "totalDocuments": 119,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/hospitality-studies/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/hospitality-studies/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/hospitality-studies/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/hospitality-studies/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/hospitality-studies/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/hospitality-studies/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/hospitality-studies/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/hospitality-studies/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Information Technology",
+      "slug": "information-technology",
+      "totalDocuments": 319,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/information-technology/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/information-technology/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 19,
+          "apiPath": "/api/past-papers/information-technology/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/information-technology/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/information-technology/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/information-technology/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 19,
+          "apiPath": "/api/past-papers/information-technology/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 38,
+          "apiPath": "/api/past-papers/information-technology/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 31,
+          "apiPath": "/api/past-papers/information-technology/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 34,
+          "apiPath": "/api/past-papers/information-technology/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/information-technology/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/information-technology/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/information-technology/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/information-technology/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/information-technology/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/information-technology/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/information-technology/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiNdebele FAL",
+      "slug": "isindebele-fal",
+      "totalDocuments": 170,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/isindebele-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/isindebele-fal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/isindebele-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/isindebele-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/isindebele-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isindebele-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isindebele-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiNdebele HL",
+      "slug": "isindebele-hl",
+      "totalDocuments": 191,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/isindebele-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isindebele-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isindebele-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isindebele-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isindebele-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isindebele-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/isindebele-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiNdebele SAL",
+      "slug": "isindebele-sal",
+      "totalDocuments": 38,
+      "availableYears": 7,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-sal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-sal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-sal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-sal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isindebele-sal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isindebele-sal/2019.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isindebele-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiXhosa FAL",
+      "slug": "isixhosa-fal",
+      "totalDocuments": 187,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isixhosa-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isixhosa-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isixhosa-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/isixhosa-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isixhosa-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/isixhosa-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiXhosa HL",
+      "slug": "isixhosa-hl",
+      "totalDocuments": 189,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isixhosa-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isixhosa-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isixhosa-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/isixhosa-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/isixhosa-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isixhosa-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isixhosa-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/isixhosa-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiXhosa SAL",
+      "slug": "isixhosa-sal",
+      "totalDocuments": 83,
+      "availableYears": 13,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-sal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-sal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-sal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isixhosa-sal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-sal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isixhosa-sal/2019.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-sal/2016.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isixhosa-sal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isixhosa-sal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isixhosa-sal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isixhosa-sal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isixhosa-sal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/isixhosa-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiZulu FAL",
+      "slug": "isizulu-fal",
+      "totalDocuments": 193,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isizulu-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/isizulu-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isizulu-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/isizulu-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isizulu-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/isizulu-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiZulu HL",
+      "slug": "isizulu-hl",
+      "totalDocuments": 188,
+      "availableYears": 15,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isizulu-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isizulu-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/isizulu-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/isizulu-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/isizulu-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/isizulu-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/isizulu-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isizulu-hl/2009.json"
+        }
+      ]
+    },
+    {
+      "name": "IsiZulu SAL",
+      "slug": "isizulu-sal",
+      "totalDocuments": 43,
+      "availableYears": 8,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isizulu-sal/2025.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/isizulu-sal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isizulu-sal/2019.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/isizulu-sal/2014.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/isizulu-sal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/isizulu-sal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/isizulu-sal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/isizulu-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Life Orientation",
+      "slug": "life-orientation",
+      "totalDocuments": 32,
+      "availableYears": 7,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-orientation/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-orientation/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-orientation/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-orientation/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-orientation/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-orientation/2019.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/life-orientation/2015.json"
+        }
+      ]
+    },
+    {
+      "name": "Life Sciences",
+      "slug": "life-sciences",
+      "totalDocuments": 291,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/life-sciences/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/life-sciences/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/life-sciences/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/life-sciences/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/life-sciences/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/life-sciences/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/life-sciences/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/life-sciences/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/life-sciences/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/life-sciences/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/life-sciences/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/life-sciences/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/life-sciences/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 27,
+          "apiPath": "/api/past-papers/life-sciences/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 22,
+          "apiPath": "/api/past-papers/life-sciences/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/life-sciences/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/life-sciences/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Marine Sciences",
+      "slug": "marine-sciences",
+      "totalDocuments": 28,
+      "availableYears": 5,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/marine-sciences/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/marine-sciences/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/marine-sciences/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/marine-sciences/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/marine-sciences/2021.json"
+        }
+      ]
+    },
+    {
+      "name": "Mathematical Literacy",
+      "slug": "mathematical-literacy",
+      "totalDocuments": 326,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/mathematical-literacy/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/mathematical-literacy/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 19,
+          "apiPath": "/api/past-papers/mathematical-literacy/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 19,
+          "apiPath": "/api/past-papers/mathematical-literacy/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/mathematical-literacy/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/mathematical-literacy/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 20,
+          "apiPath": "/api/past-papers/mathematical-literacy/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 33,
+          "apiPath": "/api/past-papers/mathematical-literacy/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 36,
+          "apiPath": "/api/past-papers/mathematical-literacy/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 32,
+          "apiPath": "/api/past-papers/mathematical-literacy/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/mathematical-literacy/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/mathematical-literacy/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/mathematical-literacy/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematical-literacy/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/mathematical-literacy/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/mathematical-literacy/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/mathematical-literacy/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics",
+      "totalDocuments": 325,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematics/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematics/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematics/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematics/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematics/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/mathematics/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/mathematics/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/mathematics/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/mathematics/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/mathematics/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 68,
+          "apiPath": "/api/past-papers/mathematics/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/mathematics/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/mathematics/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 21,
+          "apiPath": "/api/past-papers/mathematics/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/mathematics/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mathematics/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mathematics/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Mechanical Technology",
+      "slug": "mechanical-technology",
+      "totalDocuments": 247,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/mechanical-technology/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/mechanical-technology/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/mechanical-technology/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/mechanical-technology/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/mechanical-technology/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/mechanical-technology/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/mechanical-technology/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 34,
+          "apiPath": "/api/past-papers/mechanical-technology/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mechanical-technology/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mechanical-technology/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mechanical-technology/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mechanical-technology/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mechanical-technology/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/mechanical-technology/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/mechanical-technology/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/mechanical-technology/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/mechanical-technology/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Music",
+      "slug": "music",
+      "totalDocuments": 243,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/music/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/music/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 23,
+          "apiPath": "/api/past-papers/music/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/music/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/music/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/music/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/music/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/music/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/music/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/music/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Physical Sciences",
+      "slug": "physical-sciences",
+      "totalDocuments": 254,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/physical-sciences/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/physical-sciences/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/physical-sciences/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/physical-sciences/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 60,
+          "apiPath": "/api/past-papers/physical-sciences/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/physical-sciences/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/physical-sciences/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/physical-sciences/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/physical-sciences/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/physical-sciences/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/physical-sciences/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Religion Studies",
+      "slug": "religion-studies",
+      "totalDocuments": 271,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/religion-studies/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/religion-studies/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/religion-studies/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 24,
+          "apiPath": "/api/past-papers/religion-studies/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/religion-studies/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/religion-studies/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/religion-studies/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/religion-studies/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Sepedi FAL",
+      "slug": "sepedi-fal",
+      "totalDocuments": 186,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/sepedi-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sepedi-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/sepedi-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/sepedi-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/sepedi-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/sepedi-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/sepedi-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Sepedi HL",
+      "slug": "sepedi-hl",
+      "totalDocuments": 199,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sepedi-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sepedi-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sepedi-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/sepedi-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sepedi-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/sepedi-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/sepedi-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Sepedi SAL",
+      "slug": "sepedi-sal",
+      "totalDocuments": 66,
+      "availableYears": 13,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/sepedi-sal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/sepedi-sal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/sepedi-sal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/sepedi-sal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/sepedi-sal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/sepedi-sal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-sal/2019.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/sepedi-sal/2016.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-sal/2014.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sepedi-sal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/sepedi-sal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/sepedi-sal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/sepedi-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Sesotho FAL",
+      "slug": "sesotho-fal",
+      "totalDocuments": 184,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/sesotho-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sesotho-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sesotho-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/sesotho-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/sesotho-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sesotho-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/sesotho-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Sesotho HL",
+      "slug": "sesotho-hl",
+      "totalDocuments": 186,
+      "availableYears": 16,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/sesotho-hl/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sesotho-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sesotho-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/sesotho-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/sesotho-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/sesotho-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/sesotho-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/sesotho-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/sesotho-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Sesotho SAL",
+      "slug": "sesotho-sal",
+      "totalDocuments": 74,
+      "availableYears": 10,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-sal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/sesotho-sal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/sesotho-sal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sesotho-sal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sesotho-sal/2021.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sesotho-sal/2019.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/sesotho-sal/2016.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/sesotho-sal/2014.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/sesotho-sal/2012.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/sesotho-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Setswana FAL",
+      "slug": "setswana-fal",
+      "totalDocuments": 166,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/setswana-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/setswana-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/setswana-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Setswana HL",
+      "slug": "setswana-hl",
+      "totalDocuments": 196,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/setswana-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/setswana-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/setswana-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/setswana-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/setswana-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/setswana-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/setswana-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Setswana SAL",
+      "slug": "setswana-sal",
+      "totalDocuments": 15,
+      "availableYears": 3,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/setswana-sal/2025.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/setswana-sal/2019.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/setswana-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Siswati FAL",
+      "slug": "siswati-fal",
+      "totalDocuments": 183,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/siswati-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/siswati-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/siswati-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/siswati-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/siswati-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/siswati-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/siswati-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/siswati-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/siswati-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/siswati-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Siswati HL",
+      "slug": "siswati-hl",
+      "totalDocuments": 191,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/siswati-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/siswati-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/siswati-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/siswati-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/siswati-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/siswati-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/siswati-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/siswati-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/siswati-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/siswati-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/siswati-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Siswati SAL",
+      "slug": "siswati-sal",
+      "totalDocuments": 8,
+      "availableYears": 2,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2014,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/siswati-sal/2014.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/siswati-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "South African Sign Language (Final)",
+      "slug": "south-african-sign-language-final",
+      "totalDocuments": 70,
+      "availableYears": 8,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/south-african-sign-language-final/2018.json"
+        }
+      ]
+    },
+    {
+      "name": "South African Sign Language (Preparatory)",
+      "slug": "south-african-sign-language-preparatory",
+      "totalDocuments": 12,
+      "availableYears": 1,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/south-african-sign-language-preparatory/2018.json"
+        }
+      ]
+    },
+    {
+      "name": "Technical Mathematics",
+      "slug": "technical-mathematics",
+      "totalDocuments": 103,
+      "availableYears": 8,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 16,
+          "apiPath": "/api/past-papers/technical-mathematics/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/technical-mathematics/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/technical-mathematics/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/technical-mathematics/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/technical-mathematics/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/technical-mathematics/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 13,
+          "apiPath": "/api/past-papers/technical-mathematics/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 15,
+          "apiPath": "/api/past-papers/technical-mathematics/2018.json"
+        }
+      ]
+    },
+    {
+      "name": "Technical Sciences",
+      "slug": "technical-sciences",
+      "totalDocuments": 84,
+      "availableYears": 8,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/technical-sciences/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/technical-sciences/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/technical-sciences/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/technical-sciences/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/technical-sciences/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/technical-sciences/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/technical-sciences/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/technical-sciences/2018.json"
+        }
+      ]
+    },
+    {
+      "name": "Tourism",
+      "slug": "tourism",
+      "totalDocuments": 126,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/tourism/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tourism/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/tourism/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/tourism/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/tourism/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Tshivenda FAL",
+      "slug": "tshivenda-fal",
+      "totalDocuments": 170,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/tshivenda-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/tshivenda-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/tshivenda-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Tshivenda HL",
+      "slug": "tshivenda-hl",
+      "totalDocuments": 196,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/tshivenda-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/tshivenda-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/tshivenda-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/tshivenda-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/tshivenda-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/tshivenda-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/tshivenda-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Tshivenda SAL",
+      "slug": "tshivenda-sal",
+      "totalDocuments": 6,
+      "availableYears": 1,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2008,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/tshivenda-sal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Visual Arts",
+      "slug": "visual-arts",
+      "totalDocuments": 151,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/visual-arts/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/visual-arts/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/visual-arts/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/visual-arts/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/visual-arts/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 8,
+          "apiPath": "/api/past-papers/visual-arts/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/visual-arts/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 7,
+          "apiPath": "/api/past-papers/visual-arts/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 10,
+          "apiPath": "/api/past-papers/visual-arts/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/visual-arts/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/visual-arts/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Xitsonga FAL",
+      "slug": "xitsonga-fal",
+      "totalDocuments": 171,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/xitsonga-fal/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/xitsonga-fal/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/xitsonga-fal/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/xitsonga-fal/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/xitsonga-fal/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/xitsonga-fal/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-fal/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/xitsonga-fal/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/xitsonga-fal/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 2,
+          "apiPath": "/api/past-papers/xitsonga-fal/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Xitsonga HL",
+      "slug": "xitsonga-hl",
+      "totalDocuments": 197,
+      "availableYears": 17,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2025,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2025.json"
+        },
+        {
+          "year": 2024,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2024.json"
+        },
+        {
+          "year": 2023,
+          "documentCount": 11,
+          "apiPath": "/api/past-papers/xitsonga-hl/2023.json"
+        },
+        {
+          "year": 2022,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2022.json"
+        },
+        {
+          "year": 2021,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2021.json"
+        },
+        {
+          "year": 2020,
+          "documentCount": 6,
+          "apiPath": "/api/past-papers/xitsonga-hl/2020.json"
+        },
+        {
+          "year": 2019,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2019.json"
+        },
+        {
+          "year": 2018,
+          "documentCount": 17,
+          "apiPath": "/api/past-papers/xitsonga-hl/2018.json"
+        },
+        {
+          "year": 2017,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/xitsonga-hl/2017.json"
+        },
+        {
+          "year": 2016,
+          "documentCount": 18,
+          "apiPath": "/api/past-papers/xitsonga-hl/2016.json"
+        },
+        {
+          "year": 2015,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2015.json"
+        },
+        {
+          "year": 2014,
+          "documentCount": 14,
+          "apiPath": "/api/past-papers/xitsonga-hl/2014.json"
+        },
+        {
+          "year": 2013,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2013.json"
+        },
+        {
+          "year": 2012,
+          "documentCount": 12,
+          "apiPath": "/api/past-papers/xitsonga-hl/2012.json"
+        },
+        {
+          "year": 2011,
+          "documentCount": 9,
+          "apiPath": "/api/past-papers/xitsonga-hl/2011.json"
+        },
+        {
+          "year": 2009,
+          "documentCount": 5,
+          "apiPath": "/api/past-papers/xitsonga-hl/2009.json"
+        },
+        {
+          "year": 2008,
+          "documentCount": 3,
+          "apiPath": "/api/past-papers/xitsonga-hl/2008.json"
+        }
+      ]
+    },
+    {
+      "name": "Xitsonga SAL",
+      "slug": "xitsonga-sal",
+      "totalDocuments": 4,
+      "availableYears": 1,
+      "availableOnWebsite": true,
+      "years": [
+        {
+          "year": 2008,
+          "documentCount": 4,
+          "apiPath": "/api/past-papers/xitsonga-sal/2008.json"
+        }
+      ]
+    }
+  ]
+}

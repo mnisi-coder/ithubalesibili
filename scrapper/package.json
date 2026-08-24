@@ -8,7 +8,8 @@
   "main": "scrape-past-papers.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "scrape": "node scrape-past-papers.mjs"
+    "scrape": "node scrape-past-papers.mjs && npm run normalize",
+    "normalize": "node ../scripts/prepare-past-papers.mjs"
   },
   "dependencies": {
     "playwright": "^1.62.1"

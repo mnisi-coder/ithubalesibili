@@ -1,11 +1,11 @@
 .partners-section {
-  padding: 80px 0;
+  padding: var(--section-space) 0;
   color: #ffffff;
   background: var(--color-navy);
 }
 
 .partners-container {
-  width: min(calc(100% - 40px), var(--content-width));
+  width: min(calc(100% - var(--layout-gutter)), var(--content-width));
   margin: 0 auto;
 }
 
@@ -17,7 +17,7 @@
 .partners-copy > span {
   color: #7dd3fc;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
 }
@@ -72,7 +72,7 @@
 }
 
 .partner-panel button {
-  min-height: 48px;
+  min-height: var(--control-height);
   padding: 12px 20px;
   display: inline-flex;
   align-items: center;
@@ -89,11 +89,11 @@
 
 @media (max-width: 760px) {
   .partners-section {
-    padding: 58px 0;
+    padding: var(--section-space-mobile) 0;
   }
 
   .partners-container {
-    width: min(calc(100% - 30px), var(--content-width));
+    width: min(calc(100% - var(--layout-gutter-mobile)), var(--content-width));
   }
 
   .partner-panel {

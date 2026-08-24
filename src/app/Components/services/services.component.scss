@@ -1,7 +1,7 @@
 .services-section {
-  width: min(calc(100% - 40px), var(--content-width));
+  width: min(calc(100% - var(--layout-gutter)), var(--content-width));
   margin: 0 auto;
-  padding: 96px 0 80px;
+  padding: var(--section-space) 0;
 }
 
 .section-heading {
@@ -12,7 +12,7 @@
 .section-heading > span {
   color: var(--color-accent);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
 }
@@ -112,8 +112,8 @@
 
 @media (max-width: 700px) {
   .services-section {
-    width: min(calc(100% - 30px), var(--content-width));
-    padding: 70px 0 56px;
+    width: min(calc(100% - var(--layout-gutter-mobile)), var(--content-width));
+    padding: var(--section-space-mobile) 0;
   }
 
   .services-grid {

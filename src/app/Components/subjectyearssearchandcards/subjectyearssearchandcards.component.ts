@@ -1,8 +1,8 @@
 import { Component } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { EXAM_PAPERS } from '../../data/exampapersdata';
 import { CommonModule } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
+import { PAST_PAPER_SUBJECTS, PastPaperYearSummary } from '../../data/past-paper-catalog';
 
 @Component({
   selector: 'app-subjectyearssearchandcards',
@@ -15,7 +15,7 @@ export class SubjectyearssearchandcardsComponent {
 
   subjectName = '';
 
-  years: number[] = [];
+  years: PastPaperYearSummary[] = [];
 
   constructor(
     private route: ActivatedRoute,
@@ -26,24 +26,28 @@ export class SubjectyearssearchandcardsComponent {
     this.subjectName =
       this.route.snapshot.paramMap.get('subjectName') || '';
 
-    this.years = [...new Set(
-      EXAM_PAPERS
-        .filter(paper => paper.subject === this.subjectName)
-        .map(paper => paper.year)
-    )].sort((a, b) => b - a);
+    const subject = PAST_PAPER_SUBJECTS.find(
+      item => item.name.toLowerCase() === this.subjectName.toLowerCase()
+    );
+    if (subject) {
+      this.subjectName = subject.name;
+      this.years = subject.years;
+    }
   }
 
-  getPaperCount(year: number) {
-    return EXAM_PAPERS.filter(
-      paper => paper.subject === this.subjectName && paper.year === year
-    ).length;
+  get earliestYear(): number | null {
+    return this.years.length ? Math.min(...this.years.map(item => item.year)) : null;
   }
 
-  openYear(year: number) {
+  get latestYear(): number | null {
+    return this.years.length ? Math.max(...this.years.map(item => item.year)) : null;
+  }
+
+  openYear(year: PastPaperYearSummary) {
     this.router.navigate([
       '/papers',
       this.subjectName,
-      year
+      year.year
     ]);
   }
 

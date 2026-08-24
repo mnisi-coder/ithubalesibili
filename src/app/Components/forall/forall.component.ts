@@ -21,6 +21,10 @@ export class ForallComponent {
 
   readonly provinces = [...new Set(this.schools.map(school => school.province))].sort();
 
+  get hasActiveFilters(): boolean {
+    return Boolean(this.searchTerm.trim()) || Boolean(this.selectedProvince) || this.sortBy !== 'slug';
+  }
+
   resetFilters() {
     this.searchTerm = '';
     this.selectedProvince = '';
@@ -30,13 +34,17 @@ export class ForallComponent {
   getDirectionsUrl(address: string) {
     return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
   }
+
+  trackBySchoolSlug(_: number, school: { slug: string }): string {
+    return school.slug;
+  }
   
   filteredSchools() {
-    let filtered = this.schools.filter(school =>
-      (school.slug + school.location)
-        .toLowerCase()
-        .includes(this.searchTerm.toLowerCase())
-    );
+    const terms = this.searchTerm.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let filtered = this.schools.filter(school => {
+      const searchable = `${school.slug} ${school.location} ${school.address} ${school.province}`.toLowerCase();
+      return terms.every(term => searchable.includes(term));
+    });
 
     if (this.selectedProvince) {
       filtered = filtered.filter(

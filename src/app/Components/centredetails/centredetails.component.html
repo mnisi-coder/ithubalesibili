@@ -1,4 +1,4 @@
-<main class="centre-page" *ngIf="school; else notFound">
+<main class="centre-page detail-page" *ngIf="school; else notFound">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a routerLink="/">Home</a>
     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
@@ -70,7 +70,7 @@
 </main>
 
 <ng-template #notFound>
-  <main class="not-found">
+  <main class="detail-not-found">
     <div>
       <i class="fa-solid fa-school-circle-xmark" aria-hidden="true"></i>
       <h1>Centre not found</h1>

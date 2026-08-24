@@ -13,7 +13,7 @@
 .nav-container {
   position: relative;
   z-index: 3;
-  width: min(calc(100% - 40px), var(--content-width));
+  width: min(calc(100% - var(--layout-gutter)), var(--content-width));
   height: 100%;
   margin: 0 auto;
   display: flex;
@@ -123,7 +123,7 @@
   }
 
   .nav-container {
-    width: min(calc(100% - 30px), var(--content-width));
+    width: min(calc(100% - var(--layout-gutter-mobile)), var(--content-width));
   }
 
   .brand img {

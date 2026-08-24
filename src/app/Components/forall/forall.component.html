@@ -5,19 +5,25 @@
     <p>Search matric rewrite and second chance learning centres across South Africa.</p>
   </header>
 
-  <section class="search-panel" aria-label="Search and filter learning centres">
+  <section class="search-panel directory-controls" aria-label="Search and filter learning centres">
     <div class="search-field">
-      <label class="sr-only" for="centre-search">Search learning centres</label>
-      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-      <input
-        id="centre-search"
-        type="search"
-        placeholder="Search by centre, town or province"
-        [(ngModel)]="searchTerm"
-      >
+      <label for="centre-search">Search learning centres</label>
+      <div class="input-wrap">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input
+          id="centre-search"
+          type="search"
+          placeholder="Search by centre, town, address or province"
+          [(ngModel)]="searchTerm"
+        >
+        <button *ngIf="searchTerm" type="button" aria-label="Clear centre search" (click)="searchTerm = ''">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <small>Use a centre name, municipality, town or province.</small>
     </div>
 
-    <div class="filter-row">
+    <div class="filter-row directory-filter-grid">
       <div class="select-field">
         <label for="province-filter">Province</label>
         <select id="province-filter" [(ngModel)]="selectedProvince">
@@ -34,24 +40,22 @@
         </select>
       </div>
 
-      <button
-        class="clear-button"
-        type="button"
-        [disabled]="!searchTerm && !selectedProvince && sortBy === 'slug'"
-        (click)="resetFilters()"
-      >
-        Clear filters
-      </button>
     </div>
   </section>
 
-  <div class="results-heading" aria-live="polite">
-    <strong>{{ filteredSchools().length }}</strong>
-    <span>{{ filteredSchools().length === 1 ? 'centre found' : 'centres found' }}</span>
-  </div>
+  <section class="results-toolbar" aria-live="polite">
+    <div>
+      <strong>{{ filteredSchools().length }} {{ filteredSchools().length === 1 ? 'centre found' : 'centres found' }}</strong>
+      <span>{{ hasActiveFilters ? ('Filtered from ' + schools.length + ' listed centres') : 'All listed learning centres' }}</span>
+    </div>
+    <button *ngIf="hasActiveFilters" type="button" (click)="resetFilters()">
+      <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+      Reset filters
+    </button>
+  </section>
 
   <section class="centre-grid" aria-label="Learning-centre results">
-    <article class="centre-card" *ngFor="let school of filteredSchools()">
+    <article class="centre-card" *ngFor="let school of filteredSchools(); trackBy: trackBySchoolSlug">
       <div class="card-heading">
         <div>
           <span class="province-label">{{ school.province }}</span>
