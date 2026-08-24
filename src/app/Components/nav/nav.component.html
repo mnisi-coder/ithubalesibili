@@ -7,12 +7,16 @@
     <button
       class="menu-button"
       type="button"
-      aria-label="Open navigation menu"
+      [attr.aria-label]="sidebarOpen ? 'Close navigation menu' : 'Open navigation menu'"
       [attr.aria-expanded]="sidebarOpen"
       aria-controls="mobile-navigation"
-      (click)="openLSide()"
+      (click)="toggleLSide()"
     >
-      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      @if (sidebarOpen) {
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      } @else {
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      }
     </button>
 
     <nav class="desktop-nav" aria-label="Main navigation">
@@ -29,12 +33,9 @@
     id="mobile-navigation"
     class="mobile-nav"
     [class.open]="sidebarOpen"
+    [attr.aria-hidden]="!sidebarOpen"
     aria-label="Mobile navigation"
   >
-    <button class="close-button" type="button" aria-label="Close navigation menu" (click)="closeLSide()">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-    </button>
-
     <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeLSide()">Home</a>
     <a routerLink="/learning-centres" routerLinkActive="active" (click)="closeLSide()">Learning Centres</a>
     <a routerLink="/Subjects" routerLinkActive="active" (click)="closeLSide()">Exam Papers</a>

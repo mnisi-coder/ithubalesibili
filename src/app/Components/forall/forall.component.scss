@@ -278,7 +278,7 @@
 
 @media (max-width: 780px) {
   .directory-page {
-    padding: 48px 0 58px;
+    padding: 42px 0 60px;
   }
 
   .page-header,
@@ -293,15 +293,73 @@
     grid-template-columns: 1fr;
   }
 
+  .page-header {
+    margin-bottom: 26px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(30px, 10vw, 40px);
+  }
+
+  .search-panel {
+    padding: 18px;
+  }
+
+  .filter-row {
+    margin-top: 15px;
+    gap: 14px;
+  }
+
   .clear-button {
     width: 100%;
   }
 
+  .results-heading {
+    margin-top: 24px;
+    margin-bottom: 14px;
+  }
+
+  .centre-grid {
+    gap: 16px;
+  }
+
   .centre-card {
     min-height: 0;
+    padding: 20px;
   }
 
   .card-heading {
     flex-direction: column;
+    gap: 10px;
+  }
+
+  .card-heading h2 {
+    font-size: 18px;
+  }
+
+  .address {
+    overflow-wrap: anywhere;
+  }
+
+  .card-actions {
+    padding-top: 18px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .card-actions a {
+    min-height: 44px;
+    padding: 10px 12px;
+    justify-content: center;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .card-actions .view-link {
+    border-color: var(--color-primary);
+    color: #ffffff;
+    background: var(--color-primary);
   }
 }

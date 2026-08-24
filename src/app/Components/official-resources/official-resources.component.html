@@ -1,0 +1,60 @@
+<section class="official-section" aria-labelledby="official-resources-title">
+  <div class="official-container">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Official government referrals</span>
+        <h2 id="official-resources-title">Continue on the DBE Second Chance website</h2>
+        <p>
+          Use these referrals to access programme information and subject-support
+          material maintained by the South African Department of Basic Education.
+        </p>
+      </div>
+
+      <a
+        class="programme-link"
+        [href]="programmeUrl"
+        target="_blank"
+        rel="noopener noreferrer external"
+      >
+        <span class="programme-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
+        <span>
+          <small>Official education.gov.za page</small>
+          <strong>Second Chance Matric Programme</strong>
+        </span>
+        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <div class="subject-heading">
+      <h3>Official subject-resource pages</h3>
+      <p>These links open directly on education.gov.za in a new tab.</p>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        *ngFor="let resource of resources"
+        [href]="resource.url"
+        target="_blank"
+        rel="noopener noreferrer external"
+        [attr.aria-label]="resource.name + ' resources on the official DBE website (opens in a new tab)'"
+      >
+        <span class="resource-icon"><i class="fa-solid" [ngClass]="resource.icon" aria-hidden="true"></i></span>
+        <span class="resource-copy">
+          <strong>{{ resource.name }}</strong>
+          <small>{{ resource.description }}</small>
+        </span>
+        <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <aside class="independence-notice">
+      <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+      <p>
+        Second Chance Directory is an independent directory and is not an official
+        Department of Basic Education website. External content, names and resources
+        remain the property of their respective owners and are maintained by the DBE.
+      </p>
+    </aside>
+  </div>
+</section>

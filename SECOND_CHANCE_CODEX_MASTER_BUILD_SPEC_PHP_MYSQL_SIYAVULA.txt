@@ -1,0 +1,2867 @@
+SECOND CHANCE SOUTH AFRICA
+MASTER CODEX IMPLEMENTATION SPECIFICATION
+Version: 1.1 — PHP + MySQL Architecture
+Purpose: Give this entire file to Codex in the root of the existing SecondChanceDirectory repository.
+
+================================================================================
+0. CODEX ROLE AND EXECUTION MODE
+================================================================================
+
+You are the senior software engineer responsible for evolving the existing
+SecondChanceDirectory repository into the full Second Chance South Africa
+digital education-access platform.
+
+THIS IS AN IMPLEMENTATION TASK, NOT A PLANNING-ONLY TASK.
+
+Do not stop after:
+- auditing the repository,
+- proposing architecture,
+- writing TODOs,
+- creating mock screens,
+- or describing what should be built.
+
+Inspect the current repository, preserve what already works, and then implement
+the platform incrementally until the requirements and acceptance criteria in
+this document are met.
+
+Work directly in the existing repository.
+
+At every major phase:
+1. Inspect the relevant current source files before editing.
+2. Make the smallest coherent set of changes.
+3. Run the relevant build/tests/lint/type checks.
+4. Fix failures introduced by the change.
+5. Continue to the next phase.
+6. Keep a concise implementation log in docs/implementation-status.md.
+
+If a requirement conflicts with the actual repository, prefer the current
+working architecture unless doing so would make the requested feature
+impossible. Document the conflict and choose the least disruptive solution.
+
+Do not ask for confirmation for ordinary engineering decisions. Use the
+requirements below as authority and make reasonable implementation decisions.
+
+================================================================================
+1. PRODUCT IDENTITY
+================================================================================
+
+Product name:
+SECOND CHANCE SOUTH AFRICA
+
+Product type:
+Digital Education Access & Opportunity Platform
+
+Primary tagline:
+"Find Your Second Chance."
+
+Core message:
+"Your first result doesn't have to be your final result."
+
+Mission:
+Make second-chance education opportunities easier to discover, access and
+navigate for people across South Africa.
+
+Long-term vision:
+Become a trusted national digital platform connecting learners and education
+seekers with second-chance education, learning resources, tutors, skills
+programmes and future opportunities.
+
+The product must feel like:
+- a serious social-impact technology platform,
+- modern,
+- trustworthy,
+- practical,
+- youth-friendly,
+- mobile-first,
+- low-friction,
+- South African without stereotypes,
+- helpful rather than bureaucratic,
+- not like an advertising directory,
+- and not like an unverified link dump.
+
+Do not present the product as a government website or imply government
+endorsement unless a real partnership is explicitly configured in data.
+
+Competitive benchmark:
+Use Siyavula (https://www.siyavula.com/) as the primary South African
+education-technology benchmark for product quality and learner experience.
+Second Chance must remain strategically distinct: education re-entry,
+opportunity discovery, learning-centre discovery, broader exam-resource
+discovery, tutors and skills pathways are its core territory.
+
+================================================================================
+2. CURRENT REPOSITORY BASELINE — PRESERVE THIS
+================================================================================
+
+The existing application is already a working Angular application. Do not
+replace it with a new project.
+
+Known current architecture:
+- Angular 19
+- standalone components
+- Express server-side rendering
+- client hydration
+- no production database
+- no application API
+- no authentication
+- no admin dashboard
+- Express currently exists mainly for serving/rendering Angular
+- current content is stored in TypeScript data files
+
+Important current files:
+- src/app/app.routes.ts
+- src/app/app.routes.server.ts
+- src/app/data/schools.ts
+- src/app/data/subjects.ts
+- src/app/data/exampapersdata.ts
+- src/app/Pages/home-page/home-page.component.html
+- src/app/Components/contactform/contactform.component.ts
+- scrapper/scrape-past-papers.mjs
+
+Current working product baseline:
+- searchable directory of 25 learning centres
+- coverage across all nine South African provinces
+- individual centre pages
+- addresses
+- registration requirements
+- sharing
+- Grade 12 NSC examination resources from 2020–2025
+- nine selectable subject cards
+- approximately 118 examination paper/resource records
+- resources include question papers, memos, answer books, annexures/addenda
+  where present
+- WhatsApp contact
+- partnership enquiries
+- Content Hub is started but unfinished
+- skills programmes are planned
+- tutor directory is planned
+
+Known quality issues that must not be silently ignored:
+1. One 2025 English FAL paper URL is literally "will seee".
+2. A 2023 English HL paper points to a 2022 resource.
+3. A 2025 Accounting paper points to a 2024 resource.
+4. English SAL data exists but currently has no corresponding subject card.
+5. The unfinished Content Hub has no route and its thumbnail path is wrong.
+6. SEO metadata is minimal.
+7. The page header includes duplicate Font Awesome / Google Fonts resources.
+8. Existing unit-test baseline previously had 15 passing and 9 failing tests:
+   - eight failures caused by missing router setup in generated component tests,
+   - one failure caused by an outdated Angular starter assertion.
+9. Existing untracked scrapper/ files must be preserved.
+
+Do not fabricate replacement DBE links for incorrect records.
+If the correct official source cannot be verified from available data:
+- preserve the source record in migration history,
+- mark it NEEDS_REVIEW or INVALID,
+- do not expose an obviously broken link publicly,
+- and surface it in the admin data-quality queue.
+
+Before major work, inspect git status and do not overwrite unrelated local work.
+
+================================================================================
+3. NON-NEGOTIABLE ENGINEERING RULES
+================================================================================
+
+A. PRESERVE EXISTING VALUE
+Do not remove existing centres, valid exam-resource links, current routes,
+WhatsApp functionality, sharing functionality, or current SSR/hydration
+capability without replacing them with an equivalent or better implementation.
+
+B. DO NOT REWRITE FROM SCRATCH
+Refactor only when necessary. Evolve the current app.
+
+C. PUBLIC BROWSING MUST REMAIN ACCOUNT-FREE
+Learners must not need an account simply to:
+- browse centres,
+- search centres,
+- view centre details,
+- browse exam papers,
+- view public tutors,
+- view skills opportunities,
+- read articles/resources,
+- or open official public resources.
+
+D. NO INVENTED DATA
+Do not invent:
+- sponsors,
+- partners,
+- users,
+- impact figures,
+- funding,
+- testimonials,
+- traction,
+- centre verification,
+- tutor verification,
+- resource verification,
+- official affiliations,
+- or statistics.
+
+E. MOBILE FIRST
+The platform must work well on narrow mobile devices before desktop polish.
+
+F. LOW DATA USAGE
+Avoid heavy media, unnecessary animation, huge libraries, auto-playing video,
+and decorative assets that slow the site.
+
+G. ACCESSIBILITY
+Use semantic HTML, labels, keyboard navigation, sensible focus states,
+accessible colour contrast, alt text, and screen-reader-friendly controls.
+
+H. SECURITY AND POPIA-AWARENESS
+Collect only data required for a feature. Do not expose private tutor/admin
+information. Add privacy and retention considerations described below.
+
+I. NO BROKEN PLACEHOLDERS IN PRODUCTION
+Do not ship buttons that appear active but do nothing. Planned features that
+are not implemented must either be implemented during this task or hidden /
+clearly labelled.
+
+J. TEST THE RESULT
+A successful `ng build` is required, but is not sufficient. Tests and major
+user flows must also work.
+
+================================================================================
+4. TARGET ARCHITECTURE
+================================================================================
+
+Preserve Angular 19 + SSR.
+
+THE REQUIRED APPLICATION STACK FOR THE NEW BACKEND IS:
+
+Frontend:
+- Angular 19
+- standalone components
+- current Angular SSR + hydration preserved
+- TypeScript
+
+Application API:
+- PHP 8.2+
+- REST API
+- Slim Framework 4
+- Composer
+- PDO for database access
+- JSON request/response bodies
+- PHPUnit for PHP tests
+
+Database:
+- MySQL 8+
+- InnoDB
+- utf8mb4
+- utf8mb4_unicode_ci or an appropriate modern utf8mb4 collation
+- foreign keys enabled
+
+Database migrations:
+- Phinx
+
+Existing Node usage:
+- Node remains required for the existing Angular build/SSR runtime.
+- Node/Express MUST NOT become the business/application API.
+- The existing Express server may continue to serve/render Angular SSR only.
+- The existing Playwright scraper may remain Node-based because it already uses
+  Playwright.
+- All business API endpoints, authentication, administration operations, data
+  management and persistence must be implemented in PHP.
+
+Preferred production request flow:
+
+Browser
+  |
+  +---------------------------+
+  |                           |
+  v                           v
+Angular 19 application      /api/v1/*
+SSR + hydration               |
+  |                           v
+  |                       PHP 8.2+ API
+  |                       Slim 4
+  |                           |
+  |                       validation
+  |                       auth/session middleware
+  |                       authorization
+  |                       services
+  |                       repositories
+  |                           |
+  |                           v
+  |                       PDO
+  |                           |
+  |                           v
+  +----------------------> MySQL 8
+
+Prefer a SAME-ORIGIN deployment:
+- https://example.co.za/ serves the Angular application
+- https://example.co.za/api/v1/ routes to the PHP API
+
+This avoids unnecessary cross-origin complexity and makes secure cookie-based
+authentication simpler.
+
+Angular SSR must also be able to call the PHP API from the server-side render
+process. Configure a server/internal API base URL when necessary rather than
+hardcoding localhost or a production hostname.
+
+PHP API design:
+- thin route definitions
+- controllers coordinate HTTP concerns
+- services contain business logic
+- repositories contain PDO/database operations
+- validators validate all write/query inputs
+- middleware handles auth, permissions, rate limits and request context
+- centralized exception/error handling
+- no SQL embedded directly in Angular or route definitions
+
+Preferred backend structure:
+
+api/
+  composer.json
+  composer.lock
+  .env.example
+  public/
+    index.php
+    .htaccess
+  src/
+    Controllers/
+    Middleware/
+    Services/
+    Repositories/
+    Validators/
+    Auth/
+    Jobs/
+    Support/
+    Config/
+  database/
+    migrations/
+    seeds/
+  bin/
+    migrate.php
+    seed.php
+    create-admin.php
+    import-existing-data.php
+    import-scrape-candidates.php
+  tests/
+    Unit/
+    Integration/
+  phpunit.xml
+
+The exact namespaces/directories may be adapted to the repository, but preserve
+clear separation of responsibilities.
+
+Web server support:
+- Provide Apache rewrite configuration for environments using Apache/cPanel.
+- Document Nginx/reverse-proxy routing as an alternative.
+- `/api/*` requests must be routed to `api/public/index.php`.
+- Do not expose `api/src`, `api/database`, `.env`, Composer internals or private
+  configuration over HTTP.
+
+PHP package direction:
+- slim/slim
+- slim/psr7 or an equivalent PSR-7 implementation
+- vlucas/phpdotenv
+- robmorgan/phinx
+- phpunit/phpunit
+- a small validation library is optional, but custom validation is acceptable
+  if centralized and well tested.
+
+Do NOT add Laravel, Symfony or another full-stack PHP framework unless the
+repository already contains one. The target is a focused PHP REST API.
+
+PDO requirements:
+- use prepared statements
+- PDO::ATTR_ERRMODE = PDO::ERRMODE_EXCEPTION
+- PDO::ATTR_EMULATE_PREPARES = false where supported
+- use utf8mb4
+- use transactions for multi-table operations
+- never concatenate untrusted values into SQL
+
+MySQL naming:
+- snake_case tables and columns
+- use VARCHAR lengths intentionally
+- use TEXT/LONGTEXT where content can grow
+- use JSON rather than MySQL-specific JSON
+- use DATETIME/TIMESTAMP consistently
+- store UTC timestamps in the database
+
+Configuration:
+Use environment variables and provide separate examples where useful:
+- root/frontend .env.example if the Angular/SSR layer requires one
+- api/.env.example for PHP API configuration
+
+Suggested PHP API variables:
+APP_ENV=development
+APP_URL=
+API_BASE_PATH=/api/v1
+MYSQL_HOST=127.0.0.1
+MYSQL_PORT=3306
+MYSQL_DATABASE=second_chance_sa
+MYSQL_USER=
+MYSQL_PASSWORD=
+SESSION_SECRET=
+SESSION_COOKIE_NAME=scsa_session
+SESSION_COOKIE_SECURE=false
+SESSION_COOKIE_SAMESITE=Lax
+ADMIN_BOOTSTRAP_EMAIL=
+ADMIN_BOOTSTRAP_PASSWORD=
+SMTP_HOST=
+SMTP_PORT=
+SMTP_USER=
+SMTP_PASSWORD=
+SMTP_FROM=
+PUBLIC_CONTACT_WHATSAPP=
+CORS_ALLOWED_ORIGIN=
+SCRAPER_IMPORT_SECRET=
+
+Suggested Angular/SSR variables where needed:
+PUBLIC_API_BASE_URL=/api/v1
+SSR_API_BASE_URL=
+
+Never commit real secrets.
+
+Email is optional if SMTP is unavailable, but the PHP API must support
+verification/reset flows cleanly when SMTP is configured.
+
+Local development should support:
+- Angular dev/SSR process
+- PHP API process (`php -S` is acceptable for local development)
+- MySQL
+without requiring a cloud provider.
+
+================================================================================
+5. TARGET PRODUCT AREAS
+================================================================================
+
+The finished platform should contain these major areas:
+
+PUBLIC
+1. Home
+2. Learning Centres
+3. Centre Details
+4. Exam Papers
+5. Exam Subject
+6. Exam Year / Resources
+7. Tutors
+8. Tutor Details
+9. Skills Programmes
+10. Skills Programme Details
+11. Educational Resources / Content Hub
+12. Article Details
+13. About / How It Works
+14. Partnership / Sponsor Information
+15. Contact / WhatsApp
+
+TUTOR ACCOUNT
+16. Tutor registration
+17. Tutor sign-in/sign-out
+18. Tutor dashboard
+19. Tutor profile editor
+20. Tutor submission / verification status
+
+ADMIN
+21. Admin authentication
+22. Dashboard
+23. Learning-centre management
+24. Exam-subject/resource management
+25. Scraper candidate review
+26. Tutor review/approval
+27. Skills programme management
+28. Content Hub management
+29. Sponsor management
+30. Partnership/contact enquiry management
+31. Data-quality queue
+32. Users/roles
+33. Audit logs
+34. Platform settings / controlled public values
+
+================================================================================
+6. DATABASE MODEL
+================================================================================
+
+This database model MUST be implemented in MySQL 8+.
+
+Create proper Phinx migrations. Do not rely on schema auto-sync in production.
+
+MySQL requirements:
+- InnoDB tables
+- utf8mb4 character set
+- foreign-key constraints
+- useful indexes for search/filter/join columns
+- unique constraints where specified
+- JSON columns where flexible metadata is required
+- no MySQL-specific SQL/types/extensions
+- use migrations for every schema change
+
+Use UUID primary keys unless an existing repository standard strongly suggests
+otherwise.
+
+Use created_at and updated_at on mutable business tables.
+Use deleted_at only where soft deletion is useful.
+
+6.1 USERS
+users
+- id
+- email (unique, normalized)
+- password_hash
+- first_name
+- last_name
+- status: ACTIVE | PENDING | DISABLED
+- email_verified_at nullable
+- last_login_at nullable
+- created_at
+- updated_at
+
+6.2 ROLES
+roles
+- id
+- code unique
+Suggested role codes:
+  SUPER_ADMIN
+  ADMIN
+  CONTENT_EDITOR
+  DATA_EDITOR
+  TUTOR
+
+user_roles
+- user_id
+- role_id
+- unique(user_id, role_id)
+
+Do not require learner accounts in the initial release.
+
+6.3 SESSIONS
+sessions
+- id
+- user_id
+- token_hash
+- expires_at
+- revoked_at nullable
+- created_at
+- last_used_at
+
+Use cryptographically random opaque session tokens.
+Store only hashes server-side.
+Use Secure + HttpOnly cookies in production.
+Set appropriate SameSite behaviour.
+
+6.4 PASSWORD RESET / EMAIL VERIFICATION
+auth_tokens
+- id
+- user_id
+- type: EMAIL_VERIFY | PASSWORD_RESET
+- token_hash
+- expires_at
+- used_at nullable
+- created_at
+
+6.5 CENTRES
+learning_centres
+- id
+- slug unique
+- name
+- province
+- city
+- area nullable
+- address
+- latitude nullable
+- longitude nullable
+- phone nullable
+- whatsapp nullable
+- email nullable
+- website nullable
+- description nullable
+- registration_requirements nullable
+- registration_information nullable
+- operating_information nullable
+- programme_type
+- verification_status:
+  UNVERIFIED | NEEDS_REVIEW | VERIFIED | REJECTED
+- verification_notes nullable, ADMIN ONLY
+- verified_at nullable
+- verified_by_user_id nullable
+- is_published boolean
+- created_at
+- updated_at
+
+centre_subjects
+- centre_id
+- subject_id
+- unique(centre_id, subject_id)
+
+If current centre data contains fields not listed here, retain them through a
+sensible normalized or metadata structure. Do not discard useful data.
+
+6.6 SUBJECTS
+subjects
+- id
+- slug unique
+- name
+- short_name nullable
+- category nullable
+- is_exam_subject boolean
+- is_tutor_subject boolean
+- is_active boolean
+- sort_order
+- created_at
+- updated_at
+
+Seed current subject data.
+
+Investigate the English SAL data/card mismatch.
+Do not silently expose it unless the underlying data is legitimate.
+If legitimate, add a subject definition/card.
+If ambiguous, mark the related data for admin review.
+
+6.7 EXAM RESOURCES
+exam_resources
+- id
+- subject_id
+- year integer
+- session nullable
+- paper_number nullable
+- resource_type:
+  QUESTION_PAPER
+  MEMO
+  ANSWER_BOOK
+  ANNEXURE
+  ADDENDUM
+  OTHER
+- title
+- language nullable
+- source_url
+- source_domain nullable
+- source_name default "Department of Basic Education" only where actually true
+- link_status:
+  UNKNOWN
+  ACTIVE
+  BROKEN
+  INVALID
+  NEEDS_REVIEW
+- verification_status:
+  UNVERIFIED
+  NEEDS_REVIEW
+  VERIFIED
+- verified_at nullable
+- verified_by_user_id nullable
+- is_published boolean
+- source_metadata JSON nullable
+- created_at
+- updated_at
+
+Constraints:
+- year should be sensible for the dataset
+- reject literal junk URLs at API validation
+- do not publish records with obvious invalid URLs
+
+6.8 SCRAPER PIPELINE
+scrape_runs
+- id
+- source
+- started_at
+- completed_at nullable
+- status
+- records_discovered
+- records_added_to_review
+- error_summary nullable
+
+scraped_resource_candidates
+- id
+- scrape_run_id
+- subject_text
+- year nullable
+- title
+- url
+- resource_type_guess nullable
+- normalized_fingerprint
+- status:
+  NEW
+  DUPLICATE
+  APPROVED
+  REJECTED
+  NEEDS_REVIEW
+- matched_exam_resource_id nullable
+- review_notes nullable
+- reviewed_by_user_id nullable
+- reviewed_at nullable
+- raw_metadata JSON
+- created_at
+
+The scraper MUST NOT directly overwrite production/public resource rows.
+
+6.9 TUTOR PROFILES
+tutor_profiles
+- id
+- user_id unique
+- slug unique
+- display_name
+- profile_description
+- qualifications nullable
+- experience_summary nullable
+- province nullable
+- city nullable
+- area nullable
+- offers_online boolean
+- offers_in_person boolean
+- contact_preference
+- public_email nullable
+- public_phone nullable
+- public_whatsapp nullable
+- verification_status:
+  DRAFT
+  SUBMITTED
+  NEEDS_CHANGES
+  APPROVED
+  REJECTED
+  SUSPENDED
+- admin_notes nullable, NEVER PUBLIC
+- submitted_at nullable
+- approved_at nullable
+- approved_by_user_id nullable
+- is_published boolean
+- created_at
+- updated_at
+
+tutor_subjects
+- tutor_profile_id
+- subject_id
+- grade_or_level nullable
+- unique(tutor_profile_id, subject_id, grade_or_level)
+
+Do not expose account email if the tutor did not select it as a public contact.
+
+6.10 SKILLS PROGRAMMES
+skills_programmes
+- id
+- slug unique
+- title
+- provider_name
+- programme_type:
+  SKILLS_PROGRAMME
+  LEARNERSHIP
+  VOCATIONAL_TRAINING
+  TECHNICAL_TRAINING
+  COMMUNITY_EDUCATION
+  CAREER_DEVELOPMENT
+  OTHER
+- description
+- province nullable
+- city nullable
+- delivery_mode:
+  IN_PERSON
+  ONLINE
+  HYBRID
+  UNSPECIFIED
+- requirements nullable
+- application_information nullable
+- contact_information nullable
+- source_url nullable
+- start_date nullable
+- end_date nullable
+- application_deadline nullable
+- status:
+  DRAFT
+  ACTIVE
+  EXPIRED
+  ARCHIVED
+  NEEDS_REVIEW
+- verification_status:
+  UNVERIFIED
+  NEEDS_REVIEW
+  VERIFIED
+- is_published boolean
+- created_at
+- updated_at
+
+Do not automatically label an opportunity "verified".
+
+6.11 CONTENT HUB
+content_articles
+- id
+- slug unique
+- title
+- excerpt
+- body
+- hero_image_path nullable
+- category
+- status: DRAFT | PUBLISHED | ARCHIVED
+- published_at nullable
+- author_user_id
+- seo_title nullable
+- seo_description nullable
+- created_at
+- updated_at
+
+Use a safe content format.
+If HTML is stored, sanitize it with an allowlist before rendering.
+Markdown is also acceptable if safely rendered.
+
+6.12 SPONSORS
+sponsors
+- id
+- name
+- website nullable
+- logo_path nullable
+- description nullable
+- visibility_status: DRAFT | ACTIVE | INACTIVE
+- display_order
+- created_at
+- updated_at
+
+No sponsor should exist in seed data unless the project already has a real one.
+
+6.13 ENQUIRIES
+enquiries
+- id
+- type:
+  GENERAL
+  PARTNERSHIP
+  SPONSORSHIP
+  CENTRE
+  TUTOR
+  OTHER
+- name
+- organisation nullable
+- email nullable
+- phone nullable
+- message
+- status: NEW | IN_PROGRESS | CLOSED | SPAM
+- assigned_to_user_id nullable
+- created_at
+- updated_at
+
+Add rate limiting, validation and spam protection.
+
+6.14 AUDIT LOG
+audit_logs
+- id
+- actor_user_id nullable
+- action
+- entity_type
+- entity_id nullable
+- before_data JSON nullable
+- after_data JSON nullable
+- ip_hash nullable
+- created_at
+
+Audit:
+- verification changes
+- tutor approvals/rejections
+- admin role changes
+- centre publish/unpublish
+- resource publish/unpublish
+- skills-programme publication
+- sponsor changes
+- destructive operations
+
+Do not log secrets/passwords/session tokens.
+
+6.15 PUBLIC ANALYTICS EVENTS
+analytics_events
+- id
+- event_type
+- entity_type nullable
+- entity_id nullable
+- anonymous_session_id nullable
+- metadata JSON nullable
+- created_at
+
+Allowed examples:
+- CENTRE_VIEW
+- CENTRE_CONTACT_CLICK
+- CENTRE_SEARCH
+- EXAM_RESOURCE_VIEW
+- EXAM_RESOURCE_OPEN
+- TUTOR_VIEW
+- TUTOR_CONTACT_CLICK
+- SKILLS_PROGRAMME_VIEW
+- ARTICLE_VIEW
+
+Keep this privacy-minimal.
+Do not create invasive tracking profiles.
+Do not store full IP addresses in analytics.
+
+================================================================================
+7. DATA MIGRATION AND SEEDING
+================================================================================
+
+The existing TypeScript data is valuable and must become the initial database
+seed.
+
+Create idempotent import/seed scripts that:
+1. read/translate current centres from schools.ts,
+2. read current subjects from subjects.ts,
+3. read current examination data from exampapersdata.ts,
+4. normalize slugs,
+5. preserve original values where useful,
+6. detect duplicate exam URLs/records,
+7. detect obviously invalid URLs,
+8. mark suspicious known records NEEDS_REVIEW,
+9. do not invent missing fields.
+
+After the database-backed implementation is proven:
+- public runtime reads should come from the API/database,
+- but do not immediately delete the original TypeScript data.
+Move/archive it only after migration integrity tests prove all valid content was
+preserved.
+
+Create an import verification report that compares:
+- expected current centre count,
+- imported centre count,
+- expected resource count,
+- imported resource count,
+- duplicate count,
+- invalid/needs-review count.
+
+Do not treat count equality alone as proof of correctness.
+
+================================================================================
+8. BACKEND API DESIGN
+================================================================================
+
+Use /api/v1.
+
+Return predictable JSON shapes and proper status codes.
+
+Use pagination for list endpoints that can grow.
+
+8.1 PUBLIC CENTRES
+GET /api/v1/centres
+Query:
+- q
+- province
+- city
+- area
+- subject
+- programmeType
+- page
+- pageSize
+- sort
+
+GET /api/v1/centres/:slug
+
+Public endpoint returns only published data.
+Do not return admin notes.
+
+8.2 PUBLIC SUBJECTS / EXAM RESOURCES
+GET /api/v1/exam/subjects
+GET /api/v1/exam/subjects/:subjectSlug/years
+GET /api/v1/exam/subjects/:subjectSlug/:year/resources
+GET /api/v1/exam/resources/:id
+
+POST /api/v1/analytics/resource-open
+Record privacy-minimal usage before opening external source where appropriate.
+
+Only return published resources whose link status is not INVALID/BROKEN.
+
+8.3 PUBLIC TUTORS
+GET /api/v1/tutors
+Filters:
+- q
+- subject
+- province
+- city
+- online
+- inPerson
+- page
+- pageSize
+
+GET /api/v1/tutors/:slug
+
+Only return APPROVED + published tutors.
+
+8.4 PUBLIC SKILLS
+GET /api/v1/skills-programmes
+GET /api/v1/skills-programmes/:slug
+
+Filter by:
+- q
+- province
+- city
+- programmeType
+- deliveryMode
+- status/current opportunities
+
+Expired programmes should not appear in the default active list.
+
+8.5 CONTENT
+GET /api/v1/articles
+GET /api/v1/articles/:slug
+
+Only published content.
+
+8.6 ENQUIRIES
+POST /api/v1/enquiries
+
+Use:
+- validation,
+- honeypot field,
+- IP/user-agent aware rate limiting,
+- safe logs,
+- optional email notification.
+
+Preserve/replace current WhatsApp contact behaviour so the user experience
+continues to work.
+
+8.7 AUTH
+POST /api/v1/auth/register-tutor
+POST /api/v1/auth/login
+POST /api/v1/auth/logout
+GET  /api/v1/auth/me
+POST /api/v1/auth/forgot-password
+POST /api/v1/auth/reset-password
+POST /api/v1/auth/verify-email
+
+Tutor registration should create:
+- user,
+- TUTOR role,
+- draft tutor profile.
+
+Do not allow public self-registration of admin roles.
+
+8.8 TUTOR SELF-SERVICE
+GET /api/v1/tutor/profile
+PUT /api/v1/tutor/profile
+PUT /api/v1/tutor/subjects
+POST /api/v1/tutor/profile/submit
+
+A tutor cannot approve themselves.
+
+If an approved profile changes material public information, choose a safe
+workflow:
+- either keep the existing published version until review,
+- or set the changed profile back to review.
+Do not silently publish unreviewed claims.
+
+8.9 ADMIN
+Prefix all admin routes with /api/v1/admin.
+
+Dashboard:
+GET /admin/dashboard
+
+Centres:
+GET /admin/centres
+POST /admin/centres
+GET /admin/centres/:id
+PUT /admin/centres/:id
+POST /admin/centres/:id/verify
+POST /admin/centres/:id/publish
+POST /admin/centres/:id/unpublish
+
+Exam:
+GET /admin/exam-resources
+POST /admin/exam-resources
+PUT /admin/exam-resources/:id
+POST /admin/exam-resources/:id/verify
+POST /admin/exam-resources/:id/publish
+POST /admin/exam-resources/:id/unpublish
+
+Scraper:
+GET /admin/scrape-runs
+GET /admin/scrape-candidates
+POST /admin/scrape-candidates/:id/approve
+POST /admin/scrape-candidates/:id/reject
+
+Tutors:
+GET /admin/tutors
+GET /admin/tutors/:id
+POST /admin/tutors/:id/approve
+POST /admin/tutors/:id/request-changes
+POST /admin/tutors/:id/reject
+POST /admin/tutors/:id/suspend
+
+Skills:
+CRUD + publish/unpublish + mark expired
+
+Content:
+CRUD + publish/archive
+
+Sponsors:
+CRUD + activate/deactivate/reorder
+
+Enquiries:
+list/view/update status/assign
+
+Data quality:
+GET /admin/data-quality
+
+Users/roles:
+restricted to SUPER_ADMIN or appropriate permission.
+
+Audit:
+GET /admin/audit-logs
+
+Authorization must be enforced server-side.
+Angular guards are UX only and are not a security boundary.
+
+================================================================================
+9. ANGULAR ROUTES AND FRONTEND
+================================================================================
+
+Inspect current routes first and preserve compatible URLs where practical.
+
+Suggested public route set:
+/
+ /learning-centres
+ /learning-centres/:slug
+ /exam-papers
+ /exam-papers/:subject
+ /exam-papers/:subject/:year
+ /tutors
+ /tutors/:slug
+ /skills-programmes
+ /skills-programmes/:slug
+ /resources
+ /resources/:slug
+ /about
+ /partners
+ /contact
+
+Tutor:
+ /tutor/register
+ /tutor/login
+ /tutor/dashboard
+ /tutor/profile
+
+Admin:
+ /admin/login
+ /admin
+ /admin/centres
+ /admin/centres/:id
+ /admin/exam-resources
+ /admin/scraper
+ /admin/tutors
+ /admin/tutors/:id
+ /admin/skills-programmes
+ /admin/content
+ /admin/sponsors
+ /admin/enquiries
+ /admin/data-quality
+ /admin/users
+ /admin/audit
+
+Use lazy loading where it meaningfully reduces the public bundle.
+
+Do not make every admin screen publicly included in the initial JS bundle if
+Angular route-level lazy loading can avoid it.
+
+================================================================================
+10. PUBLIC HOME PAGE
+================================================================================
+
+Preserve the useful existing homepage, but evolve it into a clear entry point.
+
+The page should quickly answer:
+- What is Second Chance South Africa?
+- I want to rewrite/upgrade matric — where do I start?
+- I need past papers.
+- I need a tutor.
+- I want a skills opportunity.
+
+Recommended hierarchy:
+1. Hero
+   "Find Your Second Chance."
+   Support copy around education access and another opportunity.
+2. Primary actions/cards:
+   - Find Learning Centres
+   - Browse Exam Papers
+   - Find a Tutor
+   - Explore Skills Programmes
+3. How it works:
+   DISCOVER -> SEARCH -> COMPARE -> EXPLORE -> CONNECT -> LEARN -> PROGRESS
+4. Featured / useful current resources
+5. Education-resource/content preview
+6. Partnership/social-impact section
+7. Sponsor section only if active real sponsors exist
+8. Contact / WhatsApp
+9. Trust statement explaining verification statuses
+
+Do not create fake testimonials, fake usage counters, fake sponsor logos or fake
+"thousands of learners helped" claims.
+
+================================================================================
+11. LEARNING CENTRE DIRECTORY
+================================================================================
+
+Retain all current usable centre functionality and improve it.
+
+Directory requirements:
+- search by text
+- province filter
+- city/area filter when data allows
+- subject filter
+- programme type filter
+- clear filter/reset
+- responsive list/cards
+- empty state
+- loading state
+- error state
+- share
+- contact actions
+- clear verification indicator
+- direct details page
+
+Centre detail:
+- name
+- province/city/area/address
+- contact information
+- WhatsApp if available
+- website if available
+- programme type
+- subjects if known
+- requirements
+- registration information
+- operating information
+- verification status
+- last reviewed date when available
+
+Do not label an unverified centre as verified.
+
+================================================================================
+12. EXAMINATION PAPER LIBRARY
+================================================================================
+
+Preserve the current simple subject -> year -> resources mental model.
+
+Flow:
+Subject Cards
+-> Select Subject
+-> Years
+-> Select Year
+-> Examination Resources
+-> Open Resource
+
+Current represented years are 2020–2025 and must remain available where valid.
+
+Current represented selectable subjects include:
+- Accounting
+- English FAL
+- English HL
+- Geography
+- History
+- Life Sciences
+- Mathematical Literacy
+- Mathematics
+- Tourism
+
+Handle English SAL according to the data-quality rule rather than guessing.
+
+Resource UI:
+- clearly distinguish Question Paper / Memo / Answer Book / Annexure / Addendum
+- show paper number if known
+- show source name/domain
+- open in new tab with safe rel attributes
+- track resource open event
+- do not expose invalid/broken records
+
+Admin should be able to fix URLs without source-code changes.
+
+================================================================================
+13. TUTOR ECOSYSTEM
+================================================================================
+
+Implement the tutor feature as a real moderated directory.
+
+Tutor registration flow:
+Register
+-> verify email if configured
+-> complete profile
+-> choose subjects
+-> choose online / in-person
+-> submit
+-> admin review
+-> approved
+-> public profile
+
+Tutor public profiles should include only approved public fields.
+
+Public filters:
+- subject
+- province
+- city
+- online
+- in-person
+- keyword
+
+Admin review should show:
+- account identity
+- submitted profile
+- subjects
+- location
+- qualifications text
+- experience text
+- contact preferences
+- status history if available
+- internal notes
+
+Do not imply that approval means a government-accredited tutor.
+Add clear wording explaining what platform verification does and does not mean.
+
+Future document-upload verification can be left out unless it is easy to
+implement safely; do not create insecure public document storage.
+
+================================================================================
+14. SKILLS PROGRAMMES
+================================================================================
+
+Implement a practical opportunity directory that expands the project beyond
+matric rewriting.
+
+Support:
+- skills programmes
+- learnerships
+- vocational training
+- technical training
+- community education
+- career-development opportunities
+- other relevant opportunities
+
+List and detail pages must clearly show:
+- provider
+- location
+- programme type
+- delivery mode
+- requirements
+- deadline if known
+- status
+- source/application information
+- verification status
+
+Admin can expire/archive old listings.
+
+Add a scheduled-friendly service/function for marking records expired based on
+deadline/end date, but do not require external cron infrastructure merely to
+run the app locally.
+
+================================================================================
+15. CONTENT HUB / EDUCATIONAL RESOURCES
+================================================================================
+
+Finish the existing Content Hub properly.
+
+Fix:
+- missing route
+- broken thumbnail path
+- content structure
+
+Implement:
+- article/resource listing
+- categories
+- article details
+- admin create/edit/publish/archive
+- SEO fields
+- safe rendering
+- responsive images
+
+Possible future/current categories can include:
+- Study Guides
+- Study Tips
+- Matric Rewrite Guidance
+- Exam Preparation
+- Education Opportunities
+- Skills & Career Guidance
+- Platform Updates
+
+Do not populate the site with fake articles just to fill cards.
+A small set of clearly generic starter/help content is acceptable only if it
+does not claim external facts or partnerships.
+
+================================================================================
+16. ADMIN PLATFORM
+================================================================================
+
+The admin system is the operational management centre.
+
+Design:
+- responsive sidebar/top navigation
+- dashboard
+- clear status chips
+- accessible forms
+- table/list views that work on mobile
+- search/filter where data grows
+- confirmation for destructive actions
+- toast/inline errors
+- no fake graphs
+
+Dashboard can display real database-derived counts such as:
+- published centres
+- centres needing review
+- published exam resources
+- resources needing review
+- pending tutor applications
+- active skills programmes
+- new enquiries
+- published articles
+
+Do not display fake growth percentages if there is insufficient data.
+
+Admin centre management:
+- add
+- edit
+- verify
+- publish/unpublish
+- archive/delete where safe
+- maintain subject relationships
+
+Admin tutor management:
+- review
+- approve
+- request changes
+- reject
+- suspend
+- add internal notes
+
+Admin exam management:
+- add
+- edit
+- verify
+- publish/unpublish
+- see broken/invalid links
+- organize subject/year/type
+
+Admin skills:
+- add/edit
+- publish
+- expire
+- archive
+
+Admin sponsors:
+- add/edit
+- activate/deactivate
+- reorder
+- logo path/upload abstraction
+
+Admin content:
+- write/edit
+- preview
+- publish/archive
+
+Admin inquiries:
+- workflow status
+
+Admin data-quality queue:
+Show at minimum:
+- invalid URLs
+- link-status issues
+- duplicate suspected resources
+- missing subject mappings
+- unverified data
+- scraper candidates needing review
+
+================================================================================
+17. SCRAPER INTEGRATION
+================================================================================
+
+Preserve scrapper/scrape-past-papers.mjs.
+
+Inspect the scraper before modifying it.
+
+Goal:
+turn it into a data-discovery pipeline, not an uncontrolled production writer.
+
+Required flow:
+DBE/public official source
+-> Playwright scraper
+-> normalization
+-> duplicate detection
+-> scraped_resource_candidates
+-> admin review
+-> approved exam_resource
+-> public site
+
+Required integration approach:
+- keep the Playwright scraper as a Node `.mjs` CLI,
+- normalize discoveries into a machine-readable candidate payload,
+- hand candidates to the PHP backend through either:
+  1. a protected internal PHP import endpoint, or
+  2. a PHP CLI importer that reads the scraper output file,
+- store candidates in MySQL,
+- require admin review before promotion to `exam_resources`.
+
+Do not allow the scraper to connect to MySQL with broad production credentials
+when the PHP import path can enforce the same validation/business rules.
+
+Add commands such as:
+npm run scrape:past-papers
+npm run scrape:past-papers:dry-run
+
+Dry run must not mutate production data.
+
+Never auto-delete existing resources because a scrape no longer sees them.
+
+Normalize resource fingerprints using sensible fields such as:
+subject + year + paper/type + canonical URL.
+
+================================================================================
+18. DATA QUALITY AND LINK HEALTH
+================================================================================
+
+Create reusable validation for:
+- URL format
+- allowed protocols
+- suspicious placeholders
+- duplicate records
+- year/title mismatch hints
+- source-domain sanity
+
+Known problem records must land in NEEDS_REVIEW/INVALID where appropriate.
+
+Optional but strongly preferred:
+Create a safe link-health service that can check resource URLs using HEAD or a
+small GET with timeout and rate limits.
+
+Do not hammer DBE servers.
+Do not run link checking on every public request.
+
+Store last_checked_at and link-status metadata if implementing link checks.
+
+If network access is unavailable during development, keep this service
+testable/mocked and do not fabricate health results.
+
+================================================================================
+19. AUTHENTICATION AND AUTHORIZATION
+================================================================================
+
+Only tutor/admin areas require authentication initially.
+
+Authentication is implemented by the PHP API.
+
+Use:
+- email + password
+- `password_hash()` using PASSWORD_ARGON2ID when available, otherwise a secure
+  PASSWORD_BCRYPT configuration
+- `password_verify()`
+- secure opaque application sessions
+- cryptographically random session tokens using `random_bytes()`
+- store only a hash of the session token in MySQL
+- session rotation/revocation
+- rate-limited login
+- generic login errors
+- Secure + HttpOnly cookies in production
+- sensible SameSite cookie configuration
+- logout invalidates the server-side session
+
+Do not store authentication state only in Angular localStorage.
+
+Authorization:
+- central PHP middleware for role/permission checks
+- server-side enforcement
+- SUPER_ADMIN protected operations for roles/admin user management
+
+Prevent:
+- tutor accessing admin endpoints
+- content editor changing user roles unless explicitly allowed
+- tutor approving themselves
+- disabled user continuing to use active sessions
+
+Bootstrap the first admin safely through a PHP CLI command.
+
+Example:
+cd api
+php bin/create-admin.php
+
+It should:
+- read bootstrap values from environment or prompt safely
+- validate email/password
+- hash password using PHP password APIs
+- create the admin role if needed
+- create or update only with explicit safe behaviour
+- never echo the plain password into logs
+
+Do not provide a public endpoint that can create the first SUPER_ADMIN.
+
+================================================================================
+20. SECURITY
+================================================================================
+
+Implement practical web security, including:
+- Helmet or equivalent security headers
+- request body size limits
+- rate limiting on auth/enquiry endpoints
+- validation on every write
+- parameterized PDO prepared statements for all database operations
+- no secret logging
+- no stack traces returned to production clients
+- secure CORS/same-origin policy
+- output sanitization for stored rich content
+- safe external links
+- strong session entropy
+- authorization checks
+- audit logs
+- file upload restrictions if uploads are introduced
+
+Do not use wildcard CORS in production without a documented reason.
+
+Use a central error handler.
+
+Return safe API error shape such as:
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Please check the highlighted fields."
+  }
+}
+
+Do not expose database errors to users.
+
+================================================================================
+21. POPIA-AWARE PRIVACY
+================================================================================
+
+Add:
+- Privacy page
+- Terms/acceptable-use page if appropriate
+- clear tutor public-contact consent
+- inquiry data purpose explanation
+- ability for admin to remove/anonymize personal data when legitimately required
+- reasonable retention approach in documentation
+
+Do not claim legal compliance certification.
+
+Privacy principles:
+- minimal data collection
+- purpose limitation
+- no private tutor data on public APIs
+- no sensitive identity documents in the first version
+- no sale of learner/tutor data
+- no unnecessary tracking
+
+================================================================================
+22. SEO
+================================================================================
+
+Because the application uses SSR, use it well.
+
+Implement:
+- meaningful page titles
+- meta descriptions
+- canonical URLs
+- Open Graph basics
+- Twitter card basics
+- structured data where factually appropriate
+- sitemap.xml
+- robots.txt
+- correct heading hierarchy
+- crawlable public detail pages
+- semantic internal links
+
+Dynamic metadata:
+- centre page
+- tutor page
+- skills-programme page
+- article page
+- subject/year exam pages
+
+Do not include unverified claims in structured data.
+
+Remove duplicated Font Awesome / Google Fonts includes from the header.
+Prefer local/system fonts or one optimized font configuration where possible.
+
+================================================================================
+23. ACCESSIBILITY
+================================================================================
+
+Target strong WCAG-style practical accessibility.
+
+At minimum:
+- keyboard navigable menus
+- visible focus
+- form labels
+- accessible errors
+- aria only where semantic HTML is insufficient
+- skip link
+- descriptive links
+- no colour-only status communication
+- sufficient contrast
+- logical headings
+- no inaccessible custom select if native/select alternatives work
+- reduced-motion respect
+- alt text for meaningful images
+
+Run an accessibility audit on representative pages if tooling is available.
+
+================================================================================
+24. PERFORMANCE
+================================================================================
+
+Keep the public site fast on mobile networks.
+
+Implement:
+- route-level lazy loading where useful
+- image optimization
+- responsive image dimensions
+- no layout shifts from missing width/height
+- avoid duplicate libraries
+- avoid shipping admin code to unauthenticated public pages where possible
+- cache public read endpoints sensibly
+- SSR compatible browser-only code guards
+- no huge unbounded API responses
+
+Do not break hydration.
+
+================================================================================
+25. UI / BRAND SYSTEM
+================================================================================
+
+Use a restrained design system inspired by:
+- deep navy
+- black
+- white
+- orange/gold accent
+
+Do not make every section a gradient.
+Do not use excessive glowing cards, floating blobs or generic AI-style
+decorations.
+
+Design goals:
+- strong typography
+- generous whitespace
+- clear hierarchy
+- consistent card radius and shadows
+- practical icons
+- strong mobile layout
+- human, credible education/social-impact feeling
+
+Create reusable design tokens/CSS variables.
+
+Keep the tone:
+- hopeful
+- practical
+- respectful
+- action-oriented
+
+Avoid language that shames people for failed/low results.
+
+================================================================================
+26. ANALYTICS AND IMPACT MEASUREMENT
+================================================================================
+
+Implement privacy-minimal first-party metrics that can eventually support real
+sponsor/partner reporting.
+
+Useful real metrics:
+- centre searches
+- centre views
+- centre contact clicks
+- exam resource views
+- exam resource opens
+- tutor views
+- tutor contact clicks
+- tutor registrations
+- approved tutors
+- active skills listings
+- article views
+- provinces represented
+- centres listed
+
+Do not label these "impact" by themselves.
+They are activity/output metrics.
+
+Add admin reporting that can show real counts and date ranges when data exists.
+
+Never seed fake analytics events.
+
+================================================================================
+27. PARTNERSHIP / SPONSOR AREA
+================================================================================
+
+Create a professional public page explaining how organizations can support the
+platform.
+
+Potential partner categories:
+- education partners
+- NGOs
+- community organisations
+- corporations / CSI
+- technology partners
+- public-sector organisations
+- universities and colleges
+
+Potential sponsorship support areas:
+- platform development
+- data collection
+- educational campaigns
+- learner outreach
+- tutor initiatives
+- educational resources
+- skills programmes
+- technology infrastructure
+
+Public sponsor components must be database-driven and render only real active
+sponsors.
+
+Do not include logos or company names that are not actual sponsors.
+
+Add partnership enquiry form using the common enquiry pipeline.
+
+================================================================================
+28. TESTING REQUIREMENTS
+================================================================================
+
+First repair the existing failing unit tests before claiming a green baseline:
+- add router testing setup where current component tests require routing
+- replace outdated Angular starter assertion with a test matching the actual app
+
+Do not simply delete failing tests.
+
+Add PHP backend PHPUnit/integration tests for:
+- auth login success/failure
+- authorization
+- tutor cannot access admin
+- public centres only return published centres
+- public tutors only return approved/published profiles
+- invalid exam resource URL rejected
+- broken/invalid resource not public
+- tutor submit/approval workflow
+- admin approval audit log
+- enquiry validation/rate-limiting behavior
+- seed/import integrity
+- scraper candidate duplicate detection
+
+Add frontend tests for representative:
+- centre filter/search behaviour
+- exam subject/year navigation
+- tutor directory filter
+- tutor profile submission validation
+- admin route guard UX
+- content route
+
+Add integration/e2e tests for major flows if Playwright is already installed or
+reasonable to add:
+1. learner finds a centre
+2. learner opens an exam resource
+3. tutor registers/submits profile
+4. admin approves tutor
+5. approved tutor becomes publicly visible
+6. admin publishes skills programme
+7. public user views it
+
+Never make tests depend on live DBE pages.
+Mock external HTTP.
+
+================================================================================
+29. DEVELOPER EXPERIENCE
+================================================================================
+
+Provide commands that actually work.
+
+FRONTEND / SSR commands, adapting to the existing package.json:
+- npm install
+- npm run start
+- npm run build
+- npm test
+- npm run test:e2e
+- npm run scrape:past-papers
+- npm run scrape:past-papers:dry-run
+
+PHP API commands:
+- cd api && composer install
+- cd api && composer test
+- cd api && vendor/bin/phpunit
+- cd api && vendor/bin/phinx migrate
+- cd api && vendor/bin/phinx rollback
+- cd api && vendor/bin/phinx seed:run
+- cd api && php bin/create-admin.php
+- cd api && php bin/import-existing-data.php
+- cd api && php -S 127.0.0.1:8080 -t public
+
+You may add convenient root npm wrappers such as:
+- npm run api:serve
+- npm run api:test
+- npm run db:migrate
+- npm run db:seed
+- npm run admin:create
+
+but every wrapper must call a real PHP/Composer/Phinx command and must work.
+
+If a destructive local database reset command is added, name/document it clearly
+and refuse to run it in production.
+
+Do not add scripts that reference missing files.
+
+Create/update:
+README.md
+.env.example
+api/.env.example
+docs/architecture.md
+docs/database.md
+docs/php-api.md
+docs/admin.md
+docs/scraper.md
+docs/data-quality.md
+docs/deployment.md
+docs/implementation-status.md
+
+README must give a new developer a clean setup path for:
+1. Node/Angular dependencies
+2. PHP/Composer dependencies
+3. MySQL database creation
+4. PHP environment configuration
+5. migrations
+6. seed/import
+7. admin bootstrap
+8. API start
+9. Angular start
+10. tests.
+
+================================================================================
+30. DEPLOYMENT
+================================================================================
+
+Keep deployment provider-agnostic.
+
+Production requirements:
+- Node runtime compatible with the existing Angular 19 SSR project
+- PHP 8.2+ with required extensions
+- Composer production dependencies
+- MySQL 8+
+- HTTPS
+- web server/reverse proxy capable of routing `/api/*` to PHP
+- environment variables/secrets
+- migration step
+- Angular build step
+- PHP API deployment step
+- database backups
+- log strategy
+
+Required PHP extensions should be documented and kept minimal, typically:
+- pdo
+- pdo_mysql
+- mbstring
+- json
+- openssl
+plus any extension genuinely required by installed packages.
+
+Preferred routing:
+- `/` and normal frontend routes -> Angular SSR
+- `/api/v1/*` -> PHP API public entry point
+
+For an Apache/cPanel-style deployment, provide an appropriate `api/public/.htaccess`
+or equivalent rewrite configuration that routes API requests to `index.php`
+while preventing access to private API files.
+
+For Nginx/reverse-proxy hosting, document equivalent routing.
+
+Do not hardcode AWS/Azure/Vercel/etc. unless the repository already targets one.
+
+Production readiness checks:
+- Angular/SSR production environment enabled
+- PHP APP_ENV=production
+- display_errors=Off in production
+- error logging configured safely
+- Secure cookies enabled
+- strong SESSION_SECRET
+- MYSQL_HOST configured
+- MYSQL_DATABASE configured
+- least-privilege MYSQL_USER configured
+- MYSQL_PASSWORD stored as a secret
+- bootstrap admin password removed/rotated after creation
+- Phinx migrations applied
+- no default credentials
+- no database root account used by the web application
+- CORS/origin configuration restricted
+- public/base URLs correct
+- sitemap/robots base URL correct
+- DB backup/restore process documented
+- API private directories cannot be served directly
+- Composer development dependencies excluded where appropriate
+
+Do not require PostgreSQL, Prisma or a Node application API.
+
+================================================================================
+31. PHASED IMPLEMENTATION ORDER
+================================================================================
+
+Implement in this order unless current repository dependencies require a small
+adjustment.
+
+PHASE 0 — REPOSITORY SAFETY AND BASELINE
+- inspect package.json
+- inspect Angular/SSR structure
+- inspect git status
+- inspect current routes/data models/components
+- inspect installed/local PHP and Composer assumptions if documented
+- run existing build
+- run tests
+- repair the known generated-test failures
+- document baseline
+
+PHASE 1 — DATA QUALITY BEFORE MIGRATION
+- analyze schools.ts
+- subjects.ts
+- exampapersdata.ts
+- produce import mapping
+- identify known bad records
+- create validation helpers
+
+PHASE 2 — PHP + MYSQL FOUNDATION
+- create `api/`
+- Composer setup
+- Slim 4
+- PDO connection layer
+- environment validation
+- MySQL schema through Phinx migrations
+- seed/import pipeline
+- import integrity tests
+- PHPUnit setup
+
+PHASE 3 — PHP REST API FOUNDATION
+- `/api/v1`
+- PSR-7 request/response handling
+- centralized error handling
+- validation
+- health endpoint
+- centre/exam read APIs
+- PHPUnit integration tests
+
+PHASE 4 — MOVE EXISTING PUBLIC FEATURES TO PHP API
+- centres
+- centre details
+- subjects
+- years
+- exam resources
+- Angular services call PHP API
+- preserve SSR/hydration
+- configure SSR API base URL safely
+- preserve existing user experience
+
+PHASE 5 — PHP AUTH + ADMIN FOUNDATION
+- users/roles/sessions in MySQL
+- PHP admin bootstrap CLI
+- login/logout/me
+- secure cookie sessions
+- Angular admin layout/dashboard
+- PHP authorization middleware
+
+PHASE 6 — ADMIN DATA MANAGEMENT
+- centres
+- exam resources
+- subjects
+- data-quality queue
+- audit logs
+
+PHASE 7 — SCRAPER REVIEW PIPELINE
+- preserve Node/Playwright scraper
+- scraper run storage in MySQL
+- candidate staging
+- dedupe
+- safe import into PHP-managed database
+- admin approval/rejection
+- dry run
+
+PHASE 8 — TUTORS
+- register/login through PHP API
+- tutor dashboard/profile
+- subjects
+- submit
+- admin review
+- public directory/profile
+
+PHASE 9 — SKILLS PROGRAMMES
+- MySQL/API
+- admin CRUD
+- public listing/details
+- expiry state
+
+PHASE 10 — CONTENT HUB
+- fix route/assets
+- MySQL/API
+- admin editor
+- public listing/details
+
+PHASE 11 — SPONSOR/PARTNER + ENQUIRIES
+- sponsor management
+- public partner page
+- enquiries stored through PHP API
+- preserve WhatsApp/contact
+
+PHASE 12 — SEO / ACCESSIBILITY / PERFORMANCE
+- metadata
+- sitemap
+- robots
+- duplicate fonts/icons
+- accessibility pass
+- bundle/performance pass
+
+PHASE 13 — ANALYTICS + REPORTING
+- privacy-minimal MySQL analytics events
+- admin real metrics
+- no fake data
+
+PHASE 14 — FINAL QUALITY GATE
+- migrations from a clean MySQL database
+- seed from current TypeScript data
+- Composer/PHPUnit tests
+- Angular tests
+- production Angular/SSR build
+- PHP API smoke tests
+- representative SSR routes
+- e2e flows
+- security review
+- docs
+- final implementation report
+
+================================================================================
+32. CURRENT VS TARGET FEATURE MATRIX
+================================================================================
+
+Feature                         Current baseline         Target
+---------------------------------------------------------------------------
+Angular public website          Working                  Preserve/improve
+SSR + hydration                 Working                  Preserve
+Learning centre directory       Working                  DB/API/admin managed
+Centre detail pages             Working                  DB/API/admin managed
+9 subject cards                 Working                  DB managed
+Exam resources 2020–2025        Working                  DB/API/admin managed
+WhatsApp contact                Working                  Preserve/improve
+Partnership enquiry             Present                  Persist/manage
+Content Hub                     Unfinished               Complete
+Skills programmes               Planned                  Implement
+Tutor directory                 Planned                  Implement
+Tutor registration              None                     Implement
+Database                        None                     MySQL 8
+Application API                 None                     PHP 8.2+ /api/v1
+Authentication                  None                     Admin/tutor auth
+Admin dashboard                 None                     Implement
+Verification workflows          None                     Implement
+Scraper integration             Separate CLI             Review pipeline
+Audit logs                      None                     Implement
+First-party usage metrics       None                     Implement
+SEO depth                       Minimal                  Improve
+Data-quality management         Manual                   Admin queue
+Sponsor management              None                     Implement
+
+
+================================================================================
+32A. COMPETITIVE BENCHMARK — SIYAVULA
+================================================================================
+
+PRIMARY BENCHMARK COMPETITOR:
+Siyavula — https://www.siyavula.com/
+
+Treat Siyavula as a serious South African education-technology benchmark and a
+competitor for learner attention, educational-resource discovery, school/
+education partnerships and sponsor interest.
+
+DO NOT copy Siyavula's branding, text, proprietary content, question bank,
+software implementation, page layouts or protected assets.
+
+The goal is to understand the standard of product quality learners and education
+partners can already experience, then differentiate Second Chance South Africa
+through its own purpose.
+
+32A.1 CURRENT SIYAVULA BENCHMARK
+
+As observed from Siyavula's current public product, important capabilities and
+strengths include:
+
+LEARNER EXPERIENCE
+- free learner access
+- Mathematics practice for Grades 8–12
+- Physical Sciences practice for Grades 10–12
+- automatically marked questions
+- immediate feedback
+- worked solutions
+- adaptive/mastery-oriented practice
+- learner dashboards and goal/progress tracking
+- past-paper/exam-preparation functionality
+- learner opportunities
+- learner accounts
+
+CONTENT
+- curriculum-aligned South African educational content
+- online/open textbooks
+- downloadable textbook resources
+- textbook coverage extending across several school subjects and grades
+
+EDUCATOR / SCHOOL EXPERIENCE
+- teacher accounts
+- class management
+- question banks
+- assignments
+- assessments
+- automated marking
+- learner/class progress reporting
+- school/teacher-oriented paid product tiers
+
+ACCESSIBILITY / DISTRIBUTION
+- mobile-accessible web experience
+- publicly advertised zero-rated access for learners on selected South African
+  mobile networks
+- strong established education-focused brand positioning
+
+Do not hardcode Siyavula's public usage statistics into Second Chance.
+Those figures belong to Siyavula and are not evidence of Second Chance traction.
+
+32A.2 IMPORTANT PRODUCT DISTINCTION
+
+Siyavula and Second Chance South Africa overlap, but they are not identical
+products.
+
+Siyavula's strongest current positioning is primarily:
+LEARN -> PRACTISE -> RECEIVE FEEDBACK -> TRACK MASTERY
+
+Second Chance South Africa's core positioning must be:
+DISCOVER -> FIND A PATH -> ACCESS RESOURCES -> CONNECT -> TAKE THE NEXT STEP
+
+Second Chance must focus on the education-access problem around people who are:
+- rewriting matric
+- upgrading matric results
+- returning to education
+- improving selected subjects
+- searching for a nearby learning centre
+- looking for past examination resources
+- looking for a tutor
+- looking for skills programmes
+- looking for another education pathway
+
+This distinction must influence product, UX, architecture and marketing.
+
+32A.3 SECOND CHANCE DIFFERENTIATION
+
+Second Chance should deliberately build strength in areas that are central to
+its mission rather than trying to out-Siyavula Siyavula.
+
+DIFFERENTIATOR 1 — SECOND-CHANCE EDUCATION FIRST
+
+The product is designed around a user who may start with:
+"I want to rewrite matric."
+"I passed, but I need higher marks."
+"I want to improve Mathematics."
+"I don't know where to register."
+"I need another path."
+
+The homepage, navigation and search experience must make these journeys obvious.
+
+DIFFERENTIATOR 2 — LEARNING-CENTRE DISCOVERY
+
+Learning-centre discovery is a first-class product capability:
+- province
+- city
+- area
+- programme type
+- subjects
+- requirements
+- registration information
+- verified/reviewed status
+- contact and WhatsApp actions
+
+This is not a secondary content page.
+
+DIFFERENTIATOR 3 — BROADER EXAM RESOURCE DISCOVERY
+
+The platform already contains Grade 12 NSC resources across multiple subjects,
+not only Mathematics and Physical Sciences.
+
+Preserve and expand the subject/year/resource architecture.
+
+The product should become particularly strong at:
+- official source attribution
+- question papers
+- memos
+- answer books
+- annexures
+- addenda
+- year organization
+- subject organization
+- link health
+- data quality
+- fast mobile discovery
+
+DIFFERENTIATOR 4 — TUTOR DISCOVERY
+
+Second Chance should connect learners to moderated tutor profiles by:
+- subject
+- location
+- online availability
+- in-person availability
+
+Tutor discovery should complement official resources and learning-centre
+discovery.
+
+DIFFERENTIATOR 5 — SKILLS AND ALTERNATIVE PATHWAYS
+
+The platform must recognize that the next opportunity is not always a matric
+rewrite.
+
+Skills programmes, learnerships, technical/vocational opportunities and
+community education can become a major differentiation area.
+
+DIFFERENTIATOR 6 — NO ACCOUNT REQUIRED FOR DISCOVERY
+
+Do not copy an account-first model for public content.
+
+Users must be able to browse the core Second Chance discovery ecosystem without
+creating an account:
+- centres
+- exam resources
+- tutors
+- skills programmes
+- educational articles
+
+Accounts are needed only when a workflow genuinely requires identity, such as
+tutor profile management or administration.
+
+DIFFERENTIATOR 7 — WHATSAPP-FIRST CONNECTION
+
+Because the existing platform already uses WhatsApp, preserve WhatsApp as an
+important low-friction contact channel where appropriate.
+
+Examples:
+- contact a centre
+- contact a tutor where they explicitly allow WhatsApp
+- general platform contact
+- partnership enquiry follow-up
+
+Do not make WhatsApp the only option where other useful contact information is
+available.
+
+DIFFERENTIATOR 8 — TRUSTED DIRECTORY DATA
+
+Second Chance should build credibility around the accuracy and maintenance of
+education-opportunity data.
+
+Verification and data-quality workflows are therefore product features, not
+only admin features.
+
+Show users:
+- verification status
+- source where relevant
+- last reviewed date when available
+- clear warnings when information should be independently confirmed
+
+32A.4 FEATURES TO BENCHMARK FROM SIYAVULA
+
+The following Siyavula characteristics should influence quality standards:
+
+A. FAST TIME TO VALUE
+A learner should understand what they can do within seconds of landing.
+
+B. CLEAR AUDIENCE ROUTING
+Separate learner-facing journeys from tutor/admin/partner journeys.
+
+C. FREE CORE LEARNER VALUE
+Protect free public access to essential learner discovery and educational
+resources.
+
+D. MOBILE QUALITY
+Assume many users will primarily access the platform from a phone.
+
+E. EDUCATION-SPECIFIC TRUST
+The platform must look and behave like a credible education product, not a
+generic directory template.
+
+F. PROGRESSIVE PRODUCT DEPTH
+The public platform may be simple to enter while the internal data/admin system
+is sophisticated.
+
+G. MEASURABLE USAGE
+Build real first-party event measurement so partnerships can eventually be
+supported with genuine evidence rather than invented impact.
+
+32A.5 FEATURES NOT TO COPY INTO THE INITIAL BUILD
+
+Do NOT expand scope merely because Siyavula currently has these capabilities:
+
+- adaptive question generation
+- automatic marking engine
+- mastery algorithm
+- large proprietary question bank
+- teacher classroom management
+- teacher assignment workflows
+- school-wide reporting
+- learner leaderboards
+- gamification economy
+- full digital textbook publishing system
+
+These are substantial learning-platform features.
+
+Second Chance's first strategic goal is education ACCESS and DISCOVERY, not to
+become a complete learning-management or adaptive-practice platform.
+
+A future interactive learning/practice layer may be investigated only after the
+core directory, resources, tutors, skills, trust and administration ecosystem is
+working well.
+
+32A.6 ZERO-RATED / LOW-DATA STRATEGY
+
+Siyavula demonstrates that data cost is a meaningful competitive consideration
+for a South African education platform.
+
+Second Chance must therefore be engineered so that a future zero-rating or
+telecommunications partnership is technically realistic.
+
+Build with:
+- small public bundles
+- optimized images
+- minimal third-party trackers
+- restrained fonts/icons
+- no auto-playing video
+- cacheable public resources
+- clear domain/API structure
+- low-data page designs
+- minimal unnecessary API traffic
+
+Do NOT claim Second Chance is zero-rated unless an actual agreement exists.
+
+Future partnership objective:
+Explore zero-rating/data-access partnerships with South African mobile network
+operators or other connectivity partners.
+
+This remains a partnership goal, not a current feature.
+
+32A.7 COMPETITIVE FEATURE MATRIX
+
+Capability                         Siyavula benchmark     Second Chance target
+-----------------------------------------------------------------------------
+Free learner-facing value          Strong                 Strong
+Mobile web access                  Strong                 Strong
+Zero-rated access                  Current benchmark      Future partnership
+Open/online textbooks              Strong                 Optional future layer
+Adaptive Maths practice            Strong                 Not initial scope
+Instant marking/solutions          Strong                 Not initial scope
+Teacher assessment tools           Strong                 Not initial scope
+Learner progress dashboard         Strong                 Optional future layer
+Past exam resources                Present                Core strength
+Multi-subject NSC resource index   Partial overlap        Core strength
+Rewrite/upgrade centre directory   Not core positioning   Core strength
+Centre location discovery          Not core positioning   Core strength
+Tutor directory                    Not core positioning   Core strength
+Skills programme directory         Opportunity overlap    Core strength
+Education re-entry journey         Not core positioning   Core identity
+No-account public discovery        Important target       Required
+WhatsApp connection                Not defining feature   Important
+Data verification workflow         Internal/unknown       Core operating model
+Admin data-quality queue           Internal/unknown       Required
+Opportunity discovery              Present                Core broader pathway
+
+Do not display this matrix publicly as an attack/comparison page without a
+separate business decision. It exists primarily to guide product strategy.
+
+32A.8 PRODUCT POSITIONING RULE
+
+Internally, use this concise distinction:
+
+SIYAVULA:
+"Help me learn and practise."
+
+SECOND CHANCE SOUTH AFRICA:
+"Help me find my next education opportunity, the resources I need, and the
+people or organisations that can help me take it."
+
+Second Chance should be able to complement Siyavula as a learning resource while
+still competing for learner engagement and partnership attention.
+
+Where appropriate, it may link to legitimate third-party learning resources in
+the future. Do not scrape, republish or imitate proprietary Siyavula content.
+
+32A.9 FUTURE STRATEGIC OPPORTUNITIES INSPIRED BY THE BENCHMARK
+
+These are FUTURE possibilities, not requirements for the first complete build:
+
+- learner saved-resource dashboard
+- study goals
+- personalized subject/resource shortcuts
+- structured revision plans
+- progress tracking based on resources opened/completed
+- curated links to high-quality external learning content
+- practice-question capability using properly licensed/original content
+- education-provider dashboards
+- connectivity/zero-rating partnerships
+
+Any future practice engine must use original, licensed or openly permitted
+content and must not reproduce Siyavula proprietary questions or solutions.
+
+32A.10 CODEX COMPETITIVE DESIGN INSTRUCTION
+
+When implementing public UX, evaluate every major learner journey against this
+question:
+
+"Is Second Chance at least as clear and trustworthy to navigate as a mature
+South African education platform such as Siyavula, while remaining distinctly
+focused on second-chance access and opportunity discovery?"
+
+Do not imitate Siyavula visually.
+
+Build Second Chance's own brand, information architecture and interaction
+patterns around:
+- hope
+- opportunity
+- action
+- trustworthy data
+- simple discovery
+- mobile usability
+- real next steps.
+
+================================================================================
+33. BUSINESS RULES
+================================================================================
+
+1. Public learners do not require accounts.
+2. A tutor is not public until approved.
+3. A tutor cannot approve themselves.
+4. Admin notes are never public.
+5. A centre's verification status must be explicit.
+6. "Verified" must be the result of a recorded admin action.
+7. A resource with invalid URL status cannot be public.
+8. Scraper discoveries require review before public publication.
+9. Expired skills programmes should not appear as current by default.
+10. Public sponsor logos require an ACTIVE sponsor record.
+11. No fake engagement statistics.
+12. External exam links should identify their source when known.
+13. Keep social-impact messaging respectful.
+14. No unnecessary learner registration barrier.
+15. Every destructive admin action is authorized and audited.
+16. No source-code edit should be required for ordinary centre/resource/content
+    management after admin features are complete.
+17. Do not claim DBE/government affiliation merely because official public
+    resources are linked.
+
+================================================================================
+34. API QUALITY RULES
+================================================================================
+
+- Validate UUIDs/slugs/query params.
+- Limit pageSize to a safe maximum.
+- Normalize text search.
+- Return 404 for unavailable public entities.
+- Return 401 for unauthenticated protected routes.
+- Return 403 for authenticated but unauthorized routes.
+- Return 409 for meaningful conflicts.
+- Return 422/400 for validation according to project convention.
+- Avoid leaking existence of private resources unnecessarily.
+- Use transactions for multi-table state changes.
+- Audit important admin workflow changes.
+- Include request IDs if straightforward.
+
+================================================================================
+35. DATA-QUALITY WORKFLOW
+================================================================================
+
+For questionable data:
+
+NEW/IMPORTED
+-> automated validation
+-> NEEDS_REVIEW if suspicious
+-> admin checks source
+-> VERIFIED + PUBLISHED
+OR
+-> INVALID/REJECTED
+
+Specifically:
+- "will seee" is not a valid URL and must not be publicly clickable.
+- year mismatch records should be flagged based on existing title/source
+  evidence, not "fixed" by guessing.
+- English SAL should be reconciled by inspecting actual data and source naming.
+- Content Hub bad thumbnail should be corrected only to a real existing asset or
+  replaced with a valid intentional asset.
+
+Create a migration/data quality note documenting what Codex changed and why.
+
+================================================================================
+36. OBSERVABILITY / LOGGING
+================================================================================
+
+Use structured server logs.
+
+Log:
+- startup
+- DB connectivity failures
+- migration/seed outcomes
+- auth security events without passwords
+- scraper run outcome
+- application errors
+- admin workflow failures
+
+Do not log:
+- password
+- reset token
+- session token
+- full cookie headers
+- unnecessary personal data
+
+Provide GET /api/v1/health that reports safe high-level application/DB status.
+Do not expose secret config.
+
+================================================================================
+37. ERROR AND EMPTY STATES
+================================================================================
+
+Every major page must have:
+- loading state where applicable
+- actionable empty state
+- API error state
+- retry where useful
+- not-found state
+
+Examples:
+No centres:
+"We couldn't find a centre matching those filters. Try removing a filter or
+searching another area."
+
+No tutors:
+"No approved tutors match these filters yet."
+
+No exam resources:
+"No published resources are available for this subject and year yet."
+
+Avoid blaming the user.
+
+================================================================================
+38. COPY / CONTENT RULES
+================================================================================
+
+Use plain, respectful South African English.
+
+Preferred messaging:
+- "Looking for a second chance?"
+- "Find learning opportunities near you."
+- "Explore previous examination papers."
+- "Find resources to help you prepare."
+- "Your next opportunity could be closer than you think."
+- "Your first result doesn't have to be your final result."
+
+Avoid:
+- "failures"
+- "dropouts" as a defining user identity
+- shaming language
+- guaranteed outcomes
+- "official" unless factually official
+- fake urgency
+
+================================================================================
+39. WHAT NOT TO BUILD YET
+================================================================================
+
+Unless required by an existing feature, do NOT overcomplicate the first full
+platform with:
+- learner social network
+- payment processing
+- tutor payments
+- tutor marketplace commissions
+- live chat
+- video calling
+- AI tutor
+- Siyavula-style adaptive practice engine in the initial release
+- automatic assessment/marking engine in the initial release
+- complex recommendation ML
+- school ERP
+- LMS/course-completion engine
+- mobile native apps
+- blockchain certificates
+- government SSO
+
+The platform should first become excellent at discovery, structured education
+data, trusted listings, resources, moderated tutors, skills opportunities,
+content and partnership operations.
+
+================================================================================
+40. FINAL ACCEPTANCE CRITERIA
+================================================================================
+
+Do not claim completion unless all applicable items below pass.
+
+REPOSITORY
+[ ] Existing repository evolved rather than replaced.
+[ ] Unrelated files/local work preserved.
+[ ] scrapper/ preserved and integrated safely.
+[ ] .env secrets not committed.
+[ ] PHP API lives in a clear dedicated backend directory.
+[ ] Express contains no new application/business API.
+
+BUILD / RUNTIME
+[ ] Production Angular/SSR build passes.
+[ ] No hydration-breaking browser-only errors.
+[ ] PHP 8.2+ API starts successfully.
+[ ] PHP API connects to configured MySQL.
+[ ] Angular browser requests use the PHP API.
+[ ] Angular SSR can resolve/call the PHP API when server rendering.
+
+TESTS
+[ ] Existing Angular test failures repaired properly.
+[ ] Frontend tests pass.
+[ ] PHP PHPUnit tests pass.
+[ ] PHP integration tests pass against a test MySQL database.
+[ ] Critical e2e tests pass or any environment-only limitation is documented.
+
+DATABASE
+[ ] Clean MySQL migration succeeds.
+[ ] Tables use InnoDB/utf8mb4.
+[ ] PDO uses prepared statements.
+[ ] Seed/import succeeds.
+[ ] Current centre data preserved.
+[ ] Current valid exam resource data preserved.
+[ ] Known invalid/suspicious records flagged.
+[ ] No fake sponsors/users/analytics seeded.
+
+PUBLIC CENTRES
+[ ] Search works.
+[ ] Filters work.
+[ ] Centre details work.
+[ ] Verification state visible.
+[ ] Contacts/sharing work.
+
+EXAM PAPERS
+[ ] Subject -> year -> resources works.
+[ ] 2020–2025 valid imported data available.
+[ ] Invalid resource does not open publicly.
+[ ] Admin can correct links without code changes.
+
+TUTORS
+[ ] Tutor can register.
+[ ] Tutor can sign in.
+[ ] Tutor can edit profile.
+[ ] Tutor can submit.
+[ ] Admin can approve/reject/request changes.
+[ ] Only approved tutors are public.
+
+SKILLS
+[ ] Admin can manage skills programmes.
+[ ] Public can filter/view them.
+[ ] Expired items handled correctly.
+
+CONTENT HUB
+[ ] Public list/details route exists.
+[ ] Broken thumbnail issue resolved.
+[ ] Admin can create/edit/publish content.
+[ ] Safe rendering implemented.
+
+ADMIN
+[ ] Secure PHP-backed login.
+[ ] Server-side PHP authorization.
+[ ] Dashboard uses real MySQL data.
+[ ] Centre management.
+[ ] Exam/resource management.
+[ ] Tutor moderation.
+[ ] Skills management.
+[ ] Content management.
+[ ] Sponsor management.
+[ ] Enquiry management.
+[ ] Data-quality queue.
+[ ] Audit log.
+
+SCRAPER
+[ ] Current Node/Playwright scraper still runnable.
+[ ] Dry-run available.
+[ ] Scraper does not directly publish public resources.
+[ ] Candidates stage before publication.
+[ ] Duplicate handling works.
+[ ] Approval/rejection works through PHP-managed workflow.
+
+SECURITY
+[ ] PHP password_hash/password_verify used appropriately.
+[ ] Secure opaque session implementation.
+[ ] Session-token hashes stored rather than raw tokens.
+[ ] Rate limiting.
+[ ] Validation.
+[ ] PDO prepared statements.
+[ ] Safe PHP error handling.
+[ ] Security headers.
+[ ] API private files blocked from direct web access.
+[ ] No private tutor/admin fields exposed publicly.
+[ ] No secrets in logs.
+
+SEO / UX
+[ ] Dynamic page titles/meta.
+[ ] Sitemap.
+[ ] robots.txt.
+[ ] Duplicate font/icon imports removed.
+[ ] Main pages mobile responsive.
+[ ] Keyboard/accessibility pass.
+[ ] No fake stats/partners.
+[ ] Public browsing requires no account.
+
+DOCUMENTATION
+[ ] README updated.
+[ ] architecture documented.
+[ ] MySQL database documented.
+[ ] PHP API documented.
+[ ] admin usage documented.
+[ ] scraper documented.
+[ ] deployment documented.
+[ ] known data-quality issues documented.
+[ ] final implementation-status file updated.
+
+================================================================================
+41. FINAL CODEX REPORT FORMAT
+================================================================================
+
+When implementation is complete, report:
+
+1. What was implemented
+2. Architecture changes
+3. Database/migrations created
+4. Existing data migrated
+5. Public features completed
+6. Tutor features completed
+7. Admin features completed
+8. Scraper integration
+9. Security controls
+10. SEO/accessibility/performance changes
+11. Test results with exact pass/fail counts
+12. Production build result
+13. Data-quality issues resolved
+14. Data-quality issues still needing a verified external source
+15. Environment variables required
+16. Commands to run locally
+17. Any remaining future-phase items
+
+For every significant code change, reference the exact file path.
+
+Do not say "everything is done" if a required item is only mocked or planned.
+
+================================================================================
+42. START IMPLEMENTATION NOW
+================================================================================
+
+Begin by:
+1. reading package.json,
+2. reading Angular routes and SSR entry points,
+3. reading the current data files,
+4. reading the current WhatsApp/contact implementation,
+5. reading the scraper,
+6. checking git status,
+7. confirming whether an `api/` PHP directory already exists,
+8. running the existing Angular build and tests,
+9. repairing the current unit-test baseline,
+10. creating the PHP 8.2+ / Slim 4 / PDO API foundation,
+11. creating the MySQL 8+ migration foundation,
+12. then proceeding through the phases in this document.
+
+The architecture decision is already made:
+- Angular remains the frontend.
+- Express remains only for Angular SSR.
+- PHP is the application API.
+- MySQL is the application database.
+- Do not substitute Node/Express API, MySQL, PDO/Phinx or MongoDB.
+
+Do not delete working functionality just because a new backend is being added.
+
+The product goal is not merely "a website with more pages."
+
+The goal is a maintainable digital education-access ecosystem in which:
+
+LEARNERS
+can discover
+  LEARNING CENTRES
+  EXAM RESOURCES
+  TUTORS
+  SKILLS PROGRAMMES
+  EDUCATIONAL CONTENT
+
+while
+
+ADMINS
+can maintain and verify the underlying information,
+
+TUTORS
+can submit moderated profiles,
+
+SCRAPERS
+can discover new official resources without bypassing human review,
+
+and
+
+PARTNERS / SPONSORS
+can support a platform whose real usage and education-access activity can be
+measured without fabricating impact.
+
+SECOND CHANCE SOUTH AFRICA
+
+"Find Your Second Chance."
+
+"Your first result doesn't have to be your final result."

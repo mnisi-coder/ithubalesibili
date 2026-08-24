@@ -190,7 +190,7 @@
 
 @media (max-width: 560px) {
   .subjects-page {
-    padding: 48px 0 58px;
+    padding: 42px 0 60px;
   }
 
   .page-header,
@@ -203,5 +203,32 @@
 
   .subject-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .page-header {
+    margin-bottom: 26px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(30px, 10vw, 40px);
+  }
+
+  .search-panel input {
+    min-height: 50px;
+  }
+
+  .results-count {
+    margin-top: 24px;
+    margin-bottom: 14px;
+  }
+
+  .subject-card {
+    min-height: 200px;
+    border-radius: 12px;
+  }
+
+  .subject-copy {
+    padding: 20px;
   }
 }

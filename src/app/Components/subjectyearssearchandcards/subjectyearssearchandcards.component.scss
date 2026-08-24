@@ -24,7 +24,7 @@
 }
 
 .back-link {
-  min-height: 36px;
+  min-height: 44px;
   margin: 20px 0;
   display: inline-flex;
   align-items: center;
@@ -183,10 +183,78 @@
 @media (max-width: 560px) {
   .years-page {
     width: min(calc(100% - 30px), var(--content-width));
-    padding-top: 25px;
+    padding: 20px 0 60px;
+  }
+
+  .breadcrumb {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .breadcrumb a,
+  .breadcrumb i {
+    flex: 0 0 auto;
+  }
+
+  .breadcrumb span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .back-link {
+    margin: 12px 0;
+  }
+
+  .page-header {
+    margin: 18px auto 28px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(30px, 10vw, 40px);
+    overflow-wrap: anywhere;
   }
 
   .years-grid {
     grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .year-card {
+    min-height: 0;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .year-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .year-copy {
+    min-width: 0;
+    margin-top: 0;
+  }
+
+  .year-copy strong {
+    font-size: 24px;
+  }
+
+  .year-copy small {
+    overflow-wrap: anywhere;
+  }
+
+  .view-link {
+    margin-top: 0;
+    padding-top: 0;
+    font-size: 0;
+  }
+
+  .view-link i {
+    font-size: 12px;
   }
 }

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, HostListener } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 @Component({
   selector: 'app-nav',
@@ -14,7 +14,23 @@ export class NavComponent {
     this.sidebarOpen = true;
   }
 
+  toggleLSide() {
+    this.sidebarOpen = !this.sidebarOpen;
+  }
+
   closeLSide() {
     this.sidebarOpen = false;
+  }
+
+  @HostListener('document:keydown.escape')
+  closeOnEscape() {
+    this.closeLSide();
+  }
+
+  @HostListener('window:resize')
+  closeOnDesktopResize() {
+    if (window.innerWidth >= 900) {
+      this.closeLSide();
+    }
   }
 }
