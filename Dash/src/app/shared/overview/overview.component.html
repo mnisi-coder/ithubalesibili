@@ -1,0 +1,8 @@
+<section class="page-title"><span>{{ isAdmin ? 'Administration' : 'Tutor account' }}</span><h1>Welcome, {{ auth.user?.displayName }}</h1><p>{{ isAdmin ? 'Review tutor submissions and control which profiles are published.' : 'Keep your tutor profile accurate and submit it when it is ready for review.' }}</p></section>
+@if (isAdmin) {
+  <div class="overview-grid"><a routerLink="/tutors"><strong>Tutor management</strong><span>Review submitted profiles, request changes, approve and publish.</span><b>Open tutor queue →</b></a><article><strong>Server-side authorization</strong><span>All management actions are checked by the PHP API and recorded in the audit log.</span></article></div>
+} @else if (profile) {
+  <div class="status-card"><div><span>Profile status</span><strong [attr.data-status]="profile.verificationStatus">{{ profile.verificationStatus.replace('_', ' ') }}</strong></div><div><span>Profile completion</span><strong>{{ profile.completionPercentage }}%</strong><progress max="100" [value]="profile.completionPercentage"></progress></div></div>
+  @if (profile.reviewFeedback) { <div class="feedback"><strong>Changes requested</strong><p>{{ profile.reviewFeedback }}</p></div> }
+  <div class="overview-grid"><a routerLink="/tutor/profile"><strong>My profile</strong><span>Update your biography, lesson options, contact details and more.</span><b>Edit profile →</b></a><a routerLink="/tutor/status"><strong>Profile status</strong><span>Review completion and submit the profile for administrator review.</span><b>View status →</b></a></div>
+}

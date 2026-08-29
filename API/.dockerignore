@@ -1,0 +1,8 @@
+.env
+.git
+.phpunit.cache
+tests
+var
+vendor
+docker-compose*.yml
+compose*.yaml

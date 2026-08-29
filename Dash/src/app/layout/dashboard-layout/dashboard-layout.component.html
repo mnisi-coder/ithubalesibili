@@ -1,0 +1,22 @@
+<div class="dashboard-shell">
+  <header><button type="button" class="menu" (click)="menuOpen = !menuOpen" aria-label="Toggle navigation">☰</button><strong>Second Chance</strong><div><span>{{ auth.user?.displayName }}</span><button type="button" (click)="logout()">Sign out</button></div></header>
+  <div class="backdrop" [class.open]="menuOpen" (click)="menuOpen = false"></div>
+  <aside [class.open]="menuOpen">
+    <div class="portal"><span>SC</span><div><strong>Second Chance</strong><small>{{ isAdmin ? 'Admin portal' : 'Tutor portal' }}</small></div></div>
+    <nav [attr.aria-label]="isAdmin ? 'Administrator navigation' : 'Tutor navigation'">
+      @if (isAdmin) {
+        <a routerLink="/dashboard" routerLinkActive="active" (click)="menuOpen = false">Overview</a>
+        <a routerLink="/tutors" routerLinkActive="active" (click)="menuOpen = false">Tutors</a>
+      } @else {
+        <a routerLink="/tutor" [routerLinkActiveOptions]="{exact:true}" routerLinkActive="active" (click)="menuOpen = false">Overview</a>
+        <a routerLink="/tutor/profile" routerLinkActive="active" (click)="menuOpen = false">My profile</a>
+        <a routerLink="/tutor/subjects" routerLinkActive="active" (click)="menuOpen = false">Subjects</a>
+        <a routerLink="/tutor/qualifications" routerLinkActive="active" (click)="menuOpen = false">Qualifications</a>
+        <a routerLink="/tutor/availability" routerLinkActive="active" (click)="menuOpen = false">Lesson options</a>
+        <a routerLink="/tutor/status" routerLinkActive="active" (click)="menuOpen = false">Profile status</a>
+      }
+    </nav>
+    <small class="role">Signed in as<br><strong>{{ auth.user?.roles?.join(' · ') }}</strong></small>
+  </aside>
+  <main><router-outlet /></main>
+</div>

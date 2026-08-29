@@ -2,12 +2,18 @@
 
 # Compiled output
 /dist
+**/dist/
 /tmp
 /out-tsc
 /bazel-out
 
-# Node
+# Dependencies and local runtime files
 /node_modules
+**/node_modules/
+**/vendor/
+**/.env
+**/.phpunit.cache/
+**/var/
 npm-debug.log
 yarn-error.log
 
@@ -30,6 +36,7 @@ yarn-error.log
 
 # Miscellaneous
 /.angular/cache
+**/.angular/
 .sass-cache/
 /connect.lock
 /coverage

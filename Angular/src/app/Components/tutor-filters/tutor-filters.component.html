@@ -1,0 +1,21 @@
+<button class="mobile-filter-button" type="button" (click)="drawerOpen = true" [attr.aria-expanded]="drawerOpen">Filters</button>
+<div class="filter-backdrop" [class.open]="drawerOpen" (click)="drawerOpen = false"></div>
+<aside class="filters" [class.open]="drawerOpen" aria-label="Tutor filters">
+  <div class="filter-heading">
+    <div><span>Refine results</span><h2>Find your tutor</h2></div>
+    <button type="button" class="close" (click)="drawerOpen = false" aria-label="Close filters">×</button>
+  </div>
+  <form [formGroup]="form" (ngSubmit)="apply()">
+    <label class="wide"><span>Keyword</span><input formControlName="q" placeholder="Subject, tutor or area"></label>
+    <label><span>Subject</span><select formControlName="subject"><option value="">All subjects</option>@for (subject of subjects; track subject.id) {<option [value]="subject.slug">{{ subject.name }}</option>}</select></label>
+    <label><span>Province</span><select formControlName="province"><option value="">All provinces</option>@for (province of provinces; track province) {<option [value]="province.toLowerCase()">{{ province }}</option>}</select></label>
+    <label><span>City</span><input formControlName="city" placeholder="e.g. Soshanguve"></label>
+    <label><span>Area</span><input formControlName="area" placeholder="Optional suburb or area"></label>
+    <label><span>Lesson type</span><select formControlName="mode"><option value="">Any lesson type</option><option value="online">Online</option><option value="in-person">In person</option><option value="both">Online and in person</option></select></label>
+    <label><span>Learner level</span><select formControlName="level"><option value="">All levels</option>@for (level of levels; track level) {<option [value]="level.toLowerCase()">{{ level }}</option>}</select></label>
+    <label><span>Minimum rate</span><input type="number" min="0" formControlName="minRate" placeholder="R0"></label>
+    <label><span>Maximum rate</span><input type="number" min="0" formControlName="maxRate" placeholder="Any"></label>
+    <label class="wide"><span>Sort by</span><select formControlName="sort"><option value="newest">Recently approved</option><option value="name">Tutor name</option><option value="rate_asc">Lowest rate</option><option value="rate_desc">Highest rate</option><option value="experience_desc">Most experience</option></select></label>
+    <div class="filter-actions wide"><button class="reset" type="button" (click)="reset()">Clear</button><button class="apply" type="submit">Show tutors</button></div>
+  </form>
+</aside>

@@ -1,0 +1,39 @@
+<main class="tutors-page">
+  <section class="tutor-intro">
+    <span>Tutor directory</span>
+    <h1>Find a tutor who can help you move forward.</h1>
+    <p>Search by subject, location and lesson type to find tutors who match what you need.</p>
+  </section>
+
+  <div class="directory-layout">
+    <app-tutor-filters [subjects]="subjects" [filters]="filters" (filtersChange)="updateFilters($event)" />
+
+    <section class="results" aria-live="polite" aria-busy="loading">
+      <div class="results-header">
+        <div>
+          <strong>{{ result.total }} {{ result.total === 1 ? 'tutor' : 'tutors' }}</strong>
+          <span>Only approved and published profiles are shown.</span>
+        </div>
+      </div>
+
+      @if (loading) {
+        <div class="state"><span class="loader" aria-hidden="true"></span><h2>Finding tutors…</h2></div>
+      } @else if (errorMessage) {
+        <div class="state error"><h2>We could not load tutors</h2><p>{{ errorMessage }}</p><button type="button" (click)="updateFilters(filters)">Try again</button></div>
+      } @else if (!result.items.length) {
+        <div class="state"><h2>No approved tutors match these filters yet.</h2><p>Try widening the location, subject or lesson type.</p><button type="button" (click)="updateFilters({})">Clear filters</button></div>
+      } @else {
+        <div class="tutor-list">
+          @for (tutor of result.items; track tutor.id) { <app-tutor-card [tutor]="tutor" /> }
+        </div>
+        @if (result.totalPages > 1) {
+          <nav class="pagination" aria-label="Tutor results pages">
+            <button type="button" [disabled]="result.page <= 1" (click)="goToPage(result.page - 1)">Previous</button>
+            <span>Page {{ result.page }} of {{ result.totalPages }}</span>
+            <button type="button" [disabled]="result.page >= result.totalPages" (click)="goToPage(result.page + 1)">Next</button>
+          </nav>
+        }
+      }
+    </section>
+  </div>
+</main>

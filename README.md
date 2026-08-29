@@ -1,59 +1,76 @@
-# Frontend
+# Second Chance Directory
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.17.
+Second Chance Directory helps South African learners find community learning
+centres, official Grade 12 examination resources, and approved tutors.
 
-## Development server
+## Product ownership
 
-To start a local development server, run:
+Second Chance Directory is a product of **Paw Print Tech Solutions**. The
+website was designed and built by Paw Print Tech Solutions.
 
-```bash
-ng serve
-```
+This is an independent education directory. Examination resources link to the
+official South African Department of Basic Education website, while learning
+centre and tutor information should always be confirmed directly with the
+listed provider.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Applications
 
-## Code scaffolding
+- `Angular/` — public Angular 19 website and tutor directory.
+- `Dash/` — Angular dashboard for tutors and administrators.
+- `API/` — PHP 8.2+ Slim REST API backed by MySQL 8.
+- `docs/` — deployment and operational documentation.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Local development
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Public website:
 
 ```bash
-ng build
+cd Angular
+npm install
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Dashboard:
 
 ```bash
-ng test
+cd Dash
+npm install
+npm start
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+API:
 
 ```bash
-ng e2e
+cd API
+cp .env.example .env
+composer install
+vendor/bin/phinx migrate
+vendor/bin/phinx seed:run
+php -S 127.0.0.1:8080 -t public public/router.php
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Never commit a real `.env` file. PHP loads `API/.env` through Dotenv, while
+hosting-platform and container environment variables take precedence.
 
-## Additional Resources
+## API deployment
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Before deploying, run the safe configuration checker:
+
+```bash
+cd API
+php bin/check-config.php --database
+```
+
+The web-server document root must be `API/public/`. Follow the complete
+environment, migration, HTTPS, health-check, and rollback procedure in
+[`docs/API-DEPLOYMENT.md`](docs/API-DEPLOYMENT.md).
+
+## Tests
+
+Run each application test suite from its own directory:
+
+```bash
+cd Angular && npm test -- --watch=false --browsers=ChromeHeadless
+cd ../Dash && npm test -- --watch=false --browsers=ChromeHeadless
+cd ../API && composer test
+```

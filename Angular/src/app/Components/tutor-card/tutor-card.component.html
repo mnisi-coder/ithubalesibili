@@ -1,0 +1,52 @@
+<article class="tutor-card">
+  <div class="portrait" aria-hidden="true">
+    @if (tutor.profileImageUrl && !imageFailed) {
+      <img [ngSrc]="tutor.profileImageUrl" width="220" height="260" [alt]="tutor.displayName" (error)="imageFailed = true">
+    } @else {
+      <span>{{ initials }}</span>
+    }
+  </div>
+
+  <div class="card-body">
+    @if (tutor.verifiedProfile) {
+      <span class="verified"><span aria-hidden="true">✓</span> Profile reviewed</span>
+    }
+    <h2><a [routerLink]="['/tutors', tutor.slug]">{{ tutor.displayName }}</a></h2>
+    <p class="location">{{ location || 'South Africa' }} · {{ lessonMode }}</p>
+    @if (tutor.headline) {
+      <p class="headline">{{ tutor.headline }}</p>
+    }
+
+    <div class="chips" aria-label="Subjects and levels">
+      @for (subject of tutor.subjects.slice(0, 3); track subject.id) {
+        <span>{{ subject.name }}</span>
+      }
+      @if (tutor.subjects.length > 3) {
+        <span>+{{ tutor.subjects.length - 3 }}</span>
+      }
+    </div>
+
+    <div class="facts">
+      @if (tutor.levels.length) { <span>{{ tutor.levels.slice(0, 3).join(' · ') }}</span> }
+      @if (tutor.yearsExperience !== null) {
+        <span>{{ tutor.yearsExperience }} {{ tutor.yearsExperience === 1 ? 'year' : 'years' }} experience</span>
+      }
+    </div>
+
+    <div class="card-footer">
+      <div class="price">
+        @if (tutor.hourlyRate !== null) {
+          <strong>{{ tutor.hourlyRate | currency:'ZAR':'symbol-narrow':'1.0-2' }}</strong><span>/hour</span>
+        } @else {
+          <span>Ask about lesson rates</span>
+        }
+      </div>
+      <div class="actions">
+        @if (tutor.contact.whatsappUrl) {
+          <a class="whatsapp" [href]="tutor.contact.whatsappUrl" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        }
+        <a class="profile-link" [routerLink]="['/tutors', tutor.slug]">View profile</a>
+      </div>
+    </div>
+  </div>
+</article>

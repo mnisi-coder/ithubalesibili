@@ -1,0 +1,27 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteBase /API/
+
+# Never allow hidden files, application source, dependencies, migrations,
+# operational scripts, tests, or container files to be requested directly.
+RewriteRule (^|/)\. - [F,L,NC]
+RewriteRule ^(?:bin|database|docker|src|tests|vendor)(?:/|$) - [F,L,NC]
+RewriteRule ^(?:composer\.(?:json|lock)|config\.local\.php(?:\.example)?|phinx\.php|phpunit\.xml|Dockerfile|compose\.ya?ml|README(?:\.[A-Za-z0-9_-]+)?)$ - [F,L,NC]
+RewriteRule ^public/router\.php$ - [F,L,NC]
+
+# The public directory is the only directory that may serve real files.
+# This also allows Apache to complete the internal front-controller rewrite.
+RewriteRule ^public(?:/|$) - [L]
+
+# Serve future public assets without exposing the rest of the project.
+RewriteCond %{DOCUMENT_ROOT}/API/public/$1 -f
+RewriteRule ^(.+)$ public/$1 [L]
+
+# Deny every other real file or directory in the API project by default.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [F,L]
+
+# Keep the original browser URI and query string while executing Slim.
+RewriteRule ^ public/index.php [QSA,L]
