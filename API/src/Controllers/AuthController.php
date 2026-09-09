@@ -33,7 +33,10 @@ final class AuthController
         if ($result === null) {
             return ApiResponse::error($response, 'INVALID_CREDENTIALS', 'The email or password is incorrect.', 401);
         }
-        $response = ApiResponse::json($response, ['data' => ['user' => $result['user']]], 200);
+        $response = ApiResponse::json($response, ['data' => [
+            'user' => $result['user'],
+            'csrfToken' => $result['session']['csrfToken'],
+        ]], 200);
         return $this->withSessionCookies($response, $result['session']['token'], $result['session']['csrfToken'], (int) $this->sessionSettings['ttl']);
     }
 

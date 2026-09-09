@@ -1,6 +1,6 @@
 import { Component, EventEmitter, inject, Input, OnChanges, Output, SimpleChanges } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
-import { SubjectOption, TutorFilters } from '../../Models/tutor.model';
+import { SubjectOption, TutorFilters } from '../../models/tutor.model';
 
 @Component({
   selector: 'app-tutor-filters',

@@ -7,7 +7,9 @@ use SecondChance\Api\Config\Settings;
 
 require __DIR__ . '/vendor/autoload.php';
 
-Dotenv::createImmutable(__DIR__)->safeLoad();
+if (!is_file(__DIR__ . '/config.local.php')) {
+    Dotenv::createImmutable(__DIR__)->safeLoad();
+}
 
 $database = Settings::load()['db'];
 

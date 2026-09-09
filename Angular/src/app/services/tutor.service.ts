@@ -1,8 +1,8 @@
 import { Injectable } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
-import { Observable, map } from 'rxjs';
+import { Observable, map, timeout } from 'rxjs';
 import { environment } from '../../environments/environment';
-import { PublicTutor, SubjectOption, TutorFilters, TutorListResult } from '../Models/tutor.model';
+import { PublicTutor, SubjectOption, TutorFilters, TutorListResult } from '../models/tutor.model';
 
 interface ApiEnvelope<T> {
   data: T;
@@ -11,6 +11,7 @@ interface ApiEnvelope<T> {
 @Injectable({ providedIn: 'root' })
 export class TutorService {
   private readonly baseUrl = environment.apiBaseUrl;
+  private readonly requestTimeoutMs = 15000;
 
   constructor(private readonly http: HttpClient) {}
 
@@ -22,17 +23,17 @@ export class TutorService {
       }
     }
     return this.http.get<ApiEnvelope<TutorListResult>>(`${this.baseUrl}/tutors`, { params })
-      .pipe(map(response => response.data));
+      .pipe(timeout(this.requestTimeoutMs), map(response => response.data));
   }
 
   get(slug: string): Observable<PublicTutor> {
     return this.http.get<ApiEnvelope<PublicTutor>>(`${this.baseUrl}/tutors/${encodeURIComponent(slug)}`)
-      .pipe(map(response => response.data));
+      .pipe(timeout(this.requestTimeoutMs), map(response => response.data));
   }
 
   subjects(): Observable<SubjectOption[]> {
     return this.http.get<ApiEnvelope<SubjectOption[]>>(`${this.baseUrl}/subjects`)
-      .pipe(map(response => response.data));
+      .pipe(timeout(this.requestTimeoutMs), map(response => response.data));
   }
 
   report(payload: {

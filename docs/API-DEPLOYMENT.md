@@ -12,8 +12,8 @@ platform's secret manager or in an `.env` file outside the public document root.
 APP_ENV=production
 APP_DEBUG=false
 APP_URL=https://pawprinttechsolutions.co.za/API
-PUBLIC_SITE_URL=https://pawprinttechsolutions.co.za
-DASH_URL=https://pawprinttechsolutions.co.za
+PUBLIC_SITE_URL=https://www.pawprinttechsolutions.co.za
+DASH_URL=https://dashboard.pawprinttechsolutions.co.za
 
 DB_HOST=<managed-mysql-host>
 DB_PORT=3306
@@ -25,18 +25,17 @@ DB_CHARSET=utf8mb4
 SESSION_COOKIE_NAME=__Host-sc_session
 SESSION_TTL_SECONDS=28800
 SESSION_COOKIE_SECURE=true
-SESSION_COOKIE_SAMESITE=Lax
+SESSION_COOKIE_SAMESITE=None
 ```
 
 Production startup deliberately fails when HTTPS URLs, a database password, or
 secure cookies are missing, or when debug mode is enabled. `SameSite=None` is
 rejected unless `Secure=true`.
 
-PHP loads `API/.env` through `vlucas/phpdotenv`. Standard process/container
-environment variables take precedence over `.env`, which makes the same build
-safe for managed hosting and containers. If an `.env` value contains spaces,
-`#`, or other special characters, quote it according to Dotenv syntax. Verify
-the resolved names without revealing the password:
+On shared hosting, use `API/config.local.php` instead of `.env`. When that PHP
+configuration file exists, the API deliberately skips `.env`; standard
+process/container environment variables still take precedence. Verify the
+resolved names without revealing the password:
 
 ```bash
 php bin/check-config.php

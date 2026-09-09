@@ -1,3 +1,4 @@
+<app-nav></app-nav>
 <main class="tutors-page">
   <section class="tutor-intro">
     <span>Tutor directory</span>
@@ -26,14 +27,18 @@
         <div class="tutor-list">
           @for (tutor of result.items; track tutor.id) { <app-tutor-card [tutor]="tutor" /> }
         </div>
-        @if (result.totalPages > 1) {
-          <nav class="pagination" aria-label="Tutor results pages">
-            <button type="button" [disabled]="result.page <= 1" (click)="goToPage(result.page - 1)">Previous</button>
-            <span>Page {{ result.page }} of {{ result.totalPages }}</span>
-            <button type="button" [disabled]="result.page >= result.totalPages" (click)="goToPage(result.page + 1)">Next</button>
-          </nav>
-        }
+        <nav class="pagination" aria-label="Tutor results pages">
+          <button type="button" [disabled]="result.page <= 1" (click)="goToPage(result.page - 1)">Previous</button>
+          <div class="page-numbers">
+            @for (page of pageNumbers; track page) {
+              <button type="button" class="page-number" [class.active]="page === result.page" [attr.aria-current]="page === result.page ? 'page' : null" (click)="goToPage(page)">{{ page }}</button>
+            }
+          </div>
+          <span>Page {{ result.page }} of {{ result.totalPages }}</span>
+          <button type="button" [disabled]="result.page >= result.totalPages" (click)="goToPage(result.page + 1)">Next</button>
+        </nav>
       }
     </section>
   </div>
 </main>
+<app-footer></app-footer>

@@ -45,7 +45,8 @@ php bin/check-config.php --database
 On shared hosting that does not support `.env`, copy
 `config.local.php.example` to `config.local.php` and fill in the production
 values. The real file is ignored by Git and must stay outside `public/`.
-Server/process environment variables still take precedence over both files.
+When `config.local.php` exists, the API does not load `.env`; server/process
+environment variables still take precedence over the PHP configuration file.
 
 ## Tests
 

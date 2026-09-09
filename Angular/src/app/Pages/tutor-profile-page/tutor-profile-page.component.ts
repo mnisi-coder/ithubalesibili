@@ -5,14 +5,16 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { finalize, switchMap } from 'rxjs';
-import { PublicTutor } from '../../Models/tutor.model';
-import { TutorService } from '../../Services/tutor.service';
+import { PublicTutor } from '../../models/tutor.model';
+import { TutorService } from '../../services/tutor.service';
 import { environment } from '../../../environments/environment';
+import { NavComponent } from '../../Components/nav/nav.component';
+import { FooterComponent } from '../../Components/footer/footer.component';
 
 @Component({
   selector: 'app-tutor-profile-page',
   standalone: true,
-  imports: [CurrencyPipe, ReactiveFormsModule, RouterLink],
+  imports: [CurrencyPipe, ReactiveFormsModule, RouterLink, NavComponent, FooterComponent],
   templateUrl: './tutor-profile-page.component.html',
   styleUrl: './tutor-profile-page.component.scss'
 })
@@ -45,8 +47,11 @@ export class TutorProfilePageComponent implements OnInit {
 
   ngOnInit(): void {
     this.route.paramMap.pipe(
-      switchMap(params => this.tutorService.get(params.get('slug') ?? '')),
-      finalize(() => this.loading = false),
+      switchMap(params => {
+        this.loading = true;
+        this.notFound = false;
+        return this.tutorService.get(params.get('slug') ?? '').pipe(finalize(() => this.loading = false));
+      }),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe({
       next: tutor => { this.tutor = tutor; this.setMetadata(tutor); },
@@ -80,6 +85,23 @@ export class TutorProfilePageComponent implements OnInit {
 
   get firstName(): string {
     return this.tutor?.displayName.split(/\s+/)[0] ?? 'the tutor';
+  }
+
+  get lessonMode(): string {
+    if (this.tutor?.offersOnline && this.tutor.offersInPerson) return 'Online and in-person lessons';
+    if (this.tutor?.offersOnline) return 'Online lessons';
+    if (this.tutor?.offersInPerson) return 'In-person lessons';
+    return 'Lesson format available on request';
+  }
+
+  get experienceLabel(): string {
+    const years = this.tutor?.yearsExperience;
+    if (years === null || years === undefined) return 'Ask the tutor';
+    return `${years} ${years === 1 ? 'year' : 'years'} experience`;
+  }
+
+  get hasContact(): boolean {
+    return !!(this.tutor?.contact.whatsappUrl || this.tutor?.contact.email || this.tutor?.contact.phone);
   }
 
   private setMetadata(tutor: PublicTutor): void {

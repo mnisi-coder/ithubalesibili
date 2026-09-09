@@ -7,7 +7,10 @@ use SecondChance\Api\Config\Settings;
 use SecondChance\Api\Support\Database;
 
 require dirname(__DIR__) . '/vendor/autoload.php';
-Dotenv::createImmutable(dirname(__DIR__))->safeLoad();
+$projectRoot = dirname(__DIR__);
+if (!is_file($projectRoot . '/config.local.php')) {
+    Dotenv::createImmutable($projectRoot)->safeLoad();
+}
 
 $pdo = Database::connect(Settings::load()['db']);
 $sessions = $pdo->exec('DELETE FROM sessions WHERE expires_at < NOW() OR revoked_at < DATE_SUB(NOW(), INTERVAL 7 DAY)');

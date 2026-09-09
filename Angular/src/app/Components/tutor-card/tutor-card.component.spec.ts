@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { TutorCardComponent } from './tutor-card.component';
-import { PublicTutor } from '../../Models/tutor.model';
+import { PublicTutor } from '../../models/tutor.model';
 
 describe('TutorCardComponent', () => {
   let fixture: ComponentFixture<TutorCardComponent>;

@@ -6,14 +6,16 @@ import { finalize } from 'rxjs';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { TutorCardComponent } from '../../Components/tutor-card/tutor-card.component';
 import { TutorFiltersComponent } from '../../Components/tutor-filters/tutor-filters.component';
-import { SubjectOption, TutorFilters, TutorListResult } from '../../Models/tutor.model';
-import { TutorService } from '../../Services/tutor.service';
+import { NavComponent } from '../../Components/nav/nav.component';
+import { FooterComponent } from '../../Components/footer/footer.component';
+import { SubjectOption, TutorFilters, TutorListResult } from '../../models/tutor.model';
+import { TutorService } from '../../services/tutor.service';
 import { environment } from '../../../environments/environment';
 
 @Component({
   selector: 'app-tutors-page',
   standalone: true,
-  imports: [TutorCardComponent, TutorFiltersComponent],
+  imports: [NavComponent, TutorCardComponent, TutorFiltersComponent, FooterComponent],
   templateUrl: './tutors-page.component.html',
   styleUrl: './tutors-page.component.scss'
 })
@@ -53,6 +55,13 @@ export class TutorsPageComponent implements OnInit {
   goToPage(page: number): void {
     if (page < 1 || page > this.result.totalPages || page === this.result.page) return;
     this.router.navigate([], { relativeTo: this.route, queryParams: this.clean({ ...this.filters, page }) });
+  }
+
+  get pageNumbers(): number[] {
+    const totalPages = Math.max(1, this.result.totalPages);
+    const firstPage = Math.max(1, Math.min(this.result.page - 2, totalPages - 4));
+    const lastPage = Math.min(totalPages, firstPage + 4);
+    return Array.from({ length: lastPage - firstPage + 1 }, (_, index) => firstPage + index);
   }
 
   private load(): void {

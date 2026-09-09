@@ -8,7 +8,10 @@ use SecondChance\Api\Support\Database;
 
 require dirname(__DIR__) . '/vendor/autoload.php';
 
-Dotenv::createImmutable(dirname(__DIR__))->safeLoad();
+$projectRoot = dirname(__DIR__);
+if (!is_file($projectRoot . '/config.local.php')) {
+    Dotenv::createImmutable($projectRoot)->safeLoad();
+}
 
 [$script, $email, $role, $displayName] = array_pad($argv, 4, null);
 $email = strtolower(trim((string) $email));

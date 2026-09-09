@@ -164,6 +164,7 @@ final class TutorApiTest extends ApiIntegrationTestCase
         $this->createProfile($userId, 'login-tutor');
         $response = $this->request('POST', '/api/v1/auth/login', ['email' => 'login@example.test', 'password' => 'StrongPassword123!']);
         self::assertSame(200, $response->getStatusCode(), (string) $response->getBody());
+        self::assertNotEmpty($this->json($response)['data']['csrfToken']);
         $cookies = $response->getHeader('Set-Cookie');
         self::assertStringContainsString('HttpOnly', $cookies[0]);
         self::assertStringContainsString('SameSite=Lax', $cookies[0]);

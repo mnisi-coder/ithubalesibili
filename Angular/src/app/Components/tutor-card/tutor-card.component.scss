@@ -1,6 +1,9 @@
+:host { display: block; height: 100%; }
+
 .tutor-card {
   display: grid;
-  grid-template-columns: 180px minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
   overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);
@@ -8,9 +11,9 @@
   box-shadow: var(--shadow-card);
 }
 
-.portrait { min-height: 248px; display: grid; place-items: center; background: #dceaf3; color: var(--color-primary); font-size: 40px; font-weight: 800; }
+.portrait { min-height: 190px; aspect-ratio: 16 / 10; display: grid; place-items: center; overflow: hidden; background: #dceaf3; color: var(--color-primary); font-size: 40px; font-weight: 800; }
 .portrait img { width: 100%; height: 100%; object-fit: cover; }
-.card-body { min-width: 0; padding: 24px; }
+.card-body { min-width: 0; padding: 22px; display: flex; flex-direction: column; }
 .verified { display: inline-flex; gap: 6px; align-items: center; color: #14643f; font-size: 12px; font-weight: 800; }
 h2 { margin: 8px 0 4px; color: var(--color-navy); font-size: 23px; }
 h2 a { color: inherit; text-decoration: none; }
@@ -21,7 +24,7 @@ h2 a:hover { color: var(--color-primary); }
 .chips { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 7px; }
 .chips span { padding: 6px 9px; border-radius: 999px; color: var(--color-primary-dark); background: var(--color-primary-soft); font-size: 11px; font-weight: 700; }
 .facts { margin-top: 14px; display: grid; gap: 4px; color: var(--color-muted); font-size: 12px; }
-.card-footer { margin-top: 20px; padding-top: 17px; display: flex; align-items: end; justify-content: space-between; gap: 18px; border-top: 1px solid var(--color-border); }
+.card-footer { margin-top: auto; padding-top: 20px; display: flex; align-items: end; justify-content: space-between; gap: 12px; border-top: 1px solid var(--color-border); }
 .price strong { color: var(--color-navy); font-size: 21px; }
 .price span { color: var(--color-muted); font-size: 12px; }
 .actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
@@ -30,17 +33,11 @@ h2 a:hover { color: var(--color-primary); }
 .profile-link { color: #fff; background: var(--color-primary); }
 
 @media (max-width: 640px) {
-  .tutor-card { grid-template-columns: 92px minmax(0, 1fr); }
-  .portrait { min-height: 118px; align-self: start; font-size: 24px; }
+  .portrait { min-height: 180px; font-size: 32px; }
   .card-body { padding: 17px; }
   h2 { font-size: 19px; }
   .headline { font-size: 13px; }
   .card-footer { align-items: stretch; flex-direction: column; }
   .actions { justify-content: stretch; }
   .actions a { flex: 1; }
-}
-
-@media (max-width: 360px) {
-  .tutor-card { grid-template-columns: 1fr; }
-  .portrait { min-height: 180px; }
 }

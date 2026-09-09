@@ -10,7 +10,11 @@ export const csrfInterceptor: HttpInterceptorFn = (request, next) => {
     updated = updated.clone({ withCredentials: true });
     if (!['GET', 'HEAD', 'OPTIONS'].includes(request.method)) {
       const cookie = document.cookie.split('; ').find(item => item.startsWith('XSRF-TOKEN='));
-      if (cookie) updated = updated.clone({ setHeaders: { 'X-CSRF-Token': decodeURIComponent(cookie.split('=').slice(1).join('=')) } });
+      const storedToken = sessionStorage.getItem('second_chance_csrf_token');
+      const token = storedToken && storedToken !== 'undefined'
+        ? storedToken
+        : (cookie ? decodeURIComponent(cookie.split('=').slice(1).join('=')) : '');
+      if (token) updated = updated.clone({ setHeaders: { 'X-CSRF-Token': token } });
     }
   }
   return next(updated);

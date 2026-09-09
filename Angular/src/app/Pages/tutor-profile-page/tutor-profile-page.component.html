@@ -1,64 +1,214 @@
+<app-nav></app-nav>
+
 <main class="profile-page">
   @if (loading) {
-    <section class="profile-state"><h1>Loading tutor profile…</h1></section>
+    <section class="profile-state" aria-live="polite">
+      <span class="state-loader" aria-hidden="true"></span>
+      <p class="state-eyebrow">Tutor profile</p>
+      <h1>Loading tutor profile…</h1>
+    </section>
   } @else if (notFound || !tutor) {
-    <section class="profile-state"><h1>This tutor profile is not available.</h1><p>It may be awaiting review, unpublished, or no longer active.</p><a routerLink="/tutors">Browse available tutors</a></section>
+    <section class="profile-state">
+      <span class="state-icon" aria-hidden="true"><i class="fa-solid fa-user-slash"></i></span>
+      <p class="state-eyebrow">Profile unavailable</p>
+      <h1>This tutor profile is not available.</h1>
+      <p>It may be awaiting review, unpublished, or no longer active.</p>
+      <a routerLink="/tutors">Browse available tutors</a>
+    </section>
   } @else {
     <div class="profile-shell">
-      <a class="back-link" routerLink="/tutors">← Back to tutor search</a>
-      <section class="profile-hero">
-        <div class="profile-photo">
-          @if (tutor.profileImageUrl && !imageFailed) { <img [src]="tutor.profileImageUrl" [alt]="tutor.displayName" (error)="imageFailed = true"> }
-          @else { <span>{{ initials }}</span> }
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a routerLink="/">Home</a><span aria-hidden="true">/</span>
+        <a routerLink="/tutors">Tutors</a><span aria-hidden="true">/</span>
+        <strong>{{ tutor.displayName }}</strong>
+      </nav>
+
+      <section class="profile-hero" id="overview" aria-labelledby="profile-name">
+        <div class="hero-main">
+          <div class="profile-photo">
+            @if (tutor.profileImageUrl && !imageFailed) {
+              <img [src]="tutor.profileImageUrl" [alt]="tutor.displayName" (error)="imageFailed = true">
+            } @else { <span>{{ initials }}</span> }
+          </div>
+
+          <div class="hero-copy">
+            <div class="profile-badges">
+              @if (tutor.verifiedProfile) {
+                <span class="verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Profile reviewed</span>
+              }
+              @if (tutor.offersOnline) {
+                <span class="availability"><span aria-hidden="true"></span> Available online</span>
+              }
+            </div>
+            <p class="hero-eyebrow">Second Chance tutor</p>
+            <h1 id="profile-name">{{ tutor.displayName }}</h1>
+            @if (tutor.headline) { <p class="headline">{{ tutor.headline }}</p> }
+            <div class="hero-meta">
+              <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ location || 'South Africa' }}</span>
+              <span><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>{{ lessonMode }}</span>
+            </div>
+            <div class="chips subject-chips" aria-label="Subjects">
+              @for (subject of tutor.subjects; track subject.id) { <span>{{ subject.name }}</span> }
+            </div>
+          </div>
         </div>
-        <div class="hero-copy">
-          @if (tutor.verifiedProfile) { <span class="verified">✓ Profile reviewed</span> }
-          <h1>{{ tutor.displayName }}</h1>
-          @if (tutor.headline) { <p class="headline">{{ tutor.headline }}</p> }
-          <p class="location">{{ location || 'South Africa' }}</p>
-          <div class="chips">@for (subject of tutor.subjects; track subject.id) { <span>{{ subject.name }}</span> }</div>
-          @if (tutor.levels.length) { <p class="levels">{{ tutor.levels.join(' · ') }}</p> }
+
+        <div class="hero-highlights" aria-label="Tutor overview">
+          <article>
+            <span class="highlight-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+            <div><small>Learning level</small><strong>{{ tutor.levels.length ? tutor.levels.join(' · ') : 'Ask the tutor' }}</strong></div>
+          </article>
+          <article>
+            <span class="highlight-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+            <div><small>Experience</small><strong>{{ experienceLabel }}</strong></div>
+          </article>
+          <article>
+            <span class="highlight-icon"><i class="fa-solid fa-wallet" aria-hidden="true"></i></span>
+            <div><small>Lesson rate</small>
+              @if (tutor.hourlyRate !== null) { <strong>{{ tutor.hourlyRate | currency:'ZAR':'symbol-narrow':'1.0-2' }} per hour</strong> }
+              @else { <strong>Ask for pricing</strong> }
+            </div>
+          </article>
         </div>
-        <aside class="contact-card">
-          @if (tutor.hourlyRate !== null) { <p class="rate"><strong>{{ tutor.hourlyRate | currency:'ZAR':'symbol-narrow':'1.0-2' }}</strong>/hour</p> }
-          @else { <p class="rate-note">Contact the tutor for lesson rates.</p> }
-          @if (tutor.offersOnline) { <span>✓ Online lessons</span> }
-          @if (tutor.offersInPerson) { <span>✓ In-person lessons</span> }
-          @if (tutor.contact.whatsappUrl) { <a class="primary" [href]="tutor.contact.whatsappUrl" target="_blank" rel="noopener noreferrer">WhatsApp tutor</a> }
-          @if (tutor.contact.email) { <a [href]="'mailto:' + tutor.contact.email">Email tutor</a> }
-          @if (tutor.contact.phone) { <a [href]="'tel:+' + tutor.contact.phone">Call tutor</a> }
-          @if (!tutor.contact.whatsappUrl && !tutor.contact.email && !tutor.contact.phone) { <small>This tutor has not enabled direct public contact.</small> }
-        </aside>
       </section>
 
-      <div class="profile-content">
+      <nav class="section-nav" aria-label="On this profile">
+        <span>On this page</span>
+        <div>
+          <a href="#overview">Overview</a><a href="#subjects">Subjects</a>
+          <a href="#lesson-details">Lesson details</a><a href="#safety">Safety</a>
+          <a href="#contact-options">Contact</a>
+        </div>
+      </nav>
+
+      <div class="profile-layout">
         <div class="profile-main">
-          @if (tutor.profileDescription) { <section><h2>About {{ firstName }}</h2><p class="long-copy">{{ tutor.profileDescription }}</p></section> }
-          <section><h2>Subjects</h2><div class="subject-grid">@for (subject of tutor.subjects; track subject.id) { <article><strong>{{ subject.name }}</strong><span>{{ subject.levels.join(' · ') }}</span></article> }</div></section>
-          @if (tutor.teachingApproach) { <section><h2>Teaching approach</h2><p class="long-copy">{{ tutor.teachingApproach }}</p></section> }
-          @if (tutor.qualifications?.length) { <section><h2>Qualifications</h2><div class="detail-list">@for (qualification of tutor.qualifications; track qualification.id) { <article><strong>{{ qualification.qualificationName }}</strong><span>{{ qualification.institutionName }}@if (qualification.yearCompleted) { · {{ qualification.yearCompleted }} }</span><small>{{ qualification.verified ? 'Qualification reviewed' : 'Not independently verified' }}</small></article> }</div></section> }
-          @if (tutor.yearsExperience !== null) { <section><h2>Experience</h2><p>{{ tutor.yearsExperience }} {{ tutor.yearsExperience === 1 ? 'year' : 'years' }} of tutoring or teaching experience.</p></section> }
-          @if (tutor.levels.length) { <section><h2>Who I can help</h2><div class="chips">@for (level of tutor.levels; track level) { <span>{{ level }}</span> }</div></section> }
-          <section><h2>Lesson options</h2><ul>@if (tutor.offersOnline) { <li>Available online</li> }@if (tutor.offersInPerson) { <li>Available in {{ tutor.area || tutor.city || tutor.province }}</li> }@if (tutor.travelRadiusKm) { <li>Can travel up to {{ tutor.travelRadiusKm }} km</li> }</ul>@if (tutor.rateNote) { <p>{{ tutor.rateNote }}</p> }</section>
-          @if (tutor.languages?.length) { <section><h2>Languages</h2><p>{{ tutor.languages?.join(' · ') }}</p></section> }
-          @if (tutor.availability?.length) { <section><h2>Availability</h2><ul>@for (slot of tutor.availability; track slot) { <li>{{ slot }}</li> }</ul></section> }
-          <section class="trust"><h2>Trust & safety</h2><p>Second Chance reviews tutor profiles before publication. Learners should still confirm lesson arrangements, pricing and qualifications directly with the tutor before making commitments.</p></section>
-          <section class="report-section">
-            <button type="button" class="report-toggle" (click)="reportOpen = !reportOpen">Report incorrect information</button>
+          @if (tutor.profileDescription) {
+            <section class="content-card about-card">
+              <div class="section-heading"><span>Meet your tutor</span><h2>About {{ firstName }}</h2></div>
+              <p class="long-copy lead-copy">{{ tutor.profileDescription }}</p>
+            </section>
+          }
+
+          <section class="content-card" id="subjects">
+            <div class="section-heading"><span>What you can learn</span><h2>Subjects and learner levels</h2><p>Choose the subject support that matches your current goals.</p></div>
+            <div class="subject-grid">
+              @for (subject of tutor.subjects; track subject.id) {
+                <article>
+                  <span class="subject-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+                  <div><strong>{{ subject.name }}</strong><span>{{ subject.levels.length ? subject.levels.join(' · ') : 'Levels available on request' }}</span></div>
+                </article>
+              }
+            </div>
+          </section>
+
+          @if (tutor.teachingApproach) {
+            <section class="content-card approach-card">
+              <div class="section-heading"><span>How lessons work</span><h2>Teaching approach</h2></div>
+              <div class="approach-copy"><i class="fa-solid fa-quote-left" aria-hidden="true"></i><p class="long-copy">{{ tutor.teachingApproach }}</p></div>
+            </section>
+          }
+
+          <section class="content-card" id="lesson-details">
+            <div class="section-heading"><span>Plan your lessons</span><h2>Lesson details</h2><p>The important information to help you decide whether this tutor is a good match.</p></div>
+            <div class="detail-grid">
+              <article><span class="detail-icon"><i class="fa-solid fa-laptop" aria-hidden="true"></i></span><small>Lesson format</small><strong>{{ lessonMode }}</strong></article>
+              @if (tutor.yearsExperience !== null) {
+                <article><span class="detail-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span><small>Experience</small><strong>{{ experienceLabel }}</strong></article>
+              }
+              @if (tutor.travelRadiusKm) {
+                <article><span class="detail-icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span><small>Travel distance</small><strong>Up to {{ tutor.travelRadiusKm }} km</strong></article>
+              }
+              @if (tutor.languages?.length) {
+                <article><span class="detail-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></span><small>Languages</small><strong>{{ tutor.languages?.join(' · ') }}</strong></article>
+              }
+            </div>
+            @if (tutor.levels.length) {
+              <div class="lesson-block"><h3>Who {{ firstName }} can help</h3><div class="chips">@for (level of tutor.levels; track level) { <span>{{ level }}</span> }</div></div>
+            }
+            @if (tutor.availability?.length) {
+              <div class="lesson-block availability-block"><h3>Typical availability</h3><ul>@for (slot of tutor.availability; track slot) { <li><i class="fa-regular fa-calendar-check" aria-hidden="true"></i>{{ slot }}</li> }</ul></div>
+            }
+            @if (tutor.rateNote) { <div class="rate-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><p>{{ tutor.rateNote }}</p></div> }
+          </section>
+
+          @if (tutor.qualifications?.length) {
+            <section class="content-card">
+              <div class="section-heading"><span>Background</span><h2>Qualifications</h2></div>
+              <div class="qualification-list">
+                @for (qualification of tutor.qualifications; track qualification.id) {
+                  <article><span class="qualification-mark" aria-hidden="true"><i class="fa-solid fa-certificate"></i></span><div>
+                    <strong>{{ qualification.qualificationName }}</strong>
+                    <span>{{ qualification.institutionName }}@if (qualification.yearCompleted) { · {{ qualification.yearCompleted }} }</span>
+                    <small [class.reviewed]="qualification.verified"><i class="fa-solid" [class.fa-circle-check]="qualification.verified" [class.fa-circle-info]="!qualification.verified" aria-hidden="true"></i>{{ qualification.verified ? 'Qualification reviewed' : 'Not independently verified' }}</small>
+                  </div></article>
+                }
+              </div>
+            </section>
+          }
+
+          <section class="content-card safety-card" id="safety">
+            <div class="safety-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+            <div><span class="safety-eyebrow">Learn with confidence</span><h2>Trust and safety</h2><p>Second Chance reviews tutor profiles before publication. Always confirm lesson arrangements, pricing and qualifications directly with the tutor before making commitments.</p></div>
+          </section>
+
+          <section class="content-card report-section">
+            <div class="report-intro">
+              <div><strong>Something does not look right?</strong><span>Help us keep the tutor directory accurate and safe.</span></div>
+              <button type="button" class="report-toggle" [attr.aria-expanded]="reportOpen" (click)="reportOpen = !reportOpen">{{ reportOpen ? 'Close report form' : 'Report this profile' }}</button>
+            </div>
             @if (reportOpen) {
               <form [formGroup]="reportForm" (ngSubmit)="submitReport()">
-                <h2>Report this profile</h2><p>Do not include sensitive personal information.</p>
-                <label><span>Reason</span><input formControlName="reason" placeholder="What is the concern?"></label>
-                <label><span>Details</span><textarea formControlName="message" rows="5"></textarea></label>
-                <div class="report-grid"><label><span>Your name (optional)</span><input formControlName="contactName"></label><label><span>Your email (optional)</span><input type="email" formControlName="contactEmail"></label><label><span>Your phone (optional)</span><input formControlName="contactPhone"></label></div>
-                @if (reportSuccess) { <p class="success">{{ reportSuccess }}</p> }
-                @if (reportError) { <p class="error">{{ reportError }}</p> }
-                <button class="submit-report" type="submit" [disabled]="reportSending">{{ reportSending ? 'Sending…' : 'Send report' }}</button>
+                <div class="section-heading"><span>Private report</span><h2>Tell us what is wrong</h2><p>Do not include passwords, identity numbers or other sensitive information.</p></div>
+                <label><span>Reason</span><input formControlName="reason" placeholder="For example: incorrect information"></label>
+                <label><span>Details</span><textarea formControlName="message" rows="5" placeholder="Describe the concern clearly"></textarea></label>
+                <div class="report-grid">
+                  <label><span>Your name <small>optional</small></span><input formControlName="contactName"></label>
+                  <label><span>Your email <small>optional</small></span><input type="email" formControlName="contactEmail"></label>
+                  <label><span>Your phone <small>optional</small></span><input formControlName="contactPhone"></label>
+                </div>
+                @if (reportSuccess) { <p class="form-message success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>{{ reportSuccess }}</p> }
+                @if (reportError) { <p class="form-message error"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>{{ reportError }}</p> }
+                <button class="submit-report" type="submit" [disabled]="reportSending">{{ reportSending ? 'Sending report…' : 'Send private report' }}</button>
               </form>
             }
           </section>
         </div>
+
+        <aside class="booking-panel" id="contact-options" aria-label="Tutor contact and pricing">
+          <p class="panel-eyebrow">Start learning</p>
+          @if (tutor.hourlyRate !== null) { <p class="panel-rate"><strong>{{ tutor.hourlyRate | currency:'ZAR':'symbol-narrow':'1.0-2' }}</strong><span>per hour</span></p> }
+          @else { <h2>Ask about lesson rates</h2> }
+          <div class="panel-divider"></div>
+          <ul class="panel-features">
+            @if (tutor.offersOnline) { <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Online lessons available</li> }
+            @if (tutor.offersInPerson) { <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>In-person lessons available</li> }
+            @if (tutor.travelRadiusKm) { <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Travels up to {{ tutor.travelRadiusKm }} km</li> }
+          </ul>
+          <div class="contact-actions">
+            @if (tutor.contact.whatsappUrl) { <a class="primary-action" [href]="tutor.contact.whatsappUrl" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp {{ firstName }}</a> }
+            @if (tutor.contact.email) { <a [class.primary-action]="!tutor.contact.whatsappUrl" [href]="'mailto:' + tutor.contact.email"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email {{ firstName }}</a> }
+            @if (tutor.contact.phone) { <a [class.primary-action]="!tutor.contact.whatsappUrl && !tutor.contact.email" [href]="'tel:+' + tutor.contact.phone"><i class="fa-solid fa-phone" aria-hidden="true"></i>Call {{ firstName }}</a> }
+          </div>
+          @if (!hasContact) {
+            <div class="contact-unavailable"><span aria-hidden="true"><i class="fa-solid fa-lock"></i></span><strong>Direct contact is not available yet</strong><p>This tutor has not enabled public contact details. You can browse other reviewed tutors in the meantime.</p><a routerLink="/tutors">Find another tutor</a></div>
+          }
+          <div class="panel-trust"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><p><strong>Reviewed profile</strong><span>Published after Second Chance moderation.</span></p></div>
+        </aside>
       </div>
+    </div>
+
+    <div class="mobile-contact-bar" aria-label="Quick tutor contact">
+      <div>
+        @if (tutor.hourlyRate !== null) { <strong>{{ tutor.hourlyRate | currency:'ZAR':'symbol-narrow':'1.0-2' }}</strong><span>/hour</span> }
+        @else { <strong>Lesson rates</strong><span>Ask the tutor</span> }
+      </div>
+      @if (tutor.contact.whatsappUrl) { <a [href]="tutor.contact.whatsappUrl" target="_blank" rel="noopener noreferrer">WhatsApp</a> }
+      @else if (tutor.contact.email) { <a [href]="'mailto:' + tutor.contact.email">Email tutor</a> }
+      @else if (tutor.contact.phone) { <a [href]="'tel:+' + tutor.contact.phone">Call tutor</a> }
+      @else { <a href="#contact-options">Contact options</a> }
     </div>
   }
 </main>
+
+<app-footer></app-footer>

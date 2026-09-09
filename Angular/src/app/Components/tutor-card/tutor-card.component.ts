@@ -1,7 +1,7 @@
 import { Component, Input } from '@angular/core';
 import { CurrencyPipe, NgOptimizedImage } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { PublicTutor } from '../../Models/tutor.model';
+import { PublicTutor } from '../../models/tutor.model';
 
 @Component({
   selector: 'app-tutor-card',
